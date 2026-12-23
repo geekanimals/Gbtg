@@ -1,0 +1,29 @@
+{
+  "name": "gbtg-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "images": "node scripts/get-images.mjs",
+    "predev": "node scripts/get-images.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/get-images.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3"
+  }
+}

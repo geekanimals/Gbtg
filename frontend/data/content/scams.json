@@ -1,0 +1,314 @@
+[
+ {
+  "slug": "atm-card-skimming",
+  "name": "ATM Card Skimming",
+  "group": "Bank and cards",
+  "text": "Devices are secretly placed on ATMs to copy your card data and PIN. This cloned data is later used to withdraw money or make fraudulent purchases.",
+  "image": "/images/scams/atm-card-skimming.jpg",
+  "oldPath": "/cyber-safe-list/atm-card-skimming"
+ },
+ {
+  "slug": "aadhar-card-scam",
+  "name": "Aadhaar Card Scam",
+  "group": "Identity",
+  "text": "Criminals misuse your Aadhaar details to open bank accounts, get SIM cards, or apply for loans, putting your identity at risk.",
+  "image": "/images/scams/aadhar-card-scam.jpg",
+  "oldPath": "/cyber-safe-list/aadhar-card-scam"
+ },
+ {
+  "slug": "betting-scam",
+  "name": "Betting Scam",
+  "group": "Jobs and money",
+  "text": "Scam betting apps or websites promise guaranteed returns. Once you deposit money, the scammers disappear or rig results.",
+  "image": "/images/scams/betting-scam.jpg",
+  "oldPath": "/cyber-safe-list/betting-scam"
+ },
+ {
+  "slug": "card-cloning",
+  "name": "Card Cloning",
+  "group": "Bank and cards",
+  "text": "Your card’s data is copied using hidden skimmers or devices, and then used to create a duplicate card for unauthorized transactions.",
+  "image": "/images/scams/card-cloning.jpg",
+  "oldPath": "/cyber-safe-list/card-cloning"
+ },
+ {
+  "slug": "charity-fraud",
+  "name": "Charity Fraud",
+  "group": "Jobs and money",
+  "text": "Fraudsters fake donation drives during disasters or festivals, appealing to emotions to collect money under false pretenses.",
+  "image": "/images/scams/charity-fraud.jpg",
+  "oldPath": "/cyber-safe-list/charity-fraud"
+ },
+ {
+  "slug": "covid-testing-fake-online-scam",
+  "name": "Covid Testing Fake Online Scam",
+  "group": "Identity",
+  "text": "Fake websites offer COVID test bookings and collect payments or personal info, without delivering any real service.",
+  "image": "/images/scams/covid-testing-fake-online-scam.jpg",
+  "oldPath": "/cyber-safe-list/covid-testing-fake-online-scam"
+ },
+ {
+  "slug": "credit-card-activation-fraud",
+  "name": "Credit Card Activation Fraud",
+  "group": "Bank and cards",
+  "text": "You get a call to “activate” your credit card, but it's a trick to collect sensitive card details and use them for fraudulent purchases.",
+  "image": "/images/scams/credit-card-activation-fraud.jpg",
+  "oldPath": "/cyber-safe-list/credit-card-activation-fraud"
+ },
+ {
+  "slug": "credit-card-annual-fee-waiver-scam",
+  "name": "Credit Card Annual Fee Waiver Scam",
+  "group": "Bank and cards",
+  "text": "Posing as bank agents, fraudsters promise to waive your credit card fee and then request OTPs or card details for fraudulent use.",
+  "image": "/images/scams/credit-card-annual-fee-waiver-scam.jpg",
+  "oldPath": "/cyber-safe-list/credit-card-annual-fee-waiver-scam"
+ },
+ {
+  "slug": "credit-card-limit-upgradation-fraud",
+  "name": "Credit Card Limit Upgradation Fraud",
+  "group": "Bank and cards",
+  "text": "Scammers pose as bank reps offering a credit limit upgrade, asking for card details and OTPs—then use them to make unauthorized transactions.",
+  "image": "/images/scams/credit-card-limit-upgradation-fraud.jpg",
+  "oldPath": "/cyber-safe-list/credit-card-limit-upgradation-fraud"
+ },
+ {
+  "slug": "discount-fraud",
+  "name": "Discount Fraud",
+  "group": "Shopping",
+  "text": "Fake websites or apps show unbelievable discounts. Users pay in advance but either receive fake products or nothing at all.",
+  "image": "/images/scams/discount-fraud.jpg",
+  "oldPath": "/cyber-safe-list/discount-fraud"
+ },
+ {
+  "slug": "email-fraud",
+  "name": "Email Fraud",
+  "group": "Calls and messages",
+  "text": "Spoofed or misleading emails appear genuine, urging you to click malicious links, transfer funds, or share personal details.",
+  "image": "/images/scams/email-fraud.jpg",
+  "oldPath": "/cyber-safe-list/email-fraud"
+ },
+ {
+  "slug": "fake-account-number",
+  "name": "Fake Account Number",
+  "group": "Bank and cards",
+  "text": "Criminals share fake bank details pretending to be vendors or relatives, tricking victims into sending money to fraudulent accounts.",
+  "image": "/images/scams/fake-account-number.jpg",
+  "oldPath": "/cyber-safe-list/fake-account-number"
+ },
+ {
+  "slug": "fake-advertisements",
+  "name": "Fake Advertisements",
+  "group": "Shopping",
+  "text": "Scammers post attractive but fake ads for products or services. Once paid, the items are never delivered or are completely different.",
+  "image": "/images/scams/fake-advertisements.jpg",
+  "oldPath": "/cyber-safe-list/fake-advertisements"
+ },
+ {
+  "slug": "fake-loan-offer",
+  "name": "Fake Loan Offer",
+  "group": "Bank and cards",
+  "text": "Fraudsters promise instant low-interest loans but demand processing fees or documents upfront, then disappear without delivering the loan.",
+  "image": "/images/scams/fake-loan-offer.jpg",
+  "oldPath": "/cyber-safe-list/fake-loan-offer"
+ },
+ {
+  "slug": "fake-vaccination-call",
+  "name": "Fake Vaccination Call",
+  "group": "Identity",
+  "text": "Criminals pose as healthcare officials, calling with fake vaccine slot bookings to steal your identity or demand payment.",
+  "image": "/images/scams/fake-vaccination-call.jpg",
+  "oldPath": "/cyber-safe-list/fake-vaccination-call"
+ },
+ {
+  "slug": "fraud-recovery-agent",
+  "name": "Fraud Recovery Agent",
+  "group": "Calls and messages",
+  "text": "Someone claims they can get back money you already lost to a scam, then asks for a fee or your bank details. It is a second fraud on the same victim.",
+  "image": "/images/scams/fraud-recovery-agent.jpg",
+  "oldPath": "/cyber-safe-list/fraud-recovery-agent"
+ },
+ {
+  "slug": "phishing-link-fraud",
+  "name": "Fraud Through Phishing Links",
+  "group": "Apps and devices",
+  "text": "Fake links are sent via email, SMS, or social media to trick users into entering sensitive data. These links often mimic trusted brands to steal your passwords, OTPs, or banking details.",
+  "image": "/images/scams/phishing-link-fraud.jpg",
+  "oldPath": "/cyber-safe-list/phishing-link-fraud"
+ },
+ {
+  "slug": "fraud-through-details-shared-with-known-person-relatives-friends",
+  "name": "Fraud Through Shared Details",
+  "group": "Identity",
+  "text": "Sometimes, trusted contacts misuse shared OTPs, PINs, or banking info, leading to unauthorized withdrawals or loans in your name.",
+  "image": "/images/scams/fraud-through-details-shared-with-known-person-relatives-fri.jpg",
+  "oldPath": "/cyber-safe-list/fraud-through-details-shared-with-known-person%2Frelatives%2Ffriends"
+ },
+ {
+  "slug": "fraud-using-cashback",
+  "name": "Fraud Using Cashback",
+  "group": "Jobs and money",
+  "text": "Scammers lure users with cashback offers that require clicking a link or installing an app—leading to data theft or financial loss.",
+  "image": "/images/scams/fraud-using-cashback.jpg",
+  "oldPath": "/cyber-safe-list/fraud-using-cashback"
+ },
+ {
+  "slug": "fraud-using-public-wi-fi",
+  "name": "Fraud Using Public Wi-Fi",
+  "group": "Apps and devices",
+  "text": "Cybercriminals exploit unsecured public Wi-Fi to intercept your data, steal passwords, or plant malware on your device.",
+  "image": "/images/scams/fraud-using-public-wi-fi.jpg",
+  "oldPath": "/cyber-safe-list/fraud-using-public-wi-fi"
+ },
+ {
+  "slug": "fraud-using-screen-sharing-apps",
+  "name": "Fraud Using Screen Sharing Apps",
+  "group": "Apps and devices",
+  "text": "Scammers ask you to install screen sharing apps to “help” you, but secretly monitor and access your private info, including banking credentials and OTPs.",
+  "image": "/images/scams/fraud-using-screen-sharing-apps.jpg",
+  "oldPath": "/cyber-safe-list/fraud-using-screen-sharing-apps"
+ },
+ {
+  "slug": "illegal-loan-app-scams",
+  "name": "Illegal Loan App Scams",
+  "group": "Apps and devices",
+  "text": "Unregistered loan apps offer instant money but harass borrowers with high interest, blackmail, or data threats if payments are delayed.",
+  "image": "/images/scams/illegal-loan-app-scams.jpg",
+  "oldPath": "/cyber-safe-list/illegal-loan-app-scams"
+ },
+ {
+  "slug": "impersonation-via-social-media",
+  "name": "Impersonation Via Social Media",
+  "group": "Identity",
+  "text": "Cybercriminals create fake social media profiles to impersonate someone you know and then ask for money, personal information, or OTPs under false pretenses.",
+  "image": "/images/scams/impersonation-via-social-media.jpg",
+  "oldPath": "/cyber-safe-list/impersonation-via-social-media"
+ },
+ {
+  "slug": "juice-jacking",
+  "name": "Juice Jacking",
+  "group": "Apps and devices",
+  "text": "Charging your phone at public USB ports can expose your data. Hackers embed malware in these ports to steal your information while your device charges.",
+  "image": "/images/scams/juice-jacking.jpg",
+  "oldPath": "/cyber-safe-list/juice-jacking"
+ },
+ {
+  "slug": "loans-through-fraud-papers",
+  "name": "Loans Through Fraud Papers",
+  "group": "Jobs and money",
+  "text": "Scammers use fake documents to apply for loans in your name, leaving you with the burden of repayment and a damaged credit score.",
+  "image": "/images/scams/loans-through-fraud-papers.jpg",
+  "oldPath": "/cyber-safe-list/loans-through-fraud-papers"
+ },
+ {
+  "slug": "lottery-fraud",
+  "name": "Lottery Fraud",
+  "group": "Jobs and money",
+  "text": "You receive a message claiming you won a lottery—but to ‘claim’ it, you're asked to pay taxes or share sensitive info. The prize never comes.",
+  "image": "/images/scams/lottery-fraud.jpg",
+  "oldPath": "/cyber-safe-list/lottery-fraud"
+ },
+ {
+  "slug": "malicious-application-scam",
+  "name": "Malicious Application Scam",
+  "group": "Apps and devices",
+  "text": "Scammers trick users into downloading apps that secretly steal personal data, track activities, or gain control over banking details.",
+  "image": "/images/scams/malicious-application-scam.jpg",
+  "oldPath": "/cyber-safe-list/malicious-application-scam"
+ },
+ {
+  "slug": "message-app-banking-fraud",
+  "name": "Message App Banking Fraud",
+  "group": "Apps and devices",
+  "text": "Fraudsters impersonate bank representatives on WhatsApp or other apps, luring users into sharing OTPs or clicking harmful links.",
+  "image": "/images/scams/message-app-banking-fraud.jpg",
+  "oldPath": "/cyber-safe-list/message-app-banking-fraud"
+ },
+ {
+  "slug": "multi-level-marketing-scams",
+  "name": "Multi Level Marketing Scams",
+  "group": "Jobs and money",
+  "text": "Disguised as business opportunities, these scams push you to invest and recruit others. In reality, only those at the top earn while others lose money.",
+  "image": "/images/scams/multi-level-marketing-scams.jpg",
+  "oldPath": "/cyber-safe-list/multi-level-marketing-scams"
+ },
+ {
+  "slug": "online-job-fraud",
+  "name": "Online Job Fraud",
+  "group": "Jobs and money",
+  "text": "Fraudsters offer fake job opportunities and ask for registration fees or personal details, only to vanish once the money is paid.",
+  "image": "/images/scams/online-job-fraud.jpg",
+  "oldPath": "/cyber-safe-list/online-job-fraud"
+ },
+ {
+  "slug": "online-shopping-fraud",
+  "name": "Online Shopping Fraud",
+  "group": "Shopping",
+  "text": "Fraudulent platforms sell fake or non-existent products. Once payment is made, customer support vanishes and refunds are impossible.",
+  "image": "/images/scams/online-shopping-fraud.jpg",
+  "oldPath": "/cyber-safe-list/online-shopping-fraud"
+ },
+ {
+  "slug": "overdraft-against-fd",
+  "name": "Overdraft Against FD",
+  "group": "Bank and cards",
+  "text": "Fraudsters take loans using your fixed deposit (FD) as collateral by forging documents or misusing your bank credentials.",
+  "image": "/images/scams/overdraft-against-fd.jpg",
+  "oldPath": "/cyber-safe-list/overdraft-against-fd"
+ },
+ {
+  "slug": "payment-spoofing-applications",
+  "name": "Payment Spoofing Applications",
+  "group": "Apps and devices",
+  "text": "Fake apps generate false payment confirmations or edited screenshots to trick sellers into believing payment was made.",
+  "image": "/images/scams/payment-spoofing-applications.jpg",
+  "oldPath": "/cyber-safe-list/payment-spoofing-applications"
+ },
+ {
+  "slug": "qr-code-scam",
+  "name": "QR Code Scam",
+  "group": "Shopping",
+  "text": "Scammers send or display malicious QR codes that, when scanned, either deduct money from your account or trick you into revealing sensitive data.",
+  "image": "/images/scams/qr-code-scam.jpg",
+  "oldPath": "/cyber-safe-list/qr-code-scam"
+ },
+ {
+  "slug": "sim-swap",
+  "name": "SIM Swap",
+  "group": "Calls and messages",
+  "text": "Fraudsters convince your mobile provider to issue a duplicate SIM, giving them control of your calls and SMS—letting them intercept OTPs and access your accounts.",
+  "image": "/images/scams/sim-swap.jpg",
+  "oldPath": "/cyber-safe-list/sim-swap"
+ },
+ {
+  "slug": "search-engine-fraud",
+  "name": "Search Engine Fraud",
+  "group": "Shopping",
+  "text": "Scammers run fake ads on search engines posing as real brands. Clicking on these misleading links can lead to phishing sites or tech support scams.",
+  "image": "/images/scams/search-engine-fraud.jpg",
+  "oldPath": "/cyber-safe-list/search-engine-fraud"
+ },
+ {
+  "slug": "social-welfare-scheme-fraud",
+  "name": "Social Welfare Scheme Fraud",
+  "group": "Jobs and money",
+  "text": "Scammers pretend to offer government subsidies or welfare schemes and ask for money, documents, or bank details to ‘process’ the claim.",
+  "image": "/images/scams/social-welfare-scheme-fraud.jpg",
+  "oldPath": "/cyber-safe-list/social-welfare-scheme-fraud"
+ },
+ {
+  "slug": "vishing-call-fraud",
+  "name": "Vishing Call Fraud",
+  "group": "Calls and messages",
+  "text": "Criminals pose as bank officials, police, or customer care and call to trick you into revealing OTPs, PINs, or account details under fake threats or offers.",
+  "image": "/images/scams/vishing-call-fraud.jpg",
+  "oldPath": "/cyber-safe-list/vishing-call-fraud"
+ },
+ {
+  "slug": "work-from-home-scam",
+  "name": "Work From Home Scam",
+  "group": "Jobs and money",
+  "text": "Victims are offered remote jobs with high pay, but are asked to pay deposits or buy kits—only to find the job doesn’t exist.",
+  "image": "/images/scams/work-from-home-scam.jpg",
+  "oldPath": "/cyber-safe-list/work-from-home-scam"
+ }
+]
