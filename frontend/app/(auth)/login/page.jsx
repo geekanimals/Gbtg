@@ -1,6 +1,7 @@
 import AuthFrame from '@/components/auth/AuthFrame';
 import GoogleButton from '@/components/auth/GoogleButton';
 import LoginForm from '@/components/auth/LoginForm';
+import SkipForMembers from '@/components/auth/SkipForMembers';
 import Notice from '@/components/ui/Notice';
 import { getSettings } from '@/lib/content';
 
@@ -21,6 +22,7 @@ export default async function LoginPage({ searchParams }) {
   const nextPage = isOwnPage(next) ? next : '/dashboard';
   return (
     <AuthFrame>
+      <SkipForMembers to={nextPage} />
       <div>
         <h1>Welcome back</h1>
         <p className="muted">Log in to see your tasks and groups.</p>

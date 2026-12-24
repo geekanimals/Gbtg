@@ -9,6 +9,7 @@ import CallBand from '@/components/sections/CallBand';
 import JoinBand from '@/components/sections/JoinBand';
 import PageCards from '@/components/sections/PageCards';
 import PhotoHero from '@/components/sections/PhotoHero';
+import JoinButton from '@/components/member/JoinButton';
 import Button from '@/components/ui/Button';
 import Card from '@/components/ui/Card';
 import Icon from '@/components/ui/Icon';
@@ -77,9 +78,14 @@ export default async function ProblemPage({ params }) {
           </p>
         }
       >
-        <Button href={`/signup?problem=${problem.id}`} variant="yellow">
+        <JoinButton
+          href={`/signup?problem=${problem.id}`}
+          memberHref={`/groups/${problem.slug}`}
+          memberLabel="Open the group"
+          variant="yellow"
+        >
           {problem.joinLabel}
-        </Button>
+        </JoinButton>
         {problem.proposal ? (
           <Button href={problem.proposal} variant="ghost" icon="download">
             Read the proposal (PDF)

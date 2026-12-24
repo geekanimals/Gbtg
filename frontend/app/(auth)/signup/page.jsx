@@ -1,5 +1,6 @@
 import AuthFrame from '@/components/auth/AuthFrame';
 import SignupForm from '@/components/auth/SignupForm';
+import SkipForMembers from '@/components/auth/SkipForMembers';
 import { getPartnerGroups, getSettings } from '@/lib/content';
 
 export const metadata = {
@@ -13,6 +14,7 @@ export default async function SignupPage({ searchParams }) {
   const [groups, { googleLogin }] = await Promise.all([getPartnerGroups(), getSettings()]);
   return (
     <AuthFrame>
+      <SkipForMembers to="/dashboard" />
       <SignupForm
         hasGoogle={googleLogin}
         firstProblem={problem}

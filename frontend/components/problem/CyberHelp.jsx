@@ -1,10 +1,11 @@
 import CallBand from '@/components/sections/CallBand';
 import ScamCard from '@/components/scams/ScamCard';
-import Button from '@/components/ui/Button';
+import JoinButton from '@/components/member/JoinButton';
 import Card from '@/components/ui/Card';
 import IconBadge from '@/components/ui/IconBadge';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
+import { problemById } from '@/data/problems';
 import { getScams } from '@/lib/content';
 
 const shown = ['atm-card-skimming', 'sim-swap', 'vishing-call-fraud'];
@@ -45,9 +46,14 @@ export default async function CyberHelp({ color }) {
             <h3>Become a {course.title}</h3>
             <p>{course.text}</p>
             <div className="card__end">
-              <Button href="/signup?problem=cyber" variant="line">
+              <JoinButton
+                href="/signup?problem=cyber"
+                memberHref={`/groups/${problemById.cyber.slug}`}
+                memberLabel="Open the group"
+                variant="line"
+              >
                 Put my name down
-              </Button>
+              </JoinButton>
             </div>
           </Card>
         ))}

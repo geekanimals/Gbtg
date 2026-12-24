@@ -5,6 +5,7 @@ const css = `
 .field__label{font-size:14px;font-weight:500}
 .field__label i{font-style:normal;font-weight:400;color:var(--mute)}
 .field input,.field select,.field textarea{width:100%;min-height:52px;padding:13px 16px;border:1px solid #b9c8bf;border-radius:12px;background-color:#fff}
+.field select{appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%2314241b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
 .field textarea{min-height:120px;resize:vertical}
 .field input::placeholder,.field textarea::placeholder{color:#66736b}
 .field input:focus,.field select:focus,.field textarea:focus{outline:3px solid var(--green);outline-offset:1px;border-color:var(--green)}

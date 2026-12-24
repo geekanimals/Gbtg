@@ -7,6 +7,7 @@ import OrganisationLogos from '@/components/sections/OrganisationLogos';
 import PhotoHero from '@/components/sections/PhotoHero';
 import ProblemTiles from '@/components/sections/ProblemTiles';
 import SongSection from '@/components/sections/SongSection';
+import JoinButton from '@/components/member/JoinButton';
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
@@ -61,9 +62,7 @@ export default async function HomePage() {
     <>
       <Style id="home" layer="page" css={css} />
       <PhotoHero tall image={head.image} title={head.title} text={head.text}>
-        <Button href="/signup" variant="yellow">
-          Join the movement
-        </Button>
+        <JoinButton variant="yellow">Join the movement</JoinButton>
         <Button href={site.songVideo} variant="ghost" icon="play">
           Watch the city song
         </Button>

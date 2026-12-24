@@ -1,3 +1,4 @@
+import JoinButton from '@/components/member/JoinButton';
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import Style from '@/components/ui/Style';
@@ -21,9 +22,7 @@ export default async function JoinBand({ title, text, children }) {
       <div className="actions">
         {children || (
           <>
-            <Button href="/signup" variant="yellow">
-              Join the movement
-            </Button>
+            <JoinButton variant="yellow">Join the movement</JoinButton>
             <Button href="/partners" variant="ghost">
               Partner with us
             </Button>

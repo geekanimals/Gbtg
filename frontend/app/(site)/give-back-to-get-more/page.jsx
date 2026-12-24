@@ -1,6 +1,6 @@
 import GuidePage, { guideMetadata } from '@/components/guides/GuidePage';
 import TaskCard from '@/components/member/TaskCard';
-import Button from '@/components/ui/Button';
+import JoinButton from '@/components/member/JoinButton';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import { getTasks } from '@/lib/content';
@@ -12,11 +12,7 @@ export default async function GetMorePage() {
   return (
     <GuidePage
       slug="give-back-to-get-more"
-      action={
-        <Button href="/signup" variant="yellow">
-          Join free
-        </Button>
-      }
+      action={<JoinButton variant="yellow">Join free</JoinButton>}
     >
       <Section background="var(--soft)">
         <SectionHead

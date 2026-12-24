@@ -3,6 +3,8 @@ import BadgeRow from '@/components/member/BadgeRow';
 import GroupTiles from '@/components/sections/GroupTiles';
 import JoinBand from '@/components/sections/JoinBand';
 import PhotoHero from '@/components/sections/PhotoHero';
+import JoinButton from '@/components/member/JoinButton';
+import VisitorsOnly from '@/components/member/VisitorsOnly';
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
@@ -20,12 +22,12 @@ export default async function MembersPage() {
   return (
     <>
       <PhotoHero image={head.image} title={head.title} text={head.text}>
-        <Button href="/signup" variant="yellow">
-          Join free
-        </Button>
-        <Button href="/login" variant="ghost">
-          Log in
-        </Button>
+        <JoinButton variant="yellow">Join free</JoinButton>
+        <VisitorsOnly>
+          <Button href="/login" variant="ghost">
+            Log in
+          </Button>
+        </VisitorsOnly>
       </PhotoHero>
       <Section>
         <SectionHead title="How it works" />
@@ -51,9 +53,7 @@ export default async function MembersPage() {
         <GroupTiles />
       </Section>
       <JoinBand title="Ready for your first task?" text="It takes two minutes to join.">
-        <Button href="/signup" variant="yellow">
-          Join free
-        </Button>
+        <JoinButton variant="yellow">Join free</JoinButton>
       </JoinBand>
     </>
   );
