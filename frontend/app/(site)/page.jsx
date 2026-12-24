@@ -13,12 +13,16 @@ import SectionHead from '@/components/ui/SectionHead';
 import Stat from '@/components/ui/Stat';
 import Style from '@/components/ui/Style';
 import TextLink from '@/components/ui/TextLink';
-import { didYouKnow } from '@/data/city';
-import { events } from '@/data/events';
-import { partnerGroups } from '@/data/partnerGroups';
-import { song } from '@/data/site';
-import { articles } from '@/lib/articles';
-import { organisations } from '@/lib/organisations';
+import {
+  getArticles,
+  getEvents,
+  getGurugramPage,
+  getHomePage,
+  getOrganisations,
+  getPageHead,
+  getPartnerGroups,
+  getSite,
+} from '@/lib/content';
 
 const css = `
 .home-tiles{padding-top:24px}
@@ -28,14 +32,18 @@ const css = `
 @media(max-width:760px){.home-tiles{padding-top:16px}}
 `;
 
-const cityNumbers = [
-  { value: '153', label: 'places prone to waterlogging' },
-  { value: '1,100–1,600', label: 'tonnes of waste a day, most of it untreated' },
-  { value: '32,755', label: 'cybercrime complaints in 2023' },
-  { value: '144 µg/m³', label: 'average PM2.5 in winter 2024–25, against a guideline of 15' },
-];
-
-export default function HomePage() {
+export default async function HomePage() {
+  const [articles, events, organisations, head, page, city, partnerGroups, site] =
+    await Promise.all([
+      getArticles(),
+      getEvents(),
+      getOrganisations(),
+      getPageHead('home'),
+      getHomePage(),
+      getGurugramPage(),
+      getPartnerGroups(),
+      getSite(),
+    ]);
   const pickerGroups = [
     'residents',
     'rwas',
@@ -44,22 +52,19 @@ export default function HomePage() {
     'ngos',
     'hospitals',
     'media',
-  ].map((slug) => partnerGroups.find((group) => group.slug === slug));
+  ]
+    .map((slug) => partnerGroups.find((group) => group.slug === slug))
+    .filter(Boolean);
   const publicBodies = organisations.filter((o) => o.category === 'government');
 
   return (
     <>
       <Style id="home" layer="page" css={css} />
-      <PhotoHero
-        tall
-        image="/images/site/hero-saplings.jpg"
-        title="Let’s fix Gurugram, together."
-        text="Join the citizen-powered movement solving the city’s biggest problems. Open to everyone who lives, works or studies here."
-      >
+      <PhotoHero tall image={head.image} title={head.title} text={head.text}>
         <Button href="/signup" variant="yellow">
           Join the movement
         </Button>
-        <Button href={song.video} variant="ghost" icon="play">
+        <Button href={site.songVideo} variant="ghost" icon="play">
           Watch the city song
         </Button>
       </PhotoHero>
@@ -71,16 +76,12 @@ export default function HomePage() {
       <Section>
         <div className="home-story">
           <div>
-            <h2>Gurugram gives us so much. Let’s give back.</h2>
+            <h2>{page.storyTitle}</h2>
             <TextLink href="/about">Read our story</TextLink>
           </div>
           <div>
-            <p className="lead">
-              Give Back To Gurugram brings residents, companies, schools and government to one
-              table. People bring problems. Others bring skills, money or time. We connect them,
-              start small and show what changed.
-            </p>
-            <p className="muted">It is a permanent city platform, not a one-time campaign.</p>
+            <p className="lead">{page.storyLead}</p>
+            <p className="muted">{page.storyText}</p>
           </div>
         </div>
       </Section>
@@ -92,7 +93,7 @@ export default function HomePage() {
           note="Reported figures. Each problem page lists where they come from."
         />
         <div className="grid-4">
-          {cityNumbers.map((item) => (
+          {page.numbers.map((item) => (
             <Stat key={item.value} {...item} color="var(--yellow)" labelColor="#fff" />
           ))}
         </div>
@@ -102,7 +103,7 @@ export default function HomePage() {
         <SectionHead
           title="Give back to get more"
           note="Tell us who you are. See what you can give, what you get and one simple first step."
-          linkLabel="See all 16 groups"
+          linkLabel="See all groups"
           linkHref="/partners"
         />
         <GiveAndGetPicker groups={pickerGroups} />
@@ -116,7 +117,7 @@ export default function HomePage() {
           linkHref="/events"
         />
         <div className="grid-3">
-          {events.map((event) => (
+          {events.slice(0, 3).map((event) => (
             <EventCard key={event.slug} event={event} />
           ))}
         </div>
@@ -134,7 +135,7 @@ export default function HomePage() {
 
       <Section background="var(--mint)">
         <SectionHead title="Did you know?" linkLabel="About Gurugram" linkHref="/gurugram" />
-        <FactCards facts={didYouKnow.slice(0, 3)} />
+        <FactCards facts={city.didYouKnow.slice(0, 3)} />
       </Section>
 
       <SongSection />

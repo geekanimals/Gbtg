@@ -6,12 +6,19 @@ import MetricRow from '@/components/member/MetricRow';
 import Panel from '@/components/ui/Panel';
 import RowList from '@/components/ui/RowList';
 import Style from '@/components/ui/Style';
-import { events } from '@/data/events';
-import { partnerGroups } from '@/data/partnerGroups';
 import { problemById, problems } from '@/data/problems';
-import { articles } from '@/lib/articles';
 import { reportedFigures } from '@/lib/cityFigures';
-import { organisations } from '@/lib/organisations';
+import {
+  getArticles,
+  getCityStats,
+  getEvents,
+  getOrganisations,
+  getPartnerGroups,
+  getProblems,
+  getProjects,
+  getSettings,
+} from '@/lib/content';
+import { hasEnded } from '@/lib/events';
 
 export const metadata = { title: 'City Dashboard' };
 
@@ -20,14 +27,25 @@ const css = `
 @media(max-width:1180px){.os-dash{grid-template-columns:minmax(0,1fr)}}
 `;
 
-export default function CityDashboardPage() {
+export default async function CityDashboardPage() {
+  const [articles, events, organisations, withFigures, projects, settings, stats, partnerGroups] =
+    await Promise.all([
+      getArticles(),
+      getEvents(),
+      getOrganisations(),
+      getProblems(),
+      getProjects(),
+      getSettings(),
+      getCityStats(),
+      getPartnerGroups(),
+    ]);
   return (
     <>
       <Style id="os-dash" layer="page" css={css} />
       <AppTitle title="City Dashboard" text="Figures, places and missions across Gurugram." />
       <div className="os-dash">
         <Panel background="var(--deep)" color="#fff">
-          <ScoreRing onDark />
+          <ScoreRing onDark score={settings.cityScore} note={settings.cityScoreNote || undefined} />
         </Panel>
         <Panel title="On the platform today">
           <MetricRow
@@ -35,7 +53,7 @@ export default function CityDashboardPage() {
               { icon: 'flag', value: problems.length, label: 'city missions' },
               {
                 icon: 'layers',
-                value: problems.filter((p) => p.proposal).length,
+                value: projects.length,
                 label: 'project proposals ready',
               },
               { icon: 'handshake', value: partnerGroups.length, label: 'kinds of partners' },
@@ -44,8 +62,16 @@ export default function CityDashboardPage() {
                 value: organisations.length,
                 label: 'organisations in the directory',
               },
-              { icon: 'calendar', value: events.length, label: 'events held' },
+              { icon: 'calendar', value: events.filter(hasEnded).length, label: 'events held' },
               { icon: 'newspaper', value: articles.length, label: 'articles published' },
+              // Shown from the first member on
+              ...(stats?.members
+                ? [
+                    { icon: 'users', value: stats.members, label: 'members' },
+                    { icon: 'circle-check', value: stats.tasksDone, label: 'checked tasks' },
+                    { icon: 'heart', value: stats.eventSeats, label: 'event seats taken' },
+                  ]
+                : []),
             ]}
           />
         </Panel>
@@ -54,7 +80,7 @@ export default function CityDashboardPage() {
         <MapWithMissions />
       </Panel>
       <Panel title="What the city is up against">
-        <MetricRow items={reportedFigures} />
+        <MetricRow items={reportedFigures(withFigures)} />
         <p className="muted" style={{ fontSize: 14 }}>
           Reported figures, not live data. Each problem page lists its sources.
         </p>
@@ -64,7 +90,7 @@ export default function CityDashboardPage() {
       </Panel>
       <Panel title="Recent activity" linkLabel="Events" linkHref="/events">
         <RowList
-          rows={events.map((event) => ({
+          rows={events.slice(0, 5).map((event) => ({
             icon: problemById[event.problem].icon,
             color: problemById[event.problem].color,
             title: event.title,

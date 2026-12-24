@@ -8,7 +8,7 @@ import SectionHead from '@/components/ui/SectionHead';
 import Style from '@/components/ui/Style';
 import Tag from '@/components/ui/Tag';
 import { problemById } from '@/data/problems';
-import { stories, storyBySlug } from '@/data/stories';
+import { getStories } from '@/lib/content';
 
 const css = `
 .story-points{display:grid;gap:28px;max-width:820px}
@@ -16,19 +16,25 @@ const css = `
 .story-note{max-width:820px;padding-top:20px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
 `;
 
-export function generateStaticParams() {
-  return stories.map((story) => ({ slug: story.slug }));
+const findStory = async (params) => {
+  const { slug } = await params;
+  return (await getStories()).find((story) => story.slug === slug);
+};
+
+export async function generateStaticParams() {
+  return (await getStories()).map((story) => ({ slug: story.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const story = storyBySlug[(await params).slug];
+  const story = await findStory(params);
   return story ? { title: story.title, description: story.initiative } : {};
 }
 
 export default async function StoryPage({ params }) {
-  const story = storyBySlug[(await params).slug];
+  const story = await findStory(params);
   if (!story) notFound();
   const problem = problemById[story.problem];
+  const others = (await getStories()).filter((other) => other.slug !== story.slug);
 
   return (
     <>
@@ -70,7 +76,7 @@ export default async function StoryPage({ params }) {
       </Section>
       <Section background="var(--soft)">
         <SectionHead title="More stories" linkLabel="All stories" linkHref="/stories" />
-        <StoryList stories={stories.filter((s) => s.slug !== story.slug).slice(0, 3)} />
+        <StoryList stories={others.slice(0, 3)} />
       </Section>
       <JoinBand />
     </>

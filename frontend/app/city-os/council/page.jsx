@@ -1,3 +1,4 @@
+import MeetingList from '@/components/city-os/MeetingList';
 import MissionSteps from '@/components/city-os/MissionSteps';
 import AppTitle from '@/components/layout/AppTitle';
 import Icon from '@/components/ui/Icon';
@@ -6,7 +7,7 @@ import RowList from '@/components/ui/RowList';
 import Style from '@/components/ui/Style';
 import Tag from '@/components/ui/Tag';
 import TickList from '@/components/ui/TickList';
-import { council } from '@/data/cityOs';
+import { getCityOsPage, getCouncilMembers, getMeetings } from '@/lib/content';
 
 export const metadata = { title: 'City Transformation Council' };
 
@@ -18,7 +19,13 @@ const css = `
 .capacities span{font-size:14px;color:var(--mute)}
 `;
 
-export default function CouncilPage() {
+export default async function CouncilPage() {
+  const [members, allMeetings, council] = await Promise.all([
+    getCouncilMembers(),
+    getMeetings(),
+    getCityOsPage(),
+  ]);
+  const meetings = allMeetings.filter((meeting) => meeting.group === 'council');
   return (
     <>
       <Style id="council" layer="page" css={css} />
@@ -52,9 +59,29 @@ export default function CouncilPage() {
               end: <Tag color="var(--united)">Open</Tag>,
             }))}
           />
-          <p className="muted">Members and the first meeting date will be announced here.</p>
+          {members.length === 0 && (
+            <p className="muted">Members and the first meeting date will be announced here.</p>
+          )}
         </Panel>
       </div>
+      {members.length > 0 && (
+        <Panel title="Members">
+          <RowList
+            rows={members.map((member) => ({
+              icon: 'user',
+              title: member.name,
+              text: member.interests
+                ? `${member.capacity}. Declared interests: ${member.interests}`
+                : member.capacity,
+            }))}
+          />
+        </Panel>
+      )}
+      {meetings.length > 0 && (
+        <Panel title="Meetings">
+          <MeetingList meetings={meetings} />
+        </Panel>
+      )}
       <Panel title="Path for every mission">
         <MissionSteps />
       </Panel>

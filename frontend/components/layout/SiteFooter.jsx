@@ -2,8 +2,8 @@ import Link from 'next/link';
 import NewsletterForm from '@/components/forms/NewsletterForm';
 import Style from '@/components/ui/Style';
 import { footerMenu } from '@/data/navigation';
-import { site, socials } from '@/data/site';
 import Brand from './Brand';
+import { getSite } from '@/lib/content';
 
 const css = `
 .site-footer{background:var(--deep);color:#fff;padding-block:clamp(56px,6vw,80px) 28px}
@@ -22,7 +22,8 @@ const css = `
 @media(max-width:560px){.site-footer__menus{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.site-footer__menus div:last-child{grid-column:1/-1}}
 `;
 
-export default function SiteFooter() {
+export default async function SiteFooter() {
+  const site = await getSite();
   return (
     <footer className="site-footer">
       <Style id="site-footer" css={css} />
@@ -30,10 +31,8 @@ export default function SiteFooter() {
         <div className="site-footer__top">
           <div className="site-footer__about">
             <Brand light />
-            <p className="site-footer__soft">
-              Everyone who benefits from Gurugram should be able to give something back.
-            </p>
-            <NewsletterForm title="Get city news by email" />
+            <p className="site-footer__soft">{site.footerText}</p>
+            <NewsletterForm title="Get The Gurugram Monthly by email" />
           </div>
 
           <nav className="site-footer__menus" aria-label="Footer menu">
@@ -51,7 +50,7 @@ export default function SiteFooter() {
               <h2>Connect</h2>
               <a href={`mailto:${site.email}`}>{site.email}</a>
               <a href={site.phoneLink}>{site.phone}</a>
-              {socials.map((social) => (
+              {site.socials.map((social) => (
                 <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer">
                   {social.label}
                 </a>

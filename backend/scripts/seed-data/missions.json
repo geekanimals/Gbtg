@@ -1,0 +1,82 @@
+[
+ {
+  "slug": "air",
+  "title": "Air Pollution Free Gurugram",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 1
+ },
+ {
+  "slug": "water",
+  "title": "Water Logging Free Gurugram",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 2
+ },
+ {
+  "slug": "clean",
+  "title": "Clean Gurugram",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 3
+ },
+ {
+  "slug": "education",
+  "title": "100% Education",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 4
+ },
+ {
+  "slug": "hunger",
+  "title": "Zero Hunger",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 5
+ },
+ {
+  "slug": "women",
+  "title": "Women Safe Gurugram",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 6
+ },
+ {
+  "slug": "cyber",
+  "title": "Cyber Safe Gurugram",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 7
+ },
+ {
+  "slug": "roads",
+  "title": "Roads & Traffic",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 8
+ },
+ {
+  "slug": "green",
+  "title": "Green Gurugram",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 9
+ },
+ {
+  "slug": "united",
+  "title": "United Gurugram",
+  "step": "Ask",
+  "tableStatus": "Forming",
+  "note": "The table is not formed yet. We are collecting asks from neighbourhoods and offers from partners.",
+  "order": 10
+ }
+]

@@ -37,7 +37,6 @@ img,svg,video{display:block;max-width:100%}
 .stack{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;justify-items:start;align-content:start}
 .stack>p,.stack>ul,.stack>ol,.stack>div{width:100%}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
-.actions--center{justify-content:center}
 .form-panel{padding:clamp(22px,2.8vw,40px);border-radius:24px;background:#fff}
 .form-panel--soft{background:var(--soft)}
 .form-panel--line{border:1px solid var(--line)}

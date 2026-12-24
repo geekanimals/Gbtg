@@ -1,12 +1,17 @@
-import scams from '@/data/content/scams.json';
-import { events } from '@/data/events';
 import { cityOsMenu } from '@/data/navigation';
-import { partnerGroups } from '@/data/partnerGroups';
 import { problems } from '@/data/problems';
 import { site } from '@/data/site';
-import { stories } from '@/data/stories';
-import { articles } from '@/lib/articles';
-import { organisations } from '@/lib/organisations';
+import {
+  getArticles,
+  getBusinesses,
+  getEvents,
+  getIdeas,
+  getNewsletters,
+  getOrganisations,
+  getPartnerGroups,
+  getScams,
+  getStories,
+} from '@/lib/content';
 
 const pages = [
   '',
@@ -17,18 +22,50 @@ const pages = [
   '/stories',
   '/events',
   '/news',
+  '/newsletters',
   '/media',
   '/get-involved',
   '/partners',
   '/register-neighbourhood',
   '/donate',
+  '/action-ledger',
+  '/ideas',
+  '/volunteer',
+  '/benefits',
+  '/give-back-to-get-more',
+  '/visit',
+  '/anthem',
+  '/gurus',
+  '/your-city',
+  '/businesses',
   '/directory',
   '/members',
   '/signup',
   '/privacy',
 ];
 
-export default function sitemap() {
+export default async function sitemap() {
+  const [
+    articles,
+    events,
+    organisations,
+    scams,
+    stories,
+    partnerGroups,
+    ideas,
+    newsletters,
+    businesses,
+  ] = await Promise.all([
+    getArticles(),
+    getEvents(),
+    getOrganisations(),
+    getScams(),
+    getStories(),
+    getPartnerGroups(),
+    getIdeas(),
+    getNewsletters(),
+    getBusinesses(),
+  ]);
   const list = (folder, items) => items.map((item) => `/${folder}/${item.slug}`);
   const paths = [
     ...pages,
@@ -39,6 +76,9 @@ export default function sitemap() {
     ...list('events', events),
     ...list('partners', partnerGroups),
     ...list('directory', organisations),
+    ...list('ideas', ideas),
+    ...list('newsletters', newsletters),
+    ...list('businesses', businesses),
   ];
   return [
     ...paths.map((path) => ({ url: `${site.url}${path}` })),

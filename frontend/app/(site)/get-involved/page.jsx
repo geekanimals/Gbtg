@@ -7,7 +7,7 @@ import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import Style from '@/components/ui/Style';
 import { problems } from '@/data/problems';
-import { site } from '@/data/site';
+import { getInvolvePage, getPageHead, getSite } from '@/lib/content';
 
 export const metadata = {
   title: 'Get Involved',
@@ -21,52 +21,14 @@ const css = `
 .contact-lines svg{flex:none;color:var(--green)}
 `;
 
-const ways = [
-  {
-    title: 'Volunteer',
-    text: 'A few hours at a drive, survey or session.',
-    icon: 'hand-heart',
-    href: '#write',
-    linkLabel: 'Write to us',
-  },
-  {
-    title: 'Become a partner',
-    text: 'Bring your company, school or NGO.',
-    icon: 'handshake',
-    href: '/partners',
-  },
-  {
-    title: 'Register your neighbourhood',
-    text: 'Turn a local problem into a funded project.',
-    icon: 'house',
-    href: '/register-neighbourhood',
-  },
-  {
-    title: 'Suggest a solution',
-    text: 'You have seen something work. Share it.',
-    icon: 'sparkles',
-    href: '#write',
-    linkLabel: 'Write to us',
-  },
-  {
-    title: 'Host an event',
-    text: 'Offer a school, office or park. We help you plan.',
-    icon: 'calendar',
-    href: '/events#host',
-  },
-  { title: 'Donate', text: 'Fund one fix and follow it.', icon: 'piggy-bank', href: '/donate' },
-];
-
-export default function GetInvolvedPage() {
+export default async function GetInvolvedPage() {
+  const head = await getPageHead('get-involved');
+  const [page, site] = await Promise.all([getInvolvePage(), getSite()]);
   return (
     <>
-      <PhotoHero
-        image="/images/site/clean-drive.jpg"
-        title="Be part of the change Gurugram needs."
-        text="Give time, skills, space or funds. Start with whatever you have."
-      />
+      <PhotoHero image={head.image} title={head.title} text={head.text} />
       <Section>
-        <PageCards items={ways} />
+        <PageCards items={page.ways} />
       </Section>
       <Section background="var(--mint)" id="write">
         <Style id="get-involved" layer="page" css={css} />
@@ -87,6 +49,7 @@ export default function GetInvolvedPage() {
           </div>
           <div className="form-panel">
             <RequestForm
+              type="involve"
               subject="I want to get involved"
               fields={[
                 { name: 'name', label: 'Your name', required: true, autoComplete: 'name' },

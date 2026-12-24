@@ -1,0 +1,150 @@
+[
+ {
+  "slug": "home",
+  "name": "Home",
+  "title": "Let’s fix Gurugram, together.",
+  "text": "Join the citizen-powered movement solving the city’s biggest problems. Open to everyone who lives, works or studies here.",
+  "image": "/images/site/hero-saplings.jpg",
+  "order": 1
+ },
+ {
+  "slug": "about",
+  "name": "About us",
+  "title": "It starts with people who live here.",
+  "text": "We bring residents, corporates and authorities together to solve what Gurugram struggles with most.",
+  "image": "/images/site/community.jpg",
+  "order": 2
+ },
+ {
+  "slug": "gurugram",
+  "name": "About Gurugram",
+  "title": "From Millennium City to Mission City",
+  "text": "A village named after a teacher, now one of India’s busiest cities. Here is what it is, and what it needs.",
+  "image": "/images/site/city-skyline.jpg",
+  "order": 3
+ },
+ {
+  "slug": "problems",
+  "name": "Problems & Solutions",
+  "title": "Ten problems. One city working on them.",
+  "text": "Pick the one you care about. Each page shows what is wrong, what is being done and how to help.",
+  "image": "",
+  "order": 4
+ },
+ {
+  "slug": "scams",
+  "name": "Scam library ({count} is the number of scams)",
+  "title": "{count} scams, explained simply.",
+  "text": "Search by name or by what happened to you.",
+  "image": "",
+  "order": 5
+ },
+ {
+  "slug": "stories",
+  "name": "Success Stories",
+  "title": "What was done, and who did it.",
+  "text": "Work with schools, companies, hospitals and the police across the city.",
+  "image": "",
+  "order": 6
+ },
+ {
+  "slug": "events",
+  "name": "Events",
+  "title": "Be part of the change. Come to an event.",
+  "text": "Clean-ups, walks, workshops and city gatherings.",
+  "image": "/images/problems/education-hero.jpg",
+  "order": 7
+ },
+ {
+  "slug": "news",
+  "name": "City News",
+  "title": "City news",
+  "text": "Updates, explainers and stories, sorted by problem.",
+  "image": "",
+  "order": 8
+ },
+ {
+  "slug": "media",
+  "name": "Media Library",
+  "title": "Media library",
+  "text": "Campaign pictures, event posters and press cuttings.",
+  "image": "",
+  "order": 9
+ },
+ {
+  "slug": "directory",
+  "name": "City Directory",
+  "title": "Find who does what in Gurugram.",
+  "text": "Public bodies, companies, schools, NGOs and media we have profiled. A profile is not an endorsement and does not mean a signed partnership.",
+  "image": "",
+  "order": 10
+ },
+ {
+  "slug": "partners",
+  "name": "Partners",
+  "title": "Give back to get more.",
+  "text": "Bring what you can. Ask for what you need. Find your group below.",
+  "image": "/images/site/hero-saplings.jpg",
+  "order": 11
+ },
+ {
+  "slug": "members",
+  "name": "Members Only",
+  "title": "Your city, your impact.",
+  "text": "Do small tasks near home, earn points and see what your neighbourhood has done.",
+  "image": "/images/site/hero-saplings.jpg",
+  "order": 12
+ },
+ {
+  "slug": "get-involved",
+  "name": "Get Involved",
+  "title": "Be part of the change Gurugram needs.",
+  "text": "Give time, skills, space or funds. Start with whatever you have.",
+  "image": "/images/site/clean-drive.jpg",
+  "order": 13
+ },
+ {
+  "slug": "register-neighbourhood",
+  "name": "Register Your Neighbourhood",
+  "title": "Bring your neighbourhood’s ideas to life.",
+  "text": "A six-month programme with Neighbourhoods of the Future, for 20 to 25 communities.",
+  "image": "/images/problems/united-1.jpg",
+  "order": 14
+ },
+ {
+  "slug": "donate",
+  "name": "Donate",
+  "title": "Fund a fix, not a slogan.",
+  "text": "Choose one problem, or let us send it where it is needed most.",
+  "image": "/images/problems/green-hero.jpg",
+  "order": 15
+ },
+ {
+  "slug": "ideas",
+  "name": "Campaigns and solutions",
+  "title": "Ideas from people who live here.",
+  "text": "Members start campaigns and propose solutions. Support one, or share your own.",
+  "order": 16
+ },
+ {
+  "slug": "action-ledger",
+  "name": "Action Ledger",
+  "title": "See where every rupee goes.",
+  "text": "Money given to Give Back To Gurugram, and what it was used for.",
+  "order": 17
+ },
+ {
+  "slug": "businesses",
+  "name": "Local businesses",
+  "title": "Eat, shop and book where the city wins.",
+  "text": "Local businesses that support Gurugram, with offers for our members.",
+  "order": 18
+ },
+ {
+  "slug": "newsletters",
+  "name": "The Gurugram Monthly (newsletter)",
+  "title": "The Gurugram Monthly",
+  "text": "The city’s official unofficial digest: what happened this month, who stepped up and what changed.",
+  "order": 19
+ }
+]

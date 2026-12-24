@@ -1,9 +1,3 @@
-import organisations from '@/data/content/organisations.json';
-
-export { organisations };
-
-export const organisationBySlug = Object.fromEntries(organisations.map((o) => [o.slug, o]));
-
 export const organisationTypes = [
   { value: 'government', label: 'Government' },
   { value: 'corporates', label: 'Corporates and banks' },

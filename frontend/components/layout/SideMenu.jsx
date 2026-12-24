@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useEffect, useRef } from 'react';
 import Icon from '@/components/ui/Icon';
 import Style from '@/components/ui/Style';
 
@@ -21,18 +22,30 @@ const css = `
 }
 `;
 
+// withPagesBelow: the entry stays marked on the pages under its address.
+const isOpen = (item, pathname) =>
+  pathname === item.href || (item.withPagesBelow && pathname.startsWith(`${item.href}/`));
+
 // Left menu of the member area, City OS and admin. On phones it becomes a row you can swipe.
 export default function SideMenu({ title, label, items }) {
   const pathname = usePathname();
+  const menu = useRef(null);
+
+  // On phones the row starts at the open page, not at the first one.
+  useEffect(() => {
+    const open = menu.current.querySelector('[aria-current]');
+    if (open) menu.current.scrollLeft = open.offsetLeft - menu.current.offsetLeft - 20;
+  }, [pathname]);
+
   return (
-    <nav className="side-menu" aria-label={label}>
+    <nav ref={menu} className="side-menu" aria-label={label}>
       <Style id="side-menu" css={css} />
       <p className="side-menu__title">{title}</p>
       {items.map((item, index) => {
         const startsGroup = item.group && !items[index - 1]?.group;
         return (
           <SideMenuRow key={item.href + item.label} line={startsGroup}>
-            <Link href={item.href} aria-current={pathname === item.href ? 'page' : undefined}>
+            <Link href={item.href} aria-current={isOpen(item, pathname) ? 'page' : undefined}>
               <Icon name={item.icon} size={20} />
               {item.label}
             </Link>

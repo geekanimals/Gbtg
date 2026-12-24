@@ -188,5 +188,3 @@ export const stories = [
     ],
   },
 ];
-
-export const storyBySlug = Object.fromEntries(stories.map((s) => [s.slug, s]));

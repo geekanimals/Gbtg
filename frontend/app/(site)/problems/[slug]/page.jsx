@@ -18,9 +18,9 @@ import SectionHead from '@/components/ui/SectionHead';
 import Stat from '@/components/ui/Stat';
 import Style from '@/components/ui/Style';
 import TickList from '@/components/ui/TickList';
-import details from '@/data/content/problem-details.json';
-import { problemBySlug, problems } from '@/data/problems';
+import { problems } from '@/data/problems';
 import { relatedArticles } from '@/lib/articles';
+import { getArticles, getProblems } from '@/lib/content';
 
 const css = `
 .problem-badge{display:flex;align-items:center;gap:10px;width:fit-content;padding:10px 18px;border-radius:999px;color:#fff;font-size:15px;font-weight:500}
@@ -39,12 +39,17 @@ const css = `
 
 const partIcons = ['target', 'map', 'search', 'building-2', 'megaphone'];
 
+const findProblem = async (params) => {
+  const { slug } = await params;
+  return (await getProblems()).find((problem) => problem.slug === slug);
+};
+
 export function generateStaticParams() {
   return problems.map((problem) => ({ slug: problem.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const problem = problemBySlug[(await params).slug];
+  const problem = await findProblem(params);
   if (!problem) return {};
   return {
     title: problem.name,
@@ -54,9 +59,9 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function ProblemPage({ params }) {
-  const problem = problemBySlug[(await params).slug];
+  const problem = await findProblem(params);
   if (!problem) notFound();
-  const detail = details[problem.id];
+  const related = relatedArticles(await getArticles(), problem.id);
 
   return (
     <>
@@ -95,7 +100,7 @@ export default async function ProblemPage({ params }) {
       )}
 
       <Section>
-        <ProblemFacts problem={problem} detail={detail} />
+        <ProblemFacts problem={problem} />
       </Section>
 
       <Section background={problem.color} color="#fff">
@@ -113,7 +118,11 @@ export default async function ProblemPage({ params }) {
         <div className="problem-parts">
           {problem.solution.map((part, index) => (
             <Card key={part.title}>
-              <IconBadge name={partIcons[index]} background={problem.color} color="#fff" />
+              <IconBadge
+                name={partIcons[index % partIcons.length]}
+                background={problem.color}
+                color="#fff"
+              />
               <h3>{part.title}</h3>
               <p>{part.text}</p>
             </Card>
@@ -149,9 +158,9 @@ export default async function ProblemPage({ params }) {
 
       <Section background="var(--soft)" id="help">
         <SectionHead title="Ways to help" />
-        {detail && problem.id !== 'cyber' && (
+        {problem.join.length > 0 && problem.id !== 'cyber' && (
           <div style={{ maxWidth: 860 }}>
-            <TickList items={detail.join} color={problem.color} />
+            <TickList items={problem.join} color={problem.color} />
           </div>
         )}
         <PageCards
@@ -192,7 +201,7 @@ export default async function ProblemPage({ params }) {
       <Section>
         <SectionHead title="Read more" linkLabel="All stories" linkHref="/news" />
         <div className="grid-3">
-          {relatedArticles(problem.id).map((article) => (
+          {related.map((article) => (
             <ArticleCard key={article.slug} article={article} />
           ))}
         </div>

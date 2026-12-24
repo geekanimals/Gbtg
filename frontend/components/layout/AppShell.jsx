@@ -2,7 +2,7 @@ import SideMenu from './SideMenu';
 import Style from '@/components/ui/Style';
 
 const css = `
-.app-shell{background:var(--soft)}
+.app-shell{min-height:calc(100vh - var(--header-height));background:var(--soft)}
 .app-shell__inner{display:grid;grid-template-columns:248px minmax(0,1fr);gap:40px;max-width:calc(var(--page-width) + 2*var(--side-space));margin-inline:auto;padding:40px var(--side-space) 96px}
 .app-shell__content{display:grid;gap:26px;align-content:start;min-width:0}
 .app-shell__content>*{min-width:0}

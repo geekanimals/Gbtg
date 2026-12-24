@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import { useMember } from '@/components/member/MemberProvider';
 import Button from '@/components/ui/Button';
 import Icon from '@/components/ui/Icon';
 import Style from '@/components/ui/Style';
@@ -22,16 +23,19 @@ const css = `
 .site-header__item[data-open=true]>a{color:var(--green-strong)}
 .site-header__item[data-open=true]>button svg{transform:rotate(180deg)}
 .site-header__actions{display:flex;align-items:center;gap:10px}
+.site-header__actions .button{white-space:nowrap}
 .site-header__login{padding:10px 12px;font-size:15px;font-weight:500}
 .site-header__login:hover{color:var(--green-strong)}
 .site-header__toggle{display:none;width:46px;height:46px;align-items:center;justify-content:center;cursor:pointer}
 .site-header__join-rest{margin-left:-5px}
 @media(max-width:1399px){.site-header__join-rest{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 @media(max-width:1219px){.site-header__menu,.site-header__login{display:none}.site-header__toggle{display:flex}.site-header__bar{padding-block:12px}}
-@media(max-width:400px){.site-header__bar{gap:8px}.site-header__actions{gap:4px}}
+@media(max-width:400px){.site-header__bar{gap:8px}.site-header__actions{gap:4px}.site-header__actions .button{gap:6px;padding-inline:14px}}
+@media(max-width:359px){.site-header__actions .button svg{display:none}}
 `;
 
 export default function SiteHeader() {
+  const { user } = useMember();
   const [openPanel, setOpenPanel] = useState(null);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -102,12 +106,20 @@ export default function SiteHeader() {
         </nav>
 
         <div className="site-header__actions">
-          <Link className="site-header__login" href="/login">
-            Log in
-          </Link>
-          <Button href="/signup" small>
-            Join<span className="site-header__join-rest">the movement</span>
-          </Button>
+          {user ? (
+            <Button href="/dashboard" small icon="user">
+              My GBTG
+            </Button>
+          ) : (
+            <>
+              <Link className="site-header__login" href="/login">
+                Log in
+              </Link>
+              <Button href="/signup" small>
+                Join<span className="site-header__join-rest">the movement</span>
+              </Button>
+            </>
+          )}
           <button
             type="button"
             className="site-header__toggle"

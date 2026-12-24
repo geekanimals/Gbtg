@@ -6,7 +6,8 @@ import RichText from '@/components/ui/RichText';
 import Section from '@/components/ui/Section';
 import Style from '@/components/ui/Style';
 import Tag from '@/components/ui/Tag';
-import { organisationBySlug, organisations, typeLabel } from '@/lib/organisations';
+import { getOrganisations } from '@/lib/content';
+import { typeLabel } from '@/lib/organisations';
 
 const css = `
 .organisation{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start}
@@ -19,19 +20,24 @@ const css = `
 @media(max-width:860px){.organisation{grid-template-columns:minmax(0,1fr)}.organisation__side{position:static}.organisation__side .photo{max-width:260px}}
 `;
 
-export function generateStaticParams() {
-  return organisations.map((organisation) => ({ slug: organisation.slug }));
+const findOrganisation = async (params) => {
+  const { slug } = await params;
+  return (await getOrganisations()).find((organisation) => organisation.slug === slug);
+};
+
+export async function generateStaticParams() {
+  return (await getOrganisations()).map((organisation) => ({ slug: organisation.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const organisation = organisationBySlug[(await params).slug];
+  const organisation = await findOrganisation(params);
   return organisation
     ? { title: organisation.name, description: organisation.summary.slice(0, 160) }
     : {};
 }
 
 export default async function OrganisationPage({ params }) {
-  const organisation = organisationBySlug[(await params).slug];
+  const organisation = await findOrganisation(params);
   if (!organisation) notFound();
 
   return (

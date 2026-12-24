@@ -1,3 +1,4 @@
+import ReportList from '@/components/city-os/ReportList';
 import TrendBars from '@/components/city-os/TrendBars';
 import AppTitle from '@/components/layout/AppTitle';
 import Button from '@/components/ui/Button';
@@ -5,8 +6,8 @@ import EmptyState from '@/components/ui/EmptyState';
 import Icon from '@/components/ui/Icon';
 import Panel from '@/components/ui/Panel';
 import Style from '@/components/ui/Style';
-import { reportedTrends } from '@/data/cityOs';
 import { problemById, problems } from '@/data/problems';
+import { getCityOsPage, getReports } from '@/lib/content';
 
 export const metadata = { title: 'Impact Reports' };
 
@@ -18,7 +19,8 @@ const css = `
 .report-files svg:last-child{margin-left:auto;color:var(--mute)}
 `;
 
-export default function ReportsPage() {
+export default async function ReportsPage() {
+  const [reports, { trends }] = await Promise.all([getReports(), getCityOsPage()]);
   return (
     <>
       <Style id="reports" layer="page" css={css} />
@@ -28,21 +30,25 @@ export default function ReportsPage() {
           Figures reported before the missions began. Later reports will be compared with these.
         </p>
         <div className="grid-3">
-          {reportedTrends.map((trend) => (
+          {trends.map((trend) => (
             <TrendBars key={trend.title} trend={trend} color={problemById[trend.problem].color} />
           ))}
         </div>
       </Panel>
       <Panel title="Results">
-        <EmptyState
-          icon="file-text"
-          title="No impact report yet"
-          text="The first one comes after the first mission finishes its 90 days and the results are checked on site."
-        >
-          <Button href="/city-os/missions" variant="line">
-            See the missions
-          </Button>
-        </EmptyState>
+        {reports.length > 0 ? (
+          <ReportList reports={reports} />
+        ) : (
+          <EmptyState
+            icon="file-text"
+            title="No impact report yet"
+            text="The first one comes after the first mission finishes its 90 days and the results are checked on site."
+          >
+            <Button href="/city-os/missions" variant="line">
+              See the missions
+            </Button>
+          </EmptyState>
+        )}
       </Panel>
       <Panel title="The 2025 proposals">
         <ul className="report-files">

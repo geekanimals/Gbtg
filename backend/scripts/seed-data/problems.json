@@ -1,0 +1,1748 @@
+[
+ {
+  "slug": "air",
+  "title": "Air Pollution Free Gurugram",
+  "tagline": "Toxic air is choking Gurugram. It’s time we give our city a breath of fresh air.",
+  "image": "/images/problems/air-hero.jpg",
+  "sideImage": "/images/problems/air-1.jpg",
+  "joinLabel": "Join the Clean Air Movement",
+  "places": [
+   "NH-8",
+   "Dwarka Expressway",
+   "Sohna Road",
+   "MG Road"
+  ],
+  "causes": [
+   "Diesel traffic and highway congestion",
+   "Construction dust and debris",
+   "Open burning, plus winter crop smoke"
+  ],
+  "vision": "A city where children play under blue skies and every colony helps bring the AQI down.",
+  "solution": [
+   {
+    "title": "Miyawaki forests",
+    "text": "Dusty land turned into dense native micro-forests."
+   },
+   {
+    "title": "Construction dust control",
+    "text": "Mist cannons, barricades and green mesh."
+   },
+   {
+    "title": "Real-time AQI monitors",
+    "text": "Boards outside schools, hospitals and markets."
+   },
+   {
+    "title": "Clean mobility",
+    "text": "EV fleets, carpooling and pooled school buses."
+   },
+   {
+    "title": "Green rooftops",
+    "text": "Unused roofs turned into breathing spaces."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Breathe Again Zones",
+    "text": "Adopt a green space at your RWA or school"
+   },
+   {
+    "title": "Art for Air",
+    "text": "Installations made from captured soot"
+   },
+   {
+    "title": "My AQI, My Area",
+    "text": "RWAs compete for the clean air badge"
+   },
+   {
+    "title": "Clean Air Creators",
+    "text": "Student climate-tech workshops"
+   },
+   {
+    "title": "Green Miles",
+    "text": "A mobility challenge for offices"
+   }
+  ],
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_244813c8f211458b90c5711fa3579945.pdf",
+  "nominate": "Nominate a school",
+  "question": "Want to host a clean air zone or an art project?",
+  "isNewCampaign": false,
+  "summary": "In winter, PM2.5 often crosses 200 µg/m³. Schools move indoors, clinics fill up and the city loses its outdoor life for months.",
+  "stats": [
+   {
+    "value": "144 µg/m³",
+    "label": "average PM2.5 in winter 2024–25"
+   },
+   {
+    "value": "15 µg/m³",
+    "label": "WHO 24-hour guideline"
+   },
+   {
+    "value": "70%",
+    "label": "of pollution from transport and construction dust"
+   },
+   {
+    "value": "23%",
+    "label": "more respiratory illness in peak months"
+   }
+  ],
+  "goals": [
+   {
+    "value": "25%",
+    "label": "lower AQI in pilot areas"
+   },
+   {
+    "value": "10,000",
+    "label": "trees planted"
+   },
+   {
+    "value": "50+",
+    "label": "localities monitored"
+   }
+  ],
+  "detail": [
+   {
+    "type": "p",
+    "text": "Gurugram experiences chronic air quality breaches, especially during winter months, with PM2.5 levels frequently exceeding 200 µg/m³, far surpassing the WHO guideline of 15 µg/m³."
+   },
+   {
+    "type": "h",
+    "text": "Where Is It Happening?"
+   },
+   {
+    "type": "p",
+    "text": "Major hotspots include NH-8, Dwarka Expressway, Sohna Road, and MG Road, where heavy vehicular emissions combine with construction dust and seasonal agricultural fires. Local data confirms these as top pollution zones in Gurugram."
+   },
+   {
+    "type": "h",
+    "text": "Why It Happens"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Traffic Emissions & Highway Congestion: High density of diesel vehicles on expressways; tailpipe emissions and outdated vehicles contribute significantly to PM2.5 and NO₂.",
+     "Construction Dust & C&D Waste: Continuous development releases road dust and particulate pollution into the ambient air.",
+     "Nearby Agrarian Smoke: Winter stubble burning in Punjab and Haryana adds transboundary pollutants, especially fine particulates.",
+     "Open Burning & Waste Mismanagement: Illegal garbage and C&D debris burning, especially on incomplete sites, adds to smog and particulate load."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Frequent air quality alerts force schools to conduct indoor-only classes.",
+     "Health clinics report rising rates of asthma and respiratory infections in children and the elderly.",
+     "Reduced outdoor activity undermines cohesive civic engagement and community life.",
+     "High NO₂ and PM2.5 levels damage visibility and disrupt travel along major highways during peak haze seasons"
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Opportunity for Intervention"
+   },
+   {
+    "type": "p",
+    "text": "Deploy Anti-Smog Guns & Vacuum Road Sweepers"
+   },
+   {
+    "type": "p",
+    "text": "Launch a Citizen Air-Quality Monitoring App"
+   },
+   {
+    "type": "p",
+    "text": "Create Green Buffers Along Expressways & Industrial Zones"
+   },
+   {
+    "type": "p",
+    "text": "Ban & Monitor Open Burning at Sector-Level"
+   },
+   {
+    "type": "p",
+    "text": "Enforce Dust-Free Construction Protocols"
+   },
+   {
+    "type": "p",
+    "text": "Distribute Air Purifier Kits to Clinics & Schools"
+   },
+   {
+    "type": "p",
+    "text": "Run Air Awareness Drives in RWAs & Schools"
+   },
+   {
+    "type": "p",
+    "text": "Crowdfund AQI Display Boards at Key Intersections"
+   }
+  ],
+  "join": [
+   "Volunteer for plantation drives in traffic-heavy and dust-prone areas.",
+   "Sponsor or install vertical gardens on public walls and flyovers.",
+   "Join #CarFreeGurugram campaigns and pledge one car-free day per week.",
+   "Conduct awareness drives on anti-idling near schools and offices.",
+   "Report construction sites or fires violating dust and smoke norms."
+  ],
+  "sources": [
+   "https://timesofindia.indiatimes.com/city/gurgaon/no2-levels-in-citys-air-three-times-higher-than-safe-limits/articleshow/121683478.cms",
+   "https://wwfin.awsassets.panda.org/downloads/air_pollution_in_gurugram_causes_effects_and_solutions_fnl.pdf",
+   "https://www.reuters.com/world/india/indian-farmers-arrested-burning-crop-waste-pollution-rises-north-india-2024-10-22/",
+   "https://www.undp.org/sites/g/files/zskgke326/files/2025-02/multi-sectoral_action_plan_for_air_pollution_mitigation_in_gurugram_india_2025-2030.pdf",
+   "https://www.undp.org/sites/g/files/zskgke326/files/2025-06/hyperlocal_mapping_of_air_pollution_and_ghg_emissions_in_gurugram.pdf"
+  ],
+  "order": 1
+ },
+ {
+  "slug": "water",
+  "title": "Water Logging Free Gurugram",
+  "tagline": "Every monsoon, Gurugram floods. Not from rivers, but from blocked drains and broken planning.",
+  "image": "/images/problems/water-hero.jpg",
+  "sideImage": "/images/problems/water-1.jpg",
+  "joinLabel": "Join the Solution",
+  "places": [
+   "Sohna Road",
+   "IFFCO Chowk",
+   "Cyber City",
+   "Palam Vihar",
+   "Sector 45"
+  ],
+  "causes": [
+   "Drains blocked, broken or missing",
+   "Construction over natural water channels",
+   "Ponds and wetlands lost to building"
+  ],
+  "vision": "A city where roads stay dry in heavy rain, and every shower refills the ground beneath us.",
+  "solution": [
+   {
+    "title": "Khambhati Kuva revival",
+    "text": "Old recharge wells cleaned and made to work again."
+   },
+   {
+    "title": "Urban recharge wells",
+    "text": "Pits near malls, parks and colonies where runoff is highest."
+   },
+   {
+    "title": "Stormwater audits",
+    "text": "Experts check flood-prone zones and suggest fixes."
+   },
+   {
+    "title": "Campus harvesting",
+    "text": "Rooftop and surface recharge for offices and schools."
+   },
+   {
+    "title": "Ecobloc drains",
+    "text": "Recycled-plastic drains that capture rainwater."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Map My Drain",
+    "text": "Residents map every blocked drain"
+   },
+   {
+    "title": "Rain Garden Challenge",
+    "text": "Sponsor a green absorption zone"
+   },
+   {
+    "title": "Stay Dry Alerts",
+    "text": "Flood warnings on WhatsApp"
+   },
+   {
+    "title": "Art for Drain Revival",
+    "text": "Murals that keep drains visible and clean"
+   },
+   {
+    "title": "Corporate Water Warriors",
+    "text": "Water projects at the workplace"
+   }
+  ],
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_218c525d644f466b8f534e70d068ad39.pdf",
+  "nominate": "Nominate a colony",
+  "question": "Want to map a flood zone or build a rain garden?",
+  "isNewCampaign": false,
+  "summary": "Roads turn into rivers, homes are waterlogged and office districts grind to a halt. Natural channels, johads and green buffers have been built over or filled with debris.",
+  "stats": [
+   {
+    "value": "153",
+    "label": "waterlogging-prone locations across the city"
+   },
+   {
+    "value": "18 to 50",
+    "label": "rise in minor flooding spots"
+   },
+   {
+    "value": "₹503 crore",
+    "label": "spent on drains and sewers, 2016–25"
+   },
+   {
+    "value": "400",
+    "label": "distress calls in one 2025 monsoon event"
+   }
+  ],
+  "goals": [
+   {
+    "value": "100+",
+    "label": "recharge wells"
+   },
+   {
+    "value": "3 km",
+    "label": "of drains restored"
+   },
+   {
+    "value": "50%",
+    "label": "fewer flooded stretches in pilot zones"
+   }
+  ],
+  "detail": [
+   {
+    "type": "p",
+    "text": "Every monsoon, Gurugram transforms into a floodplain. Roads turn into rivers, homes are waterlogged, and office districts grind to a halt."
+   },
+   {
+    "type": "p",
+    "text": "Despite ₹500+ crore spent on drainage upgrades over the last nine years, stormwater systems remain broken, blocked, or missing entirely. Natural water channels and flood zones—such as johads, lakes, and green buffers—have been encroached upon, diverted, or filled with debris"
+   },
+   {
+    "type": "p",
+    "text": "A city that aspires to be global still floods within 30 minutes of rain"
+   },
+   {
+    "type": "h",
+    "text": "Where Is It Happening?"
+   },
+   {
+    "type": "p",
+    "text": "As per the 2025 MCG Survey, 153 waterlogging-prone zones have been officially mapped."
+   },
+   {
+    "type": "p",
+    "text": "The flood severity is categorized into four types:"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Hypercritical Zones (flooding ≥ 6 hours): reduced from 51 to 31",
+     "Critical Zones (flooding 4–5 hours): reduced from 30 to 15",
+     "Moderate Zones (flooding 2–3 hours): increased from 54 to 56",
+     "Minor Zones (clearing ≤ 1 hour): increased from 18 to 50"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Common hotspots include:"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Sector 23A, 14, 21, 31, 41",
+     "Ardee City (Sector 52)",
+     "Sohna Road, Palam Vihar",
+     "GMDA Master Roads",
+     "Delhi–Gurugram Expressway"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Even high-income sectors and commercial zones report frequent traffic snarls, submerged vehicles, and water entering homes."
+   },
+   {
+    "type": "h",
+    "text": "Rainfall & Impact"
+   },
+   {
+    "type": "p",
+    "text": "On a recent single day, Gurugram received 133 mm of rain, triggering citywide waterlogging, with advisories for residents to work from home. Earlier, even 53–80 mm rainfall caused major bottlenecks on MG Road, Iffco Chowk, Vatika Chowk, and more."
+   },
+   {
+    "type": "p",
+    "text": "\"It’s not just how much it rains—it’s how little the water drains.\""
+   },
+   {
+    "type": "h",
+    "text": "Why It Happens — Root Causes"
+   },
+   {
+    "type": "h",
+    "text": "Poor Drainage Network"
+   },
+   {
+    "type": "p",
+    "text": "Gurugram grew fast but without stormwater foresight. Many arterial roads still lack RCC drains, and in older colonies, the sewer lines are outdated or disconnected. GMDA identified 79 vulnerable spots on master roads—yet many remain unresolved."
+   },
+   {
+    "type": "h",
+    "text": "Encroached Natural Pathways"
+   },
+   {
+    "type": "p",
+    "text": "Check dams, streams, and wetlands like Basai, Damdama, and Gairatpur have been filled or polluted. With natural gravity channels blocked, water has nowhere to go ."
+   },
+   {
+    "type": "h",
+    "text": "Construction Without Coordination"
+   },
+   {
+    "type": "p",
+    "text": "Infrastructure work (like flyovers, footpaths, and FOBs) has often damaged or choked drains. Cases like CD Chowk saw flooding after footpath redesign. Delays, siloed planning, and poor project handovers worsen the issue."
+   },
+   {
+    "type": "h",
+    "text": "Weak Civic Response"
+   },
+   {
+    "type": "p",
+    "text": "Residents report slow drain cleaning, poor equipment, and staff shortages. Civic teams often arrive after the roads are flooded—not before."
+   },
+   {
+    "type": "h",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "p",
+    "text": "Waterlogging is not just inconvenient—it’s dangerous and expensive:"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Triggers accidents and emergency delays",
+     "Promotes dengue, cholera, and skin infections",
+     "Damages property and disrupts businesses",
+     "Displaces residents—especially in low-lying rental housing",
+     "Breaks citizen trust in city administration"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "In some areas like Ardee City, sewage mixed with rainwater has entered living rooms."
+   },
+   {
+    "type": "h",
+    "text": "Opportunity for Intervention"
+   },
+   {
+    "type": "p",
+    "text": "This problem aligns with multiple Give Back To Gurugram initiatives:"
+   },
+   {
+    "type": "p",
+    "text": "Sponsor a Drain or Catchment Zone"
+   },
+   {
+    "type": "p",
+    "text": "Build Community-Led Rainwater Recharge Projects"
+   },
+   {
+    "type": "p",
+    "text": "Organize Drain Desilting & Maintenance Drives"
+   },
+   {
+    "type": "p",
+    "text": "Crowdfund Real-Time Waterlogging Dashboards"
+   },
+   {
+    "type": "p",
+    "text": "Geo-Tag Flood-Prone Zones for Smart Planning"
+   },
+   {
+    "type": "p",
+    "text": "Set Up Citizen Alert & Reporting Systems"
+   },
+   {
+    "type": "p",
+    "text": "Upgrade Stormwater Infrastructure in Affected Sectors"
+   },
+   {
+    "type": "p",
+    "text": "Train Local Workers in Flood-Resilient Repair Methods"
+   },
+   {
+    "type": "p",
+    "text": "Map & Monitor Groundwater Saturation via Sensors"
+   },
+   {
+    "type": "p",
+    "text": "Recognize RWAs & Businesses That Adopt Streets"
+   }
+  ],
+  "join": [
+   "Volunteer for community cleanups of clogged drains and water outlets in your neighborhood.",
+   "Help install or sponsor rainwater harvesting pits in homes, schools, or RWAs.",
+   "Report frequent waterlogging zones and blocked drains through our WhatsApp helpline.",
+   "Host DIY workshops on home drainage systems and rooftop water capture.",
+   "Join us in reviving traditional water bodies like khambhati kuas in older city sectors and villages."
+  ],
+  "sources": [
+   "https://economictimes.indiatimes.com/news/india/gurugram-reels-under-waterlogging-after-heavy-rainfall-civic-body-issues-advisory/articleshow/101772336.cms",
+   "https://economictimes.indiatimes.com/news/india/heavy-rains-flood-gurugram-smart-city-questions-raised-over-drainage-infra/articleshow/101504460.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/despite-500cr-spend-drainage-infrastructure-in-gurugram-still-inadequate/articleshow/101498946.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-rains-when-will-the-flooding-end/articleshow/101762926.cms",
+   "https://www.gmda.gov.in/",
+   "https://www.hindustantimes.com/cities/gurugram-news/gurgaon-floods-in-pictures-waterlogging-traffic-chaos-as-heavy-rain-lashes-ncr-101688010370678.html",
+   "https://www.hindustantimes.com/cities/gurugram-news/gurgaon-s-waterbodies-are-disappearing-faster-than-they-can-be-restored-101691572379126.html",
+   "https://www.hindustantimes.com/cities/gurugram-news/sewage-enters-houses-after-rainwater-logging-in-sector-52-arvind-vihar-101688214563682.html",
+   "https://www.ndtv.com/gurgaon-news/watch-gurgaon-under-water-after-heavy-rain-delhi-flooded-too-4252257",
+   "https://www.timesnownews.com/delhi/gurugram-rains-gmda-lists-63-drainage-vulnerable-spots-article-101748034"
+  ],
+  "order": 2
+ },
+ {
+  "slug": "clean",
+  "title": "Clean Gurugram",
+  "tagline": "A citizen-led movement turning public spaces around, one lane at a time.",
+  "image": "/images/problems/clean-hero.jpg",
+  "sideImage": "/images/problems/clean-1.jpg",
+  "joinLabel": "Be a Clean Champion",
+  "places": [
+   "Bandhwari",
+   "Gurgaon–Faridabad Road",
+   "Sector 44",
+   "Palam Vihar",
+   "MG Road"
+  ],
+  "causes": [
+   "Landfill processes far less than it receives",
+   "Low segregation at home and work",
+   "Too few sanitation workers, poor conditions"
+  ],
+  "vision": "A zero-waste city where waste becomes compost, products and dignified work.",
+  "solution": [
+   {
+    "title": "Door-to-door segregation",
+    "text": "Colour-coded bins, training and weekly audits."
+   },
+   {
+    "title": "Urban composting",
+    "text": "Units in parks, schools and campuses."
+   },
+   {
+    "title": "Plastic to product",
+    "text": "Old plastic becomes benches and planters."
+   },
+   {
+    "title": "Circular education",
+    "text": "Games and drives for students and staff."
+   },
+   {
+    "title": "Corporate waste audits",
+    "text": "Clear steps to cut office waste."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Waste to Art Festival",
+    "text": "Upcycled work on public show"
+   },
+   {
+    "title": "Adopt-a-Spot",
+    "text": "RWAs and companies keep one place clean"
+   },
+   {
+    "title": "Zero Waste Champion",
+    "text": "A badge for low-waste communities"
+   },
+   {
+    "title": "Eco-Marketplace",
+    "text": "Buy and sell recycled products"
+   },
+   {
+    "title": "Waste Worker Welfare",
+    "text": "Health, insurance and training"
+   }
+  ],
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_f938ad2958e647f197db77eeb36b4151.pdf",
+  "nominate": "Nominate a location",
+  "question": "Ready to adopt a spot or host a clean-up?",
+  "isNewCampaign": false,
+  "summary": "Most of the city’s waste ends up at Bandhwari, a garbage mountain leaking into the Aravallis. Mixed waste is the root of the problem.",
+  "stats": [
+   {
+    "value": "1,100–1,600",
+    "label": "tonnes of waste every day"
+   },
+   {
+    "value": "20–25%",
+    "label": "of it is treated"
+   },
+   {
+    "value": "37 m",
+    "label": "height of the Bandhwari landfill"
+   },
+   {
+    "value": "70%",
+    "label": "of waste is mixed, not segregated"
+   }
+  ],
+  "goals": [
+   {
+    "value": "90%",
+    "label": "segregation in pilot areas"
+   },
+   {
+    "value": "10",
+    "label": "compost pits"
+   },
+   {
+    "value": "3",
+    "label": "recovery facilities"
+   }
+  ],
+  "detail": [
+   {
+    "type": "p",
+    "text": "Gurugram generates between 1,100 and 1,600 tonnes of municipal solid waste daily, but only 20–25% is treated; most of it piles up at the Bandhwari landfill—now a towering 37-meter-high garbage mountain leaking waste into the ecologically sensitive Aravallis."
+   },
+   {
+    "type": "h",
+    "text": "Where Is It Happening?"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Bandhwari Landfill spans 30+ acres near the Aravalli Biodiversity Zone.",
+     "Overflow and waste overspill is visible along the Gurgaon–Faridabad Road, Sirhaul village, and parts of Udyog Vihar.",
+     "Public trash mounds are frequently reported in Sector 44, Palam Vihar, MG Road.",
+     "Only about 1.5 lakh MT of legacy waste has been cleared so far against a target of 14 lakh MT."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It Happens"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Insufficient Processing Capacity – The landfill processes only ~400 TPD while 1,600 TPD is generated daily.",
+     "Low Source Segregation – Less than 60% of households practice effective waste separation (Swachh Survekshan ranking: source segregation dropped sharply).",
+     "Sanitation Workforce Exodus – Labor shortage due to poor working conditions, responsibility gaps reported.",
+     "Landfill Fires & Toxic Runoff – Recurring methane-driven fires and leachate overflow pollute Aravalli forests and groundwater"
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Health Crisis – Leachate from Bandhwari tests positive for arsenic and heavy metals, risking local groundwater and village water sources.",
+     "Ecological Damage – The landfill has encroached into at least 20 acres of legally protected Aravalli forest land, threatening indigenous biodiversity",
+     "Reputation Crisis – Citizens and media repeatedly highlight failing infrastructure and unfinished promises, despite improved Swachh ranking metrics that mask ground-level reality"
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Opportunity for Intervention – Waste Management"
+   },
+   {
+    "type": "p",
+    "text": "Install Decentralized Waste Treatment & Biomining Units"
+   },
+   {
+    "type": "p",
+    "text": "Create Dry-Waste Depots and Segregation Centers in Sectors"
+   },
+   {
+    "type": "p",
+    "text": "Launch Waste Awareness & Recycling Drives in RWAs & Schools"
+   },
+   {
+    "type": "p",
+    "text": "Deploy Community-Led Waste Tracking App"
+   },
+   {
+    "type": "p",
+    "text": "Monitor & Prevent Landfill Fires via Methane Sensors"
+   },
+   {
+    "type": "p",
+    "text": "Support Circular Economy by Crowdfunding Composting & Recycling Stations"
+   },
+   {
+    "type": "p",
+    "text": "Train & Formalize Sanitation Workforce (MWC Workers Resilience Program)"
+   },
+   {
+    "type": "p",
+    "text": "Run Anti-Dumping Campaigns + Vigilant Hotlines for Reporting Illegal Sites"
+   }
+  ],
+  "join": [
+   "Join community clean-up drives in parks, roads, and markets.",
+   "Set up plastic exchange or eco-points in schools, RWAs, and offices.",
+   "Switch to zero-waste kits and sustainable gifting solutions.",
+   "Host segregation workshops for maids, staff, and neighbors.",
+   "Start home composting with our DIY kits and expert sessions."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bandhwari_Landfill",
+   "https://timesofindia.indiatimes.com/city/gurgaon/from-140-to-41-far-from-clean-but-gurgaon-jumps-up-99-spots-in-swachh-rankings/articleshow/122676766.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/garbage-spill-on-gurgaon-faridabad-road/articleshow/111589196.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/has-bandhwari-landfill-overshot-its-area-forest-dept-to-probe-demarcate/articleshow/122866918.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/leachate-from-bandhwari-spills-into-aravalis-forms-toxic-puddles/articleshow/122305718.cms",
+   "https://www.hindustantimes.com/cities/gurugram-news/gurugram-toxic-leachate-from-bandhwari-landfill-overflows-into-aravallis-101751908643426.html",
+   "https://www.tribuneindia.com/news/haryana/gurugrams-sanitation-crisis-worsens-as-garbage-mountain-continues-to-grow/"
+  ],
+  "order": 3
+ },
+ {
+  "slug": "education",
+  "title": "100% Education",
+  "tagline": "Every child in Gurugram in school, learning, and ready for what comes next.",
+  "image": "/images/site/students.jpg",
+  "sideImage": "/images/problems/education-hero.jpg",
+  "joinLabel": "Help a Child Learn",
+  "places": [
+   "Urban villages",
+   "Construction sites",
+   "Old Gurugram",
+   "Migrant settlements"
+  ],
+  "causes": [
+   "Families that move with work",
+   "Few free places to study after school",
+   "Little guidance on courses and jobs"
+  ],
+  "vision": "A city where no child is out of school, and every young person has a next step.",
+  "solution": [
+   {
+    "title": "Find every child",
+    "text": "Local volunteers list children who are out of school."
+   },
+   {
+    "title": "Bridge classes",
+    "text": "Short courses that help children return to class."
+   },
+   {
+    "title": "After-school study rooms",
+    "text": "Safe, quiet places run with RWAs and schools."
+   },
+   {
+    "title": "Mentors from offices",
+    "text": "Professionals give one hour a week."
+   },
+   {
+    "title": "Skills and first jobs",
+    "text": "Links to courses, internships and employers."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Youth Action Clubs",
+    "text": "Students work on real city problems"
+   },
+   {
+    "title": "Books for All",
+    "text": "Collect, sort and share"
+   },
+   {
+    "title": "One Hour Mentor",
+    "text": "Office teams teach near work"
+   },
+   {
+    "title": "Digital Classroom Drive",
+    "text": "Devices that find a second life"
+   },
+   {
+    "title": "Career Saturdays",
+    "text": "Local companies open their doors"
+   }
+  ],
+  "nominate": "Nominate a school",
+  "question": "Can your school or office host a study room?",
+  "isNewCampaign": true,
+  "summary": "In a city of offices and towers, some children still miss school, fall behind or leave early. Families move for work, fees add up and help is hard to find.",
+  "stats": [
+   {
+    "value": "88.5%",
+    "label": "literacy, 2025 estimate from our city guide"
+   }
+  ],
+  "goals": [],
+  "detail": [],
+  "join": [],
+  "sources": [],
+  "order": 4
+ },
+ {
+  "slug": "hunger",
+  "title": "Zero Hunger",
+  "tagline": "Good food reaches people, not bins.",
+  "image": "/images/site/gathering.jpg",
+  "sideImage": "/images/site/community.jpg",
+  "joinLabel": "Share a Meal",
+  "places": [
+   "Construction sites",
+   "Labour chowks",
+   "Migrant settlements",
+   "Hospital waiting areas"
+  ],
+  "causes": [
+   "Surplus food with no safe pick-up",
+   "Families missing from support lists",
+   "No shared map of need and supply"
+  ],
+  "vision": "A city where surplus finds a plate the same day, and no family sleeps hungry.",
+  "solution": [
+   {
+    "title": "Food rescue network",
+    "text": "Hotels, offices and halls share safe surplus."
+   },
+   {
+    "title": "Community kitchens",
+    "text": "Regular meals at fixed places and times."
+   },
+   {
+    "title": "Community fridges",
+    "text": "Neighbourhood points checked every day."
+   },
+   {
+    "title": "Ration support",
+    "text": "Help with papers and entitlements."
+   },
+   {
+    "title": "Need map",
+    "text": "See where meals are short, and act there."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Share a Meal",
+    "text": "Homes and societies cook a little extra"
+   },
+   {
+    "title": "Hotel Rescue Run",
+    "text": "Evening pick-ups from kitchens"
+   },
+   {
+    "title": "Office Lunch Pledge",
+    "text": "Teams sponsor a day of meals"
+   },
+   {
+    "title": "Kitchen Gardens",
+    "text": "Grow food in schools and societies"
+   },
+   {
+    "title": "Festival Food Drive",
+    "text": "No leftovers after celebrations"
+   }
+  ],
+  "nominate": "Nominate a location",
+  "question": "Does your kitchen have safe surplus food?",
+  "isNewCampaign": true,
+  "summary": "Food is thrown away in one part of the city while families in another part skip meals. The missing link is safe collection, timing and people.",
+  "stats": [],
+  "goals": [],
+  "detail": [],
+  "join": [],
+  "sources": [],
+  "order": 5
+ },
+ {
+  "slug": "women",
+  "title": "Women Safe Gurugram",
+  "tagline": "Every woman deserves to feel safe. Anytime, anywhere.",
+  "image": "/images/problems/women-hero.jpg",
+  "sideImage": "/images/problems/women-1.jpg",
+  "joinLabel": "Support the Movement",
+  "places": [
+   "IFFCO Chowk metro",
+   "Sikanderpur metro",
+   "MG Road",
+   "Sector 15",
+   "Sector 56"
+  ],
+  "causes": [
+   "Dark stretches near metro exits and bus stops",
+   "Harassment that goes unreported",
+   "Few trained people to step in"
+  ],
+  "vision": "A city where women walk freely at night, and everyone shares the job of keeping it that way.",
+  "solution": [
+   {
+    "title": "Shero Circles",
+    "text": "Trained women volunteers in parks and markets."
+   },
+   {
+    "title": "Lights and CCTV",
+    "text": "Dark zones lit and monitored."
+   },
+   {
+    "title": "Adopt-a-street",
+    "text": "Companies fund safer public corridors."
+   },
+   {
+    "title": "Workshops",
+    "text": "Bystander and harassment training."
+   },
+   {
+    "title": "Safety map",
+    "text": "Residents mark safe and unsafe areas."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Helpline Walls",
+    "text": "112 and 181, visible across the city"
+   },
+   {
+    "title": "She Walks Gurugram",
+    "text": "A night walk to reclaim the streets"
+   },
+   {
+    "title": "Safe City Art Festival",
+    "text": "Murals that change a street"
+   },
+   {
+    "title": "Gurugram Safety Audit",
+    "text": "Mapped ratings by residents"
+   },
+   {
+    "title": "SafeRides",
+    "text": "Safer commutes with mobility partners"
+   }
+  ],
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_47259136307a41898e9484b1472bede3.pdf",
+  "nominate": "Nominate a campus",
+  "question": "Want to light a street or start a Shero Circle?",
+  "isNewCampaign": false,
+  "summary": "A walk home after dark can feel like a risk. Poor lighting, unwatched spaces and silence around harassment keep women off the streets.",
+  "stats": [
+   {
+    "value": "1,727",
+    "label": "crimes against women reported in 2024"
+   },
+   {
+    "value": "2,678",
+    "label": "complaints received by police in 2024"
+   },
+   {
+    "value": "38%",
+    "label": "of women avoid going out after 8 pm"
+   },
+   {
+    "value": "74%",
+    "label": "feel safer where there are lights and CCTV"
+   }
+  ],
+  "goals": [
+   {
+    "value": "1 lakh",
+    "label": "women reached"
+   },
+   {
+    "value": "250+",
+    "label": "safe zones"
+   },
+   {
+    "value": "1,000",
+    "label": "trained responders"
+   }
+  ],
+  "detail": [
+   {
+    "type": "p",
+    "text": "In 2024, Gurugram reported 1,727 crimes against women, a stark rise from just 86 in 2016—with nearly 42% involving domestic violence, and still no local shelter home, forcing survivors to seek refuge in Karnal"
+   },
+   {
+    "type": "h",
+    "text": "Where Is It Happening?"
+   },
+   {
+    "type": "p",
+    "text": "Identified unsafe zones include:"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Metro exits: IFFCO Chowk, Sikanderpur",
+     "Low-lit sectors: Sector 22, 29, 48, 49, 52",
+     "Isolated public spaces: Devilal Park, IMT Manesar",
+     "Transit hubs: MG Road, Govt Girls’ College junction"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "These areas suffer from poor surveillance, weak foot traffic after dusk, and unreliable transport."
+   },
+   {
+    "type": "h",
+    "text": "Why It Happens"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Poor Urban Infrastructure – Inadequate lighting, lack of CCTV, and patchy patrol coverage.",
+     "Social Fear & Underreporting – Fear of judgment and slow justice discourages many from filing complaints.",
+     "Unverified Commute Modes – No system to vet auto/cab drivers at key junctions, though recent prepaid auto booth initiatives aim to change this",
+     "Low Use of Emergency Tools – Haryana's emergency helpline (Dial 112) and live location-sharing services remain underutilized due to limited outreach"
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Restricted Mobility – Women and girls avoid certain areas or jobs due to safety concerns.",
+     "Youth Anxiety – Parents fear sending children alone to school or parks.",
+     "Civic Inequity – Safer lighting and patrols are prioritized in wealthier areas.",
+     "Zero Crisis Infrastructure – Gurugram still lacks a shelter home, despite prolonged demands and planning delays (survivors currently rely on Karnal)"
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Opportunity for Intervention – Women & Child Safety"
+   },
+   {
+    "type": "p",
+    "text": "Install CCTV & Panic Buttons at High-Risk Locations"
+   },
+   {
+    "type": "p",
+    "text": "Modernize Street Lighting in Unsafe Corridors"
+   },
+   {
+    "type": "p",
+    "text": "Launch Prepaid Auto Booths at Metro & Mall Exits"
+   },
+   {
+    "type": "p",
+    "text": "Deploy Safe Travel Apps with SOS + Live Tracking"
+   },
+   {
+    "type": "p",
+    "text": "Expand All-Women Patrol Units in Public Spaces"
+   },
+   {
+    "type": "p",
+    "text": "Run Corporate-Funded Self-Defense Workshops"
+   },
+   {
+    "type": "p",
+    "text": "Create School ‘Safety Ambassador’ Clubs"
+   },
+   {
+    "type": "p",
+    "text": "Enable Crowdsourced Safety Audits via Apps like Safetipin"
+   }
+  ],
+  "join": [
+   "Map unsafe zones and suggest CCTV, lighting, and patrols via our safety tracker.",
+   "Join self-defense and digital safety workshops in your RWA, school, or office.",
+   "Participate in nightwalks with police, media, and community leaders.",
+   "Sponsor or help install smart streetlights in poorly lit areas.",
+   "Promote women safety apps and awareness through digital campaigns."
+  ],
+  "sources": [
+   "https://hr.erss.in/p/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11288248/",
+   "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-records-rise-in-reports-on-crime-against-women-but-it-has-no-shelter/articleshow/117466959.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/soon-prepaid-auto-booths-to-enhance-safety-for-women-commuters-near-key-metro-stations-in-gurgaon/articleshow/122801383.cms",
+   "https://www.hindustantimes.com/cities/gurugram-news/hotspots-identified-for-deploying-police-to-boost-safety-of-women-101701453260537.html",
+   "https://www.timesofindia.indiatimes.com/city/gurgaon/hotspots-for-crimes-against-women-in-gurgaon/articleshow/111545411.cms",
+   "https://www.tribuneindia.com/news/haryana/gurugram-police-identify-over-25-unsafe-spots-for-women-637807"
+  ],
+  "order": 6
+ },
+ {
+  "slug": "cyber",
+  "title": "Cyber Safe Gurugram",
+  "tagline": "From phishing links to hacked accounts, the digital threat is real, rising and often ignored.",
+  "image": "/images/problems/cyber-hero.jpg",
+  "sideImage": "/images/problems/cyber-1.jpg",
+  "joinLabel": "Become a Cyber Champion",
+  "places": [
+   "Cyber City",
+   "Golf Course Road",
+   "DLF Phases",
+   "Sohna Road",
+   "Palam Vihar"
+  ],
+  "causes": [
+   "Most people cannot spot a fake link or login page",
+   "Weak, reused passwords and no two-step login",
+   "Few victims call 1930 in time"
+  ],
+  "vision": "A city where every click is confident and every resident knows what to do in the first hour.",
+  "solution": [
+   {
+    "title": "Cyber clubs in schools",
+    "text": "Students learn to spot scams and teach others."
+   },
+   {
+    "title": "Senior Cyber Marshals",
+    "text": "Trained volunteers guide older residents."
+   },
+   {
+    "title": "1930 helpline drives",
+    "text": "Radio, reels and banners for the national helpline."
+   },
+   {
+    "title": "Corporate toolkits",
+    "text": "Workshops, mock attacks and monthly checklists."
+   },
+   {
+    "title": "WhatsApp safety series",
+    "text": "Short tips that families can forward."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Cyber Champs",
+    "text": "Peer-led safety in schools and colleges"
+   },
+   {
+    "title": "Cyber Marshals",
+    "text": "Senior citizens guarding their RWAs"
+   },
+   {
+    "title": "Cyber Gurus",
+    "text": "Radio show on 93.5 FM"
+   },
+   {
+    "title": "Cyber Panchayats",
+    "text": "Sessions in urban villages"
+   },
+   {
+    "title": "Web series",
+    "text": "Real scams, told as stories"
+   }
+  ],
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_48eb02a9848547179012be711347019b.pdf",
+  "nominate": "Nominate a school",
+  "question": "Want a cyber safety session at your school, office or RWA?",
+  "isNewCampaign": false,
+  "summary": "Complaints nearly tripled in two years. Many cases, especially sextortion, data leaks and identity fraud, are never reported because of fear and stigma.",
+  "stats": [
+   {
+    "value": "32,755",
+    "label": "cybercrime complaints in 2023"
+   },
+   {
+    "value": "11,282",
+    "label": "complaints two years earlier"
+   },
+   {
+    "value": "₹210 crore",
+    "label": "lost in 2023"
+   },
+   {
+    "value": "₹25 crore",
+    "label": "recovered"
+   }
+  ],
+  "goals": [
+   {
+    "value": "1 lakh",
+    "label": "students as Cyber Champs"
+   },
+   {
+    "value": "50,000",
+    "label": "seniors as Cyber Marshals"
+   },
+   {
+    "value": "10 + 10",
+    "label": "schools and RWAs in the pilot"
+   }
+  ],
+  "detail": [
+   {
+    "type": "p",
+    "text": "Gurugram, a major tech and corporate hub, has witnessed a dramatic surge in cybercrime. Complaints rose from about 11,282 in 2021 to 32,755 in 2023—nearly tripling in two years."
+   },
+   {
+    "type": "p",
+    "text": "In 2023, 650 cyber fraudsters were arrested, yet the city lost approximately ₹210 crore, with only ₹25 crore recovered."
+   },
+   {
+    "type": "p",
+    "text": "Moreover, police uncovered ₹44.4 crore fraud tied to 16 suspects spanning across India who were based in Gurugram, highlighting its role as a cybercrime nerve center."
+   },
+   {
+    "type": "p",
+    "text": "However, many cybercrimes go unreported or underreported—especially sextortion, data leaks, and identity fraud—due to low trust in enforcement and fear of social stigma."
+   },
+   {
+    "type": "h",
+    "text": "Where Is It Happening?"
+   },
+   {
+    "type": "p",
+    "text": "Cyber threats in Gurugram are widespread across demographics and platforms:"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Corporate Emails & Portals: Ransomware, phishing, and fake login pages",
+     "Mobile & UPI Users: OTP scams, fake government messages, app frauds",
+     "Students & Youth: Sextortion, fake job portals, peer-to-peer scams",
+     "Senior Citizens: Digital arrest scams, Aadhaar/PAN phishing, fake callers",
+     "Consumers & Online Shoppers: Fraudulent marketplace scams, QR code fraud"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "The worst-affected zones include Cyber City, Golf Course Road, DLF Phases, Sohna Road, and Palam Vihar—areas with dense corporate and residential digital use."
+   },
+   {
+    "type": "h",
+    "text": "Why It Happens — Root Causes"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Low Cyber Awareness: Most users can’t identify phishing emails, deepfakes, or fake login portals; lack of basic protections like antivirus or VPN.",
+     "Rapid Scam Evolution: Fraudsters adopt AI-driven phishing, digital arrest impersonation, and deepfake voice spoofing, leaving law enforcement scrambling to catch up.",
+     "Poor Password Hygiene: Users reuse weak passwords, don’t update devices, and rarely enable two-factor authentication.",
+     "Delayed or No Reporting: Only a small fraction of victims use the Cyber Crime Reporting Portal (1930 or cybercrime.gov.in)—many lack trust, access, or awareness",
+     "Limited Local Capacity: Though Gurgaon established its cyber police in 2018, many stations still lack trained cyberteams; most cases are outsourced to external agencies"
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Mounting Financial Losses: Residents lost more than ₹350 crore in 2024, and up to ₹80 crore already lost in just four months of 2025",
+     "Psychological Harm: Victims of sextortion or impersonation scams often suffer anxiety, depression, and loss of social trust.",
+     "Threat to Startups & SMEs: Small businesses face reputation loss, data breaches, and ransomware attacks.",
+     "Erosion of Digital Trust: Continued fraud undermines adoption of e-governance, fintech, and digital innovation.",
+     "Youth Vulnerability: Teenagers face grooming scams, bullying, fake job offers, and social media manipulation. A recent Wired profile highlights how \"cyber ambassadors\" trained students to fight online abuse, indicating both risk and opportunity."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Opportunity for Intervention"
+   },
+   {
+    "type": "p",
+    "text": "Train “Cyber Champs” in schools to run peer awareness drives."
+   },
+   {
+    "type": "p",
+    "text": "Host workshops on sextortion, scams, and online safety in colleges with CyberPeace & Akancha Foundation (https://cyberpeace.org)"
+   },
+   {
+    "type": "p",
+    "text": "Expand Gurugram Police’s Cyber Internship Program to support 1930 desks & campaign outreach."
+   },
+   {
+    "type": "p",
+    "text": "Run ethical hacking and phishing simulation bootcamps with OWASP Gurugram."
+   },
+   {
+    "type": "p",
+    "text": "Distribute cyber self-defense kits with scam alerts, password tips, and recovery steps"
+   },
+   {
+    "type": "p",
+    "text": "Set up a “Cyber Cops Connect” helpline linked to 1930 & CERT-IN escalation routes (CERT-IN Info)"
+   },
+   {
+    "type": "p",
+    "text": "Promote safe digital habits in markets, RWAs, and public transport zones"
+   },
+   {
+    "type": "p",
+    "text": "Launch social campaigns on WhatsApp, reels & radio to push everyday cyber safety"
+   },
+   {
+    "type": "p",
+    "text": "Advocate mandatory cyber training & phishing drills in corporates, schools, and startups"
+   },
+   {
+    "type": "p",
+    "text": "Partner with local police, NGOs, and CSR teams to co-run citywide drives and response drills"
+   }
+  ],
+  "join": [
+   "Volunteer with local NGOs: Organizations like Ayka, JWALA INDIA, Uthaan, and others focus on empowerment, education, health, and environmental causes",
+   "Participate in community events: Engage with local festivals, cultural activities, or community initiatives that align with your interests.",
+   "Join discussions on local development: Platforms like community forums or social media groups discuss Gurugram's growth and challenges.",
+   "Support local businesses or causes: Contribute to Gurugram's economy or donate to initiatives that resonate with you."
+  ],
+  "sources": [
+   "http://cybercrime.gov.in",
+   "https://cyberpeace.org",
+   "https://en.wikipedia.org/wiki/Gurgaon",
+   "https://en.wikipedia.org/wiki/National_Cybercrime_Reporting_Portal",
+   "https://theprint.in/india/650-cyber-fraudsters-arrested-in-2023-rs-25-crore-recovered-gurugram-police/",
+   "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-cyber-fraud-surges-residents-lose-rs-350-crore-in-2024-as-police-ramp-up-recovery-efforts/articleshow/116056948.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/in-just-4-months-cyber-con-victims-in-gurgaon-lose-rs-80-crore-investment-fraud-tops-crime/articleshow/121347645.cms",
+   "https://www.dw.com/en/why-online-scams-are-on-the-rise-in-india/a-70767368",
+   "https://www.linkedin.com/pulse/rs-444-crore-cybercrime-fraud-disclosed-gurugram-police-16-x3ajf",
+   "https://www.researchgate.net/publication/382889458_The_Rise_of_Cybercrime_in_India_An_Emphasis_on_Online_Scams_and_Fraud",
+   "https://www.reuters.com/world/india/india-says-cyber-fraud-cases-jumped-over-four-fold-fy2024-caused-20-mln-losses-2025-03-11/",
+   "https://www.tribuneindia.com/news/haryana/cybercrime-on-rise-in-gurugram-over-19k-plaints-in-6-months-638935/",
+   "https://www.wired.com/story/cyber-ambassadors-india"
+  ],
+  "order": 7
+ },
+ {
+  "slug": "roads",
+  "title": "Roads & Traffic",
+  "tagline": "Safer roads, shorter jams and streets that people can walk.",
+  "image": "/images/site/city-street.jpg",
+  "sideImage": "/images/site/road-traffic.jpg",
+  "joinLabel": "Fix My Route",
+  "places": [
+   "NH-48",
+   "Dwarka Expressway",
+   "Golf Course Road",
+   "Metro exits"
+  ],
+  "causes": [
+   "Too many single-person car trips",
+   "Footpaths and crossings that stop midway",
+   "Few reliable last-mile options"
+  ],
+  "vision": "A city where a child can walk to school and a worker can get home on time.",
+  "solution": [
+   {
+    "title": "Safe school routes",
+    "text": "Crossings, footpaths and slow zones near schools."
+   },
+   {
+    "title": "Pothole reporting",
+    "text": "A photo, a place and a public status."
+   },
+   {
+    "title": "Last-mile links",
+    "text": "Shared rides between metro, home and work."
+   },
+   {
+    "title": "Office carpools",
+    "text": "Companies pool trips on the same routes."
+   },
+   {
+    "title": "Junction audits",
+    "text": "Residents and experts study one crossing at a time."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Fix My Route",
+    "text": "Walk a route, list what is broken"
+   },
+   {
+    "title": "Safe School Zones",
+    "text": "Slow streets at the school gate"
+   },
+   {
+    "title": "Car-Free Day",
+    "text": "One street, one morning, no cars"
+   },
+   {
+    "title": "Pool to Work",
+    "text": "Office teams share the ride"
+   },
+   {
+    "title": "Junction Heroes",
+    "text": "Volunteers at the hardest crossings"
+   }
+  ],
+  "nominate": "Nominate a junction",
+  "question": "Which junction should we look at first?",
+  "isNewCampaign": true,
+  "summary": "The city was built for cars, and cars now stand still in it. Broken stretches, missing footpaths and weak last-mile links make a short trip hard.",
+  "stats": [
+   {
+    "value": "60+",
+    "label": "stretches reported with potholes or damage"
+   },
+   {
+    "value": "2+ hours",
+    "label": "peak jams on the Delhi–Gurugram Expressway"
+   },
+   {
+    "value": "12–15%",
+    "label": "of residents use public transport regularly"
+   },
+   {
+    "value": "Under 150",
+    "label": "public EV charging stations"
+   }
+  ],
+  "goals": [],
+  "detail": [],
+  "join": [],
+  "sources": [],
+  "order": 8
+ },
+ {
+  "slug": "green",
+  "title": "Green Gurugram",
+  "tagline": "As buildings rise, trees fall. Without green lungs, Gurugram can’t breathe.",
+  "image": "/images/problems/green-hero.jpg",
+  "sideImage": "/images/problems/green-1.jpg",
+  "joinLabel": "Plant a Tree, Grow a Legacy",
+  "places": [
+   "Gwal Pahari",
+   "Basai Wetland",
+   "Mangar Bani",
+   "Bandhwari"
+  ],
+  "causes": [
+   "Encroachment on protected land",
+   "Trees cut without replacement",
+   "Heat and dust from bare plots"
+  ],
+  "vision": "Forests inside the city, green roofs above it, and the Aravallis protected around it.",
+  "solution": [
+   {
+    "title": "Miyawaki forests",
+    "text": "Fast, dense forests on unused land."
+   },
+   {
+    "title": "Green Campus Challenge",
+    "text": "Schools and companies compete to go green."
+   },
+   {
+    "title": "Tree tracker",
+    "text": "Every tree tagged, mapped and followed."
+   },
+   {
+    "title": "Biodiversity corridors",
+    "text": "Linked patches for birds and pollinators."
+   },
+   {
+    "title": "Sapling kits",
+    "text": "Native plants for homes at festival time."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Adopt-a-Forest",
+    "text": "Look after an urban forest zone"
+   },
+   {
+    "title": "Miyawaki Challenge",
+    "text": "Compete to grow a micro-forest"
+   },
+   {
+    "title": "Tree Guardians",
+    "text": "Volunteers who keep saplings alive"
+   },
+   {
+    "title": "Green Cover Audit",
+    "text": "Mapped progress, area by area"
+   },
+   {
+    "title": "Corporate Green Miles",
+    "text": "Plantation tied to ESG goals"
+   }
+  ],
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_1f3c1104bbb445aeb9a8bfe4b224de7b.pdf",
+  "nominate": "Nominate a space",
+  "question": "Ready to adopt a forest or start a rooftop garden?",
+  "isNewCampaign": false,
+  "summary": "Unchecked construction and illegal land use are shrinking the Aravallis and the city’s last green pockets, often with no replanting plan.",
+  "stats": [
+   {
+    "value": "10.8% to 6.7%",
+    "label": "fall in tree and forest cover, 2011–2023"
+   },
+   {
+    "value": "1,100+",
+    "label": "trees cut illegally, 2022–24"
+   },
+   {
+    "value": "2.5°C",
+    "label": "rise in urban temperature over 20 years"
+   },
+   {
+    "value": "344",
+    "label": "trees cut along one road"
+   }
+  ],
+  "goals": [
+   {
+    "value": "50,000",
+    "label": "trees by 2026"
+   },
+   {
+    "value": "20",
+    "label": "micro-forests"
+   },
+   {
+    "value": "100",
+    "label": "green rooftops"
+   }
+  ],
+  "detail": [
+   {
+    "type": "p",
+    "text": "Between 2011 and 2023, Gurugram’s tree and forest cover declined from approximately 10.8% to 6.7%, indicating major green-area losses across natural habitats and urban zones. This drop reflects unchecked deforestation, illegal land use, and shrinking ecological spaces."
+   },
+   {
+    "type": "h",
+    "text": "Where Is It Happening?"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Aravalli hills near Gwal Pahari, Basai Wetland, Mangar Bani, and Bandhwari have faced illegal encroachments and construction—despite ongoing Supreme Court and NGT protections.",
+     "Authorities recorded 344 trees cut along Vyapar Kendra Road between Sectors 27 and 43, with no compensatory planting plan in place.",
+     "The Forest Survey of India (2023 report) highlights a sharp decline—3% in very dense forests and 1% in moderately dense forests across Haryana, driven largely by Gurugram’s continuing urban expansion"
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It Happens"
+   },
+   {
+    "type": "ol",
+    "items": [
+     "Illegal Sand/Stone Mining: Despite a 2009 Supreme Court ban, quarrying persists across the Aravallis and Nuh, with 31 FIRs filed and millions in penalties in a recent three-month crackdown.",
+     "Unregulated Urban Expansion: Unauthorized farmhouses, roads, and industrial plots have rapidly encroached upon forest land near Basai Meo and Gwal Pahari.",
+     "Weak Enforcement & Oversight: Despite legal protections like PLPA and NGT directives, implementation is often delayed or ignored. Local collusion and slow judicial follow-ups continue to stall critical safeguards.",
+     "Insufficient Afforestation Response: Tree-felling often happens without the legally mandated replanting or replacement schemes. Compensation mechanisms remain largely dormant."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Urban Heat-Islanding: Loss of forest cover accelerates rising temperatures—some sectors now record temperature differences of up to 7 °C compared with greener zones.",
+     "Ecological Decline: Groundwater recharge capacity is exposed, wetlands in Basai and Bandhwari face disruption, and vital biodiversity corridors (e.g. NCR to Sariska) are at risk",
+     "Cultural & Environmental Identity Loss: Tribal heritage, native species, and sacred groves—especially in areas like Mangar Bani—are being erased."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Opportunity for Intervention – Green Cover Restoration"
+   },
+   {
+    "type": "p",
+    "text": "Sponsor Native Tree Plantation Drives Along Aravalli Buffer Zones"
+   },
+   {
+    "type": "p",
+    "text": "Digitally Geo-Tag and Monitor Encroachment Hotspots"
+   },
+   {
+    "type": "p",
+    "text": "Lobby for Enforcement of PLPA & NGT Directives in Protected Areas"
+   },
+   {
+    "type": "p",
+    "text": "Organize Citizen Afforestation Projects (e.g., “Adopt-a-Hill”)"
+   },
+   {
+    "type": "p",
+    "text": "Fund School Eco-Clubs Around Basai & Bandhwari Wetland Conservation"
+   },
+   {
+    "type": "p",
+    "text": "Sponsor Restoration of Degraded Mining Pits into Rewilding Zones"
+   },
+   {
+    "type": "p",
+    "text": "Run Public Campaigns Demanding Mandatory Tree Compensation Laws"
+   }
+  ],
+  "join": [
+   "Join our weekly plantation drives in parks, hills, and public land banks.",
+   "Help create and maintain mini-forests using the Miyawaki method.",
+   "Adopt a tree and receive monthly growth updates with your name tag.",
+   "Report illegal tree cutting or mining activity via our city-wide helpline.",
+   "Organize school nature walks and biodiversity sessions to connect the next generation to green cover."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basai_Wetland",
+   "https://en.wikipedia.org/wiki/Mangar_Bani",
+   "https://theprint.in/india/haryana-saw-rise-in-total-forest-tree-cover-between-2021-and-2023-but-dense-forests-declined/2416417/",
+   "https://timesofindia.indiatimes.com/city/gurgaon/344-trees-to-make-way-for-key-road-expansion-project-in-gurgaon-greens-fume/articleshow/121347692.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/aravalis-under-attack-haryana-urges-sc-to-ban-mining-5km-inside-rajasthan-leaseholders-under-lens/articleshow/122611967.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/destruction-of-hillock-cec-gives-sc-photographic-video-evidence/articleshow/121504149.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/even-as-sc-hears-case-road-from-haryana-to-rajasthan-for-illegal-mining-rebuilt/articleshow/121580125.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/has-bandhwari-landfill-overshot-its-area-forest-dept-to-probe-demarcate/articleshow/122866918.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/what-are-aravalis-main-threats-greens-give-centre-state-report/articleshow/121542082.cms",
+   "https://www.indiatoday.in/india/story/aravalli-hills-illegal-mining-construction-forest-area-haryana-1593210-2019-08-29",
+   "https://www.newindianexpress.com/nation/2024/Dec/25/forest-cover-declines-in-haryana-punjab-tree-cover-shows-marginal-growth",
+   "https://www.timesofindia.indiatimes.com/city/gurgaon/haryana-faces-significant-decline-in-forest-and-tree-cover-in-2023/articleshow/115629669.cms"
+  ],
+  "order": 9
+ },
+ {
+  "slug": "united",
+  "title": "United Gurugram",
+  "tagline": "One city. Many voices. One future.",
+  "image": "/images/problems/united-hero.jpg",
+  "sideImage": "/images/problems/united-1.jpg",
+  "joinLabel": "Join the Circle",
+  "places": [
+   "Urban villages",
+   "Gated societies",
+   "Offices",
+   "Schools and colleges"
+  ],
+  "causes": [
+   "Few shared civic spaces",
+   "RWAs, villages and offices work in silos",
+   "Residents do not know where to start"
+  ],
+  "vision": "One team, one voice: a city where every Gurugrammer gives something back.",
+  "solution": [
+   {
+    "title": "Dialogue circles",
+    "text": "Monthly meetings across communities."
+   },
+   {
+    "title": "Youth civic clubs",
+    "text": "Students solve real local problems."
+   },
+   {
+    "title": "Storytelling",
+    "text": "Stories of people who worked together."
+   },
+   {
+    "title": "Public events",
+    "text": "Cleanathons, murals and shared meals."
+   },
+   {
+    "title": "WhatsApp radio",
+    "text": "Local audio and neighbourhood news."
+   }
+  ],
+  "activities": [
+   {
+    "title": "Civic Saturdays",
+    "text": "One morning, one neighbourhood fix"
+   },
+   {
+    "title": "Ward Champions",
+    "text": "A named volunteer lead in every ward"
+   },
+   {
+    "title": "Voice of Gurugram",
+    "text": "Open sessions on local problems"
+   },
+   {
+    "title": "Community Connectors",
+    "text": "Volunteers who link RWAs and villages"
+   },
+   {
+    "title": "Unity Mural",
+    "text": "A wall painted by many hands"
+   }
+  ],
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_962213f726154c11abce1e149d6da223.pdf",
+  "nominate": "Nominate a ward",
+  "question": "Want to bring two neighbourhoods together?",
+  "isNewCampaign": false,
+  "summary": "Glass towers share walls with old villages, yet people rarely meet. Citizens act alone, companies invest alone, and efforts overlap.",
+  "stats": [
+   {
+    "value": "300+",
+    "label": "urban villages and settlements beside elite sectors"
+   },
+   {
+    "value": "250+",
+    "label": "registered RWAs"
+   },
+   {
+    "value": "44%",
+    "label": "of residents feel cut off from civic life"
+   },
+   {
+    "value": "72%",
+    "label": "want more direct say in development"
+   }
+  ],
+  "goals": [
+   {
+    "value": "1 lakh",
+    "label": "citizens taking part"
+   },
+   {
+    "value": "100",
+    "label": "events"
+   },
+   {
+    "value": "500+",
+    "label": "local issues solved"
+   }
+  ],
+  "detail": [
+   {
+    "type": "p",
+    "text": "Gurugram is more than just a tech hub or real estate magnet — it’s a living, breathing city powered by millions of people across professions, neighborhoods, and cultures. Yet, these communities often operate in silos — citizens act alone, corporates invest in isolation, and civic bodies work under strain."
+   },
+   {
+    "type": "p",
+    "text": "United Gurugram envisions a city where everyone collaborates to solve shared challenges — from air quality and waterlogging to safety and inclusivity. A city where every Gurugrammer gives back — together."
+   },
+   {
+    "type": "h",
+    "text": "Why It Matters"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Fragmentation Limits Impact – Individual efforts often overlap, leaving systemic issues unsolved.",
+     "Institutions Hold Influence – Corporates, schools, RWAs, hospitals, and startups can drive city-wide momentum. In Gurugram, major CSR contributors including Maruti Suzuki, Hero Motocorp, and Powergrid invested heavily in education, health, and environment in FY22",
+     "City Pride Inspires Action – When people feel connected to their city, they protect and uplift it.",
+     "Collaboration Multiplies Scale – Neighborhood projects evolve into civic movements when diverse voices unite."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Where It Starts"
+   },
+   {
+    "type": "p",
+    "text": "United Gurugram will activate:"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Cross-Sector Collaborations – Roundtables between NGOs, corporates, citizens, startups, and the government.",
+     "City Identity Projects – Civic art, anthem campaigns, and “This is My Gurugram” photo stories.",
+     "Unified Civic Campaigns – Projects like “Green School Zones” or “Clean Gurugram by 2040.”",
+     "Impact Tracking Dashboards – See real-time impact by area, partner, or theme on a shared digital platform."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Opportunities for Intervention"
+   },
+   {
+    "type": "li",
+    "items": [
+     "Host a “United Gurugram Day” – Mobilize schools, brands, and citizens around a shared civic goal.",
+     "Sponsor Public Art for Change – Murals, sculptures, and installations that promote civic pride.",
+     "Invest in Civic Tech – Dashboards, map layers, and gamified apps to drive citywide behavior change.",
+     "Join the United Voices Network – A speaker and influencer alliance of citizens, founders, teachers & workers.",
+     "Launch Impact Clusters – Solve a local issue (e.g., waste in Sector 56) through joint citizen-brand action.",
+     "Nominate “Unity Champions” – Recognize groups making cross-community civic impact each month."
+    ]
+   },
+   {
+    "type": "h",
+    "text": "Why It’s Foundational"
+   },
+   {
+    "type": "p",
+    "text": "United Gurugram isn’t just a campaign — it’s the emotional and civic glue that connects all other initiatives: from the Gurugram Song to the Fund Lab, to our stakeholder and volunteer platforms — this is where we come together, not just to love our city, but to lead it forward (as described in our vision and operational roadmap)"
+   }
+  ],
+  "join": [
+   "Join cross-community meetups between RWAs, panchayats, and urban villages.",
+   "Host \"Voice of Gurugram\" sessions to discuss local problems and ideas for change.",
+   "Start inclusive campaigns in workplaces and schools that celebrate cultural harmony.",
+   "Facilitate civic dialogues between citizens and government for participatory solutions.",
+   "Volunteer as a Community Connector and bridge gaps in your ward or colony."
+  ],
+  "sources": [
+   "https://thecsrjournal.in/csr%E2%80%91gurugram%E2%80%91gurgaon%E2%80%91delhi%E2%80%91ncr%E2%80%91haryana%E2%80%91corporate%E2%80%91social%E2%80%91responsibility%E2%80%912",
+   "https://www.scribd.com/document/434376468/Fragmented%E2%80%91Citizenships%E2%80%91in%E2%80%91Gurgaon"
+  ],
+  "order": 10
+ }
+]

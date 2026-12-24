@@ -11,8 +11,8 @@ import SectionHead from '@/components/ui/SectionHead';
 import Stat from '@/components/ui/Stat';
 import Style from '@/components/ui/Style';
 import TickList from '@/components/ui/TickList';
-import { cityChapters, cityFacts, cityIntro, didYouKnow } from '@/data/city';
 import { places } from '@/data/map';
+import { getGurugramPage, getPageHead } from '@/lib/content';
 
 export const metadata = {
   title: 'About Gurugram',
@@ -24,27 +24,25 @@ const css = `
 @media(min-width:861px){.city-chapters .split:nth-child(even)>:first-child{order:2}}
 `;
 
-export default function GurugramPage() {
+export default async function GurugramPage() {
+  const head = await getPageHead('gurugram');
+  const page = await getGurugramPage();
   return (
     <>
       <Style id="gurugram" layer="page" css={css} />
-      <PhotoHero
-        image="/images/site/city-skyline.jpg"
-        title="From Millennium City to Mission City"
-        text="A village named after a teacher, now one of India’s busiest cities. Here is what it is, and what it needs."
-      />
+      <PhotoHero image={head.image} title={head.title} text={head.text} />
 
       <Section>
         <div className="split split--top">
-          <h2>A quiet village that became an urban engine</h2>
+          <h2>{page.introTitle}</h2>
           <div className="stack">
-            {cityIntro.map((paragraph) => (
+            {page.intro.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
         </div>
         <div className="grid-4 stat-pairs">
-          {cityFacts.map((fact) => (
+          {page.facts.map((fact) => (
             <Stat key={fact.label} {...fact} />
           ))}
         </div>
@@ -52,7 +50,7 @@ export default function GurugramPage() {
 
       <Section flush>
         <div className="city-chapters">
-          {cityChapters.map((chapter) => (
+          {page.chapters.map((chapter) => (
             <div className="split" key={chapter.title}>
               <Photo src={chapter.image} ratio="4/3" />
               <div className="stack">
@@ -82,7 +80,7 @@ export default function GurugramPage() {
 
       <Section background="var(--mint)">
         <SectionHead title="Did you know?" />
-        <FactCards facts={didYouKnow} />
+        <FactCards facts={page.didYouKnow} />
       </Section>
 
       <SongSection />

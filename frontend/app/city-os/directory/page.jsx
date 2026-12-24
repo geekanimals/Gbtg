@@ -1,10 +1,12 @@
 import DirectoryList from '@/components/directory/DirectoryList';
 import AppTitle from '@/components/layout/AppTitle';
-import { organisations, organisationTypes, toListItem } from '@/lib/organisations';
+import { getOrganisations } from '@/lib/content';
+import { organisationTypes, toListItem } from '@/lib/organisations';
 
 export const metadata = { title: 'Stakeholder Directory' };
 
-export default function CityOsDirectoryPage() {
+export default async function CityOsDirectoryPage() {
+  const organisations = await getOrganisations();
   return (
     <>
       <AppTitle

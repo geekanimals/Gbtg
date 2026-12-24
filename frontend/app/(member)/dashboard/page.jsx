@@ -1,52 +1,23 @@
-import AppTitle from '@/components/layout/AppTitle';
-import BadgeRow from '@/components/member/BadgeRow';
-import MetricRow from '@/components/member/MetricRow';
-import Button from '@/components/ui/Button';
-import EmptyState from '@/components/ui/EmptyState';
-import Panel from '@/components/ui/Panel';
-import RowList from '@/components/ui/RowList';
-import { tasks } from '@/data/members';
-import { problemById } from '@/data/problems';
+import DashboardView from '@/components/member/DashboardView';
+import MemberOnly from '@/components/member/MemberOnly';
+import { getPartnerGroups, getSettings, getTasks } from '@/lib/content';
 
 export const metadata = { title: 'My dashboard' };
 
-export default function DashboardPage() {
+export default async function DashboardPage() {
+  const [tasks, settings, groups] = await Promise.all([
+    getTasks(),
+    getSettings(),
+    getPartnerGroups(),
+  ]);
   return (
-    <>
-      <AppTitle title="Hello, member" text="Your points, tasks and groups in one place." />
-      <MetricRow
-        items={[
-          { icon: 'star', value: '0', label: 'points' },
-          { icon: 'circle-check', value: '0', label: 'tasks done' },
-          { icon: 'medal', value: 'None yet', label: 'badge' },
-          { icon: 'trophy', value: 'Not ranked', label: 'in the city' },
-        ]}
-      />
-      <Panel title="Start with one of these" linkLabel="All tasks" linkHref="/tasks">
-        <RowList
-          rows={tasks.slice(0, 3).map((task) => ({
-            icon: task.icon,
-            color: problemById[task.problem].color,
-            title: task.title,
-            text: `${task.points} points after checking`,
-            href: `/tasks/${task.slug}`,
-          }))}
-        />
-      </Panel>
-      <Panel title="My groups">
-        <EmptyState
-          icon="message-circle"
-          title="You have not joined a group"
-          text="There is one for each problem."
-        >
-          <Button href="/groups" variant="line">
-            See the groups
-          </Button>
-        </EmptyState>
-      </Panel>
-      <Panel title="Badges to earn">
-        <BadgeRow locked />
-      </Panel>
-    </>
+    <MemberOnly
+      heading="My dashboard"
+      icon="layout-dashboard"
+      title="Your dashboard is waiting"
+      text="Log in to see your points, tasks and groups."
+    >
+      <DashboardView tasks={tasks} settings={settings} groups={groups} />
+    </MemberOnly>
   );
 }

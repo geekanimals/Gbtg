@@ -5,7 +5,7 @@ import Card from '@/components/ui/Card';
 import IconBadge from '@/components/ui/IconBadge';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
-import scams from '@/data/content/scams.json';
+import { getScams } from '@/lib/content';
 
 const shown = ['atm-card-skimming', 'sim-swap', 'vishing-call-fraud'];
 
@@ -15,7 +15,8 @@ const courses = [
 ];
 
 // Only on the Cyber Safe page: scam library, the 1930 number and the two volunteer roles.
-export default function CyberHelp({ color }) {
+export default async function CyberHelp({ color }) {
+  const scams = await getScams();
   return (
     <Section background="var(--soft)">
       <SectionHead

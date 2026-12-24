@@ -7,6 +7,7 @@ import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import Steps from '@/components/ui/Steps';
 import Style from '@/components/ui/Style';
+import { getAboutPage, getPageHead } from '@/lib/content';
 
 export const metadata = {
   title: 'About us',
@@ -25,60 +26,20 @@ const css = `
 @media(max-width:860px){.about-why{grid-template-columns:minmax(0,1fr)}}
 `;
 
-const steps = [
-  { title: 'Ask', text: 'A neighbourhood names a problem.' },
-  { title: 'Check', text: 'We verify it on the ground.' },
-  { title: 'Align', text: 'Partners agree who does what.' },
-  { title: 'Act', text: 'A 90-day plan begins.' },
-  { title: 'Measure', text: 'We go back and share results.' },
-];
-
-const pillars = [
-  {
-    title: 'Sustainability & growth',
-    text: 'Practices that preserve the environment, enhance resilience and promote equitable development.',
-    icon: 'sprout',
-  },
-  {
-    title: 'Empowerment & inclusion',
-    text: 'Opportunities for all members of Gurugram’s diverse community to thrive and succeed.',
-    icon: 'users',
-  },
-  {
-    title: 'Collaborative action',
-    text: 'Partners pool resources, expertise and networks for greater impact on the city.',
-    icon: 'handshake',
-  },
-  {
-    title: 'Community engagement',
-    text: 'Every voice is heard, fostering a sense of belonging and collective ownership.',
-    icon: 'megaphone',
-  },
-];
-
-export default function AboutPage() {
+export default async function AboutPage() {
+  const head = await getPageHead('about');
+  const page = await getAboutPage();
   return (
     <>
       <Style id="about" layer="page" css={css} />
-      <PhotoHero
-        image="/images/site/community.jpg"
-        title="It starts with people who live here."
-        text="We bring residents, corporates and authorities together to solve what Gurugram struggles with most."
-      />
+      <PhotoHero image={head.image} title={head.title} text={head.text} />
 
       <Section>
         <div className="about-why">
           <h2>Why we exist</h2>
           <div className="stack">
-            <p className="lead">
-              Gurugram has people with problems, people with solutions and people with resources.
-              They rarely meet.
-            </p>
-            <p className="muted">
-              Our platform serves as a hub where all stakeholders of the city come together to make
-              a difference. We believe in the power of community engagement and connection to drive
-              positive change.
-            </p>
+            <p className="lead">{page.whyLead}</p>
+            <p className="muted">{page.whyText}</p>
           </div>
         </div>
       </Section>
@@ -87,35 +48,27 @@ export default function AboutPage() {
         <div className="about-aims">
           <div className="about-aims__mission">
             <h2>Mission</h2>
-            <p>
-              To bridge the gap between residents, corporates and authorities, facilitating
-              meaningful partnerships that address the needs of our community. We work with the
-              police and other government bodies on campaigns that promote safety, well-being,
-              sustainability and prosperity in Gurugram.
-            </p>
+            <p>{page.mission}</p>
           </div>
           <div className="about-aims__vision">
             <h2>Vision</h2>
-            <p>
-              A city where every voice is heard and every individual can thrive: a vibrant and
-              inclusive Gurugram, built by the collective efforts and talents of its residents.
-            </p>
+            <p>{page.vision}</p>
           </div>
         </div>
       </Section>
 
       <Section>
         <SectionHead title="How we work" note="The same path for every project, small or large." />
-        <Steps items={steps} />
+        <Steps items={page.steps} />
       </Section>
 
       <Section background="var(--soft)">
         <SectionHead title="What we stand for" />
-        <PageCards items={pillars} columns={4} />
+        <PageCards items={page.pillars} columns={4} />
       </Section>
 
-      <PeopleSection />
-      <Faq />
+      <PeopleSection page={page} />
+      <Faq questions={page.questions} />
       <JoinBand />
     </>
   );

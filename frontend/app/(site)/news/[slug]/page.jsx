@@ -9,10 +9,10 @@ import RichText from '@/components/ui/RichText';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import Style from '@/components/ui/Style';
-import { problemById } from '@/data/problems';
 import { site } from '@/data/site';
-import { articleBySlug, articles, relatedArticles } from '@/lib/articles';
+import { relatedArticles } from '@/lib/articles';
 import { categoryName } from '@/lib/categories';
+import { getArticles, getProblems } from '@/lib/content';
 
 const css = `
 .article-head{display:grid;gap:18px;max-width:940px}
@@ -25,12 +25,17 @@ const css = `
 .article-layout aside{position:static}}
 `;
 
-export function generateStaticParams() {
-  return articles.map((article) => ({ slug: article.slug }));
+const findArticle = async (params) => {
+  const { slug } = await params;
+  return (await getArticles()).find((article) => article.slug === slug);
+};
+
+export async function generateStaticParams() {
+  return (await getArticles()).map((article) => ({ slug: article.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const article = articleBySlug[(await params).slug];
+  const article = await findArticle(params);
   if (!article) return {};
   const description =
     article.excerpt.length > 160 ? `${article.excerpt.slice(0, 157)}…` : article.excerpt;
@@ -42,9 +47,13 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function ArticlePage({ params }) {
-  const article = articleBySlug[(await params).slug];
+  const article = await findArticle(params);
   if (!article) notFound();
-  const problem = problemById[article.category] || problemById.united;
+  const problems = await getProblems();
+  const problem =
+    problems.find((item) => item.id === article.category) ||
+    problems.find((item) => item.id === 'united');
+  const related = relatedArticles(await getArticles(), article.category, article.slug);
 
   return (
     <>
@@ -82,7 +91,7 @@ export default async function ArticlePage({ params }) {
       <Section background="var(--soft)">
         <SectionHead title="More like this" linkLabel="All stories" linkHref="/news" />
         <div className="grid-3">
-          {relatedArticles(article.category, 3, article.slug).map((other) => (
+          {related.map((other) => (
             <ArticleCard key={other.slug} article={other} />
           ))}
         </div>

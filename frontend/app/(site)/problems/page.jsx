@@ -6,7 +6,7 @@ import Icon from '@/components/ui/Icon';
 import Photo from '@/components/ui/Photo';
 import Section from '@/components/ui/Section';
 import Style from '@/components/ui/Style';
-import { problems } from '@/data/problems';
+import { getPageHead, getProblems } from '@/lib/content';
 
 export const metadata = {
   title: 'Problems & Solutions',
@@ -23,13 +23,15 @@ const css = `
 @media(max-width:860px){.problem-list a{grid-template-columns:1fr}.problem-list a>.photo{order:-1;min-height:0;height:220px}.problem-list__text{min-height:0}}
 `;
 
-export default function ProblemsPage() {
+export default async function ProblemsPage() {
+  const head = await getPageHead('problems');
+  const problems = await getProblems();
   return (
     <>
       <PageTitle
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Problems & Solutions' }]}
-        title="Ten problems. One city working on them."
-        text="Pick the one you care about. Each page shows what is wrong, what is being done and how to help."
+        title={head.title}
+        text={head.text}
       />
       <Section flush>
         <Style id="problem-list" layer="page" css={css} />

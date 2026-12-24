@@ -6,26 +6,26 @@ import StoryList from '@/components/stories/StoryList';
 import Photo from '@/components/ui/Photo';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
-import { stories } from '@/data/stories';
+import { getMedia, getPageHead, getStories } from '@/lib/content';
 
 export const metadata = {
   title: 'Success Stories',
   description: 'Work done in Gurugram with schools, companies, hospitals and the police.',
 };
 
-const press = [1, 2, 3, 4].map((number) => `/images/press/press-${number}.jpg`);
-
-export default function StoriesPage() {
-  const [lead, ...others] = stories;
+export default async function StoriesPage() {
+  const head = await getPageHead('stories');
+  const [lead, ...others] = await getStories();
+  const press = (await getMedia()).filter((item) => item.kind === 'Press').slice(0, 8);
   return (
     <>
       <PageTitle
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Success Stories' }]}
-        title="What was done, and who did it."
-        text="Work with schools, companies, hospitals and the police across the city."
+        title={head.title}
+        text={head.text}
       />
       <Section flush>
-        <FeaturedStory story={lead} />
+        {lead && <FeaturedStory story={lead} />}
         <StoryList stories={others} />
       </Section>
 
@@ -40,6 +40,7 @@ export default function StoriesPage() {
           </div>
           <div className="form-panel">
             <RequestForm
+              type="hero"
               subject="Local hero nomination"
               submitLabel="Nominate"
               fields={[
@@ -67,11 +68,11 @@ export default function StoriesPage() {
       <Section id="press">
         <SectionHead title="In the press" />
         <div className="grid-4 stat-pairs">
-          {press.map((image, index) => (
+          {press.map((item) => (
             <Photo
-              key={image}
-              src={image}
-              alt={`Newspaper clipping ${index + 1} about Give Back To Gurugram`}
+              key={item.src}
+              src={item.src}
+              alt={item.title}
               ratio="3/4"
               contain
               background="var(--soft)"

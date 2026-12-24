@@ -18,6 +18,19 @@ export const mainMenu = [
       { label: 'Media library', note: 'Photos, press and magazine', icon: 'image', href: '/media' },
       { label: 'City OS', note: 'The city dashboard', icon: 'gauge', href: '/city-os' },
       {
+        label: 'Gurus of Gurugram',
+        note: 'People and awards',
+        icon: 'star',
+        href: '/gurus',
+      },
+      { label: 'Gurugram anthem', note: 'Listen, sing, share', icon: 'play', href: '/anthem' },
+      {
+        label: 'Give back to your city',
+        note: 'Start it where you live',
+        icon: 'map-pin',
+        href: '/your-city',
+      },
+      {
         label: 'Questions',
         note: 'Joining, money and partners',
         icon: 'message-circle',
@@ -70,12 +83,25 @@ export const mainMenu = [
         icon: 'layout-dashboard',
         href: '/dashboard',
       },
+      {
+        label: 'Give back to get more',
+        note: 'Contribute, learn, earn, work',
+        icon: 'coins',
+        href: '/give-back-to-get-more',
+      },
+      { label: 'Benefits', note: 'What each member gets', icon: 'heart', href: '/benefits' },
       { label: 'Groups', note: 'One for each problem', icon: 'message-circle', href: '/groups' },
       {
         label: 'Leaderboard',
         note: 'Weekly, monthly, all time',
         icon: 'trophy',
         href: '/leaderboard',
+      },
+      {
+        label: 'Campaigns and solutions',
+        note: 'Ideas from members',
+        icon: 'lightbulb',
+        href: '/ideas',
       },
       { label: 'City OS', note: 'Missions, tables and projects', icon: 'gauge', href: '/city-os' },
     ],
@@ -86,7 +112,7 @@ export const mainMenu = [
     note: 'Give what you can',
     image: '/images/site/clean-drive.jpg',
     links: [
-      { label: 'Volunteer', note: 'Give a few hours', icon: 'hand-heart', href: '/get-involved' },
+      { label: 'Volunteer', note: 'Do what you love', icon: 'hand-heart', href: '/volunteer' },
       {
         label: 'Become a partner',
         note: '16 kinds of partners',
@@ -106,6 +132,12 @@ export const mainMenu = [
         href: '/events#host',
       },
       { label: 'Donate', note: 'Fund one fix', icon: 'piggy-bank', href: '/donate' },
+      {
+        label: 'Action Ledger',
+        note: 'Money received and used',
+        icon: 'coins',
+        href: '/action-ledger',
+      },
     ],
   },
   {
@@ -117,7 +149,19 @@ export const mainMenu = [
       { label: 'Latest stories', note: 'Sorted by problem', icon: 'newspaper', href: '/news' },
       { label: 'Events', note: 'Upcoming and past', icon: 'calendar', href: '/events' },
       { label: 'City directory', note: 'Find who does what', icon: 'search', href: '/directory' },
-      { label: 'Newsletter', note: 'City news by email', icon: 'mail', href: '/news#newsletter' },
+      {
+        label: 'Local businesses',
+        note: 'Offers for members',
+        icon: 'store',
+        href: '/businesses',
+      },
+      { label: 'Visit Gurugram', note: 'Guides and hosts', icon: 'map', href: '/visit' },
+      {
+        label: 'The Gurugram Monthly',
+        note: 'The digest by email',
+        icon: 'mail',
+        href: '/newsletters',
+      },
     ],
   },
 ];
@@ -132,6 +176,7 @@ export const footerMenu = [
       { label: 'Success stories', href: '/stories' },
       { label: 'Events', href: '/events' },
       { label: 'City news', href: '/news' },
+      { label: 'The Gurugram Monthly', href: '/newsletters' },
       { label: 'Media library', href: '/media' },
     ],
   },
@@ -142,11 +187,14 @@ export const footerMenu = [
   {
     title: 'Get involved',
     links: [
-      { label: 'Volunteer', href: '/get-involved' },
+      { label: 'Volunteer', href: '/volunteer' },
       { label: 'Become a partner', href: '/partners' },
       { label: 'Register your neighbourhood', href: '/register-neighbourhood' },
       { label: 'City directory', href: '/directory' },
+      { label: 'Local businesses', href: '/businesses' },
+      { label: 'Visit Gurugram', href: '/visit' },
       { label: 'Donate', href: '/donate' },
+      { label: 'Action Ledger', href: '/action-ledger' },
     ],
   },
 ];
@@ -155,6 +203,7 @@ export const memberMenu = [
   { label: 'Overview', icon: 'layout-dashboard', href: '/dashboard' },
   { label: 'Tasks', icon: 'list-checks', href: '/tasks' },
   { label: 'Groups', icon: 'message-circle', href: '/groups' },
+  { label: 'My ideas', icon: 'lightbulb', href: '/my-ideas' },
   { label: 'Leaderboard', icon: 'trophy', href: '/leaderboard' },
   { label: 'Profile', icon: 'user', href: '/profile' },
 ];
@@ -173,9 +222,4 @@ export const cityOsMenu = [
   { label: 'Directory', icon: 'building-2', href: '/city-os/directory', group: 2 },
   { label: 'My impact', icon: 'user', href: '/city-os/my-impact', group: 2 },
   { label: 'Back to website', icon: 'arrow-left', href: '/', group: 2 },
-];
-
-export const adminMenu = [
-  { label: 'Task checks', icon: 'circle-check', href: '/admin/task-checks' },
-  { label: 'Events and RSVPs', icon: 'calendar', href: '/admin/events' },
 ];

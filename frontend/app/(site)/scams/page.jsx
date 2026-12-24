@@ -3,14 +3,19 @@ import JoinBand from '@/components/sections/JoinBand';
 import PageTitle from '@/components/sections/PageTitle';
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
-import scams from '@/data/content/scams.json';
+import { getPageHead, getScams } from '@/lib/content';
 
-export const metadata = {
-  title: 'Cyber Scam Library',
-  description: `${scams.length} common cyber scams explained simply. Lost money? Call 1930 first.`,
-};
+export async function generateMetadata() {
+  const scams = await getScams();
+  return {
+    title: 'Cyber Scam Library',
+    description: `${scams.length} common cyber scams explained simply. Lost money? Call 1930 first.`,
+  };
+}
 
-export default function ScamsPage() {
+export default async function ScamsPage() {
+  const head = await getPageHead('scams');
+  const scams = await getScams();
   return (
     <>
       <PageTitle
@@ -19,8 +24,8 @@ export default function ScamsPage() {
           { label: 'Cyber Safe Gurugram', href: '/problems/cyber-safe-gurugram' },
           { label: 'Scam library' },
         ]}
-        title={`${scams.length} scams, explained simply.`}
-        text="Search by name or by what happened to you."
+        title={head.title.replace('{count}', scams.length)}
+        text={head.text}
       />
       <Section flush>
         <ScamLibrary scams={scams} />

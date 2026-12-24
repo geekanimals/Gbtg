@@ -169,4 +169,17 @@ const groups = [
   },
 ];
 
-export const partnerGroups = groups.map((g) => ({ ...g, ...(details[g.slug] || {}) }));
+const images = {
+  corporates: '/images/site/city-offices.jpg',
+  government: '/images/site/city-towers.jpg',
+  'schools-and-colleges': '/images/site/students.jpg',
+  ngos: '/images/problems/green-hero.jpg',
+  transport: '/images/site/rapid-metro.jpg',
+  rwas: '/images/problems/united-1.jpg',
+};
+
+export const partnerGroups = groups.map((group) => ({
+  ...group,
+  image: images[group.slug] || '/images/site/community.jpg',
+  ...details[group.slug],
+}));

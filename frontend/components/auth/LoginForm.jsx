@@ -1,50 +1,57 @@
 'use client';
 
 import Link from 'next/link';
-import { useState } from 'react';
-import Field from '@/components/forms/Field';
-import Button from '@/components/ui/Button';
+import { useRouter } from 'next/navigation';
+import { useMember } from '@/components/member/MemberProvider';
 import Style from '@/components/ui/Style';
+import { api, ApiError, hasBackend } from '@/lib/api';
+import AccountForm from './AccountForm';
 
 const css = `
-.login-form{display:grid;gap:18px}
-.login-form__message{padding:14px 18px;border-radius:14px;background:#fdf1cd;font-size:15px}
-.login-form a:not(.button){color:var(--green-strong);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.login-form__forgot{margin-top:-6px;font-size:14px;text-align:right}
+.login-form__new{padding-top:4px;text-align:center}
 `;
 
-// Connect this to the backend's login. Until then it says so instead of pretending.
-export default function LoginForm() {
-  const [tried, setTried] = useState(false);
+const fields = [
+  { name: 'email', label: 'Email', type: 'email', required: true, autoComplete: 'email' },
+  {
+    name: 'password',
+    label: 'Password',
+    type: 'password',
+    required: true,
+    autoComplete: 'current-password',
+  },
+];
+
+// next: the page to open after logging in.
+export default function LoginForm({ next }) {
+  const router = useRouter();
+  const { setUser } = useMember();
+
+  const logIn = async (values) => {
+    if (!hasBackend) {
+      throw new ApiError('Member accounts are not open yet, so you cannot log in for now.');
+    }
+    const { user } = await api('/auth/login', { body: values });
+    setUser(user);
+    router.push(next);
+  };
 
   return (
-    <form
-      className="login-form"
-      onSubmit={(event) => {
-        event.preventDefault();
-        setTried(true);
-      }}
-    >
-      <Style id="login-form" css={css} />
-      <Field label="Email" type="email" name="email" required autoComplete="email" />
-      <Field
-        label="Password"
-        type="password"
-        name="password"
-        required
-        autoComplete="current-password"
-      />
-      {tried && (
-        <p className="login-form__message" role="alert">
-          Member accounts are not open yet, so you cannot log in for now.{' '}
-          <Link href="/signup">Join the movement</Link> and we will tell you when they open.
+    <AccountForm
+      fields={fields}
+      submitLabel="Log in"
+      onSend={logIn}
+      extra={
+        <p className="login-form__forgot">
+          <Style id="login-form" css={css} />
+          <Link href="/forgot-password">Forgot your password?</Link>
         </p>
-      )}
-      <Button type="submit" full>
-        Log in
-      </Button>
-      <p>
+      }
+    >
+      <p className="login-form__new">
         New here? <Link href="/signup">Join the movement</Link>
       </p>
-    </form>
+    </AccountForm>
   );
 }

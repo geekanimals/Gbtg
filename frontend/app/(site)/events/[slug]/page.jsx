@@ -8,7 +8,7 @@ import RichText from '@/components/ui/RichText';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import Style from '@/components/ui/Style';
-import { eventBySlug, events } from '@/data/events';
+import { getEvents } from '@/lib/content';
 
 const css = `
 .event-facts{display:grid;gap:14px}
@@ -19,20 +19,26 @@ const css = `
 
 export const revalidate = 3600;
 
-export function generateStaticParams() {
-  return events.map((event) => ({ slug: event.slug }));
+const findEvent = async (params) => {
+  const { slug } = await params;
+  return (await getEvents()).find((event) => event.slug === slug);
+};
+
+export async function generateStaticParams() {
+  return (await getEvents()).map((event) => ({ slug: event.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const event = eventBySlug[(await params).slug];
+  const event = await findEvent(params);
   return event
     ? { title: event.title, description: event.summary, openGraph: { images: [event.image] } }
     : {};
 }
 
 export default async function EventPage({ params }) {
-  const event = eventBySlug[(await params).slug];
+  const event = await findEvent(params);
   if (!event) notFound();
+  const others = (await getEvents()).filter((other) => other.slug !== event.slug);
   const facts = [
     ['calendar', event.dateLabel],
     ['clock', event.timeLabel],
@@ -80,11 +86,9 @@ export default async function EventPage({ params }) {
       <Section background="var(--soft)">
         <SectionHead title="More events" linkLabel="All events" linkHref="/events" />
         <div className="grid-3">
-          {events
-            .filter((other) => other.slug !== event.slug)
-            .map((other) => (
-              <EventCard key={other.slug} event={other} />
-            ))}
+          {others.slice(0, 3).map((other) => (
+            <EventCard key={other.slug} event={other} />
+          ))}
         </div>
       </Section>
     </>

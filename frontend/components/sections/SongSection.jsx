@@ -1,29 +1,31 @@
 import Button from '@/components/ui/Button';
 import Photo from '@/components/ui/Photo';
 import Section from '@/components/ui/Section';
-import { song } from '@/data/site';
+import { getSite } from '@/lib/content';
 
-export default function SongSection() {
+export default async function SongSection() {
+  const site = await getSite();
   return (
     <Section background="var(--skin)">
       <div className="split">
-        <Photo src="/images/site/city-skyline.jpg" ratio="3/2" />
+        <Photo src={site.songImage} ratio="3/2" />
         <div className="stack">
-          <h2>The Gurugram Song</h2>
-          <p>
-            An original song about the city, its people and the way we move together. Play it, share
-            it, sing along.
-          </p>
+          <h2>{site.songTitle}</h2>
+          <p>{site.songText}</p>
           <div className="actions">
-            <Button href={song.video} icon="play">
+            <Button href={site.songVideo} icon="play">
               Watch the video
             </Button>
-            <Button href={song.spotify} variant="line">
-              Spotify
-            </Button>
-            <Button href={song.appleMusic} variant="line">
-              Apple Music
-            </Button>
+            {site.songSpotify && (
+              <Button href={site.songSpotify} variant="line">
+                Spotify
+              </Button>
+            )}
+            {site.songAppleMusic && (
+              <Button href={site.songAppleMusic} variant="line">
+                Apple Music
+              </Button>
+            )}
           </div>
         </div>
       </div>

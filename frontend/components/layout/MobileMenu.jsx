@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { useMember } from '@/components/member/MemberProvider';
 import Button from '@/components/ui/Button';
 import Icon from '@/components/ui/Icon';
 import IconBadge from '@/components/ui/IconBadge';
@@ -20,6 +21,7 @@ const css = `
 `;
 
 export default function MobileMenu() {
+  const { user } = useMember();
   return (
     <nav className="mobile-menu" aria-label="Main menu">
       <Style id="mobile-menu" css={css} />
@@ -47,12 +49,20 @@ export default function MobileMenu() {
         </details>
       ))}
       <div className="mobile-menu__actions">
-        <Button href="/signup" full>
-          Join the movement
-        </Button>
-        <Button href="/login" variant="line" full>
-          Log in
-        </Button>
+        {user ? (
+          <Button href="/dashboard" full>
+            My GBTG
+          </Button>
+        ) : (
+          <>
+            <Button href="/signup" full>
+              Join the movement
+            </Button>
+            <Button href="/login" variant="line" full>
+              Log in
+            </Button>
+          </>
+        )}
       </div>
     </nav>
   );

@@ -14,6 +14,8 @@ const css = `
 .button--yellow:hover{background:#ffda6b}
 .button--white{background:#fff;color:var(--deep)}
 .button--white:hover{background:var(--mint)}
+.button--danger{background:var(--red);color:#fff}
+.button--danger:hover{background:#8d1b2b}
 .button--line{border-color:#b9c8bf;color:var(--ink);background:transparent}
 .button--line:hover{border-color:var(--deep);background:var(--mint)}
 .button--ghost{border-color:rgba(255,255,255,.8);color:#fff}
@@ -21,7 +23,8 @@ const css = `
 .button:disabled{opacity:.55;cursor:not-allowed}
 `;
 
-const isOutside = (href) => /^(https?:|mailto:|tel:)/.test(href);
+// /api addresses are files from the backend, not pages.
+const isOutside = (href) => /^(https?:|mailto:|tel:|\/api\/)/.test(href);
 
 // A link when it has href, a real <button> when it does not.
 export default function Button({

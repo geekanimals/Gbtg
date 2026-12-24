@@ -5,8 +5,7 @@ import Button from '@/components/ui/Button';
 import Icon from '@/components/ui/Icon';
 import Panel from '@/components/ui/Panel';
 import Style from '@/components/ui/Style';
-import { waysToJoin } from '@/data/cityOs';
-import { problems } from '@/data/problems';
+import { getCityOsPage, getProjects } from '@/lib/content';
 
 export const metadata = { title: 'Project Marketplace' };
 
@@ -19,8 +18,8 @@ const css = `
 .ways span span{display:block;font-size:14px;line-height:1.4;color:var(--mute)}
 `;
 
-export default function MarketplacePage() {
-  const projects = problems.filter((problem) => problem.proposal);
+export default async function MarketplacePage() {
+  const [projects, { waysToJoin }] = await Promise.all([getProjects(), getCityOsPage()]);
   return (
     <>
       <Style id="marketplace" layer="page" css={css} />
@@ -39,11 +38,11 @@ export default function MarketplacePage() {
         ))}
       </ul>
       <h2 style={{ fontSize: 'clamp(22px, 2vw, 26px)' }}>
-        {projects.length} city proposals looking for partners
+        {projects.length} projects looking for partners
       </h2>
       <div className="grid-3">
-        {projects.map((problem) => (
-          <ProjectCard key={problem.id} problem={problem} />
+        {projects.map((project) => (
+          <ProjectCard key={project.slug} project={project} />
         ))}
       </div>
       <Panel title="Have a local project in mind?">

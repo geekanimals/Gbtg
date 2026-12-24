@@ -4,21 +4,19 @@ import PartnerGroupCard from '@/components/partners/PartnerGroupCard';
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
-import { partnerGroups } from '@/data/partnerGroups';
+import { getPageHead, getPartnerGroups } from '@/lib/content';
 
 export const metadata = {
   title: 'Give Back to Get More',
   description: 'Sixteen kinds of partners: what each one gives, gets and does first.',
 };
 
-export default function PartnersPage() {
+export default async function PartnersPage() {
+  const head = await getPageHead('partners');
+  const partnerGroups = await getPartnerGroups();
   return (
     <>
-      <PhotoHero
-        image="/images/site/hero-saplings.jpg"
-        title="Give back to get more."
-        text="Bring what you can. Ask for what you need. Find your group below."
-      >
+      <PhotoHero image={head.image} title={head.title} text={head.text}>
         <Button href="#groups" variant="yellow">
           Find your group
         </Button>

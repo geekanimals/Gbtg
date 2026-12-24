@@ -1,10 +1,11 @@
 import AppTitle from '@/components/layout/AppTitle';
 import TaskCard from '@/components/member/TaskCard';
-import { tasks } from '@/data/members';
+import { getTasks } from '@/lib/content';
 
 export const metadata = { title: 'Tasks' };
 
-export default function TasksPage() {
+export default async function TasksPage() {
+  const tasks = await getTasks();
   return (
     <>
       <AppTitle title="Tasks" text="Pick one, do it near home and post your proof." />

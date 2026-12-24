@@ -21,7 +21,11 @@ export default function ActivityList({ problem }) {
       <ul>
         {problem.activities.map((activity, index) => (
           <li key={activity.title}>
-            <IconBadge name={icons[index]} background="var(--soft)" color={problem.color} />
+            <IconBadge
+              name={icons[index % icons.length]}
+              background="var(--soft)"
+              color={problem.color}
+            />
             <div>
               <h3>{activity.title}</h3>
               <p>{activity.text}</p>

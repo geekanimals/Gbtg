@@ -1,6 +1,7 @@
 import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import Style from '@/components/ui/Style';
+import { getSite } from '@/lib/content';
 
 const css = `
 .join-band .section__inner{display:flex;align-items:center;justify-content:space-between;gap:28px 64px;flex-wrap:wrap}
@@ -8,17 +9,14 @@ const css = `
 `;
 
 // Green band that closes most pages. Pass children to replace the two default buttons.
-export default function JoinBand({
-  title = 'Pick one problem. Give one hour.',
-  text = 'You do not need to be an expert. Choose what bothers you most and we will show you a first step nearby.',
-  children,
-}) {
+export default async function JoinBand({ title, text, children }) {
+  const site = await getSite();
   return (
     <Section background="var(--green-strong)" color="#fff" className="join-band">
       <Style id="join-band" css={css} />
       <div className="join-band__text">
-        <h2>{title}</h2>
-        <p className="lead">{text}</p>
+        <h2>{title || site.joinTitle}</h2>
+        <p className="lead">{text || site.joinText}</p>
       </div>
       <div className="actions">
         {children || (

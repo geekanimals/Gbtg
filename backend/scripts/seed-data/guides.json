@@ -1,0 +1,473 @@
+[
+ {
+  "slug": "volunteer",
+  "name": "Volunteer",
+  "title": "Do what you love doing, for the city.",
+  "text": "Students, parents, home-makers, working people and seniors. Choose what interests you, like an elective, and give the time you have.",
+  "image": "/images/site/clean-drive.jpg",
+  "cardsTitle": "Choose what interests you",
+  "cards": [
+   {
+    "title": "Clean and green",
+    "text": "Clean-ups, planting and caring for saplings.",
+    "icon": "sprout"
+   },
+   {
+    "title": "Water",
+    "text": "Photograph flooded spots and help with rainwater pits.",
+    "icon": "droplets"
+   },
+   {
+    "title": "Teaching",
+    "text": "Read, teach or mentor for an hour a week.",
+    "icon": "book-open"
+   },
+   {
+    "title": "Safety",
+    "text": "Cyber safety talks, safe streets and safe commutes.",
+    "icon": "shield-check"
+   },
+   {
+    "title": "Media and design",
+    "text": "Write, photograph, film or design for a campaign.",
+    "icon": "camera"
+   },
+   {
+    "title": "Events",
+    "text": "Help to plan and run drives, walks and gatherings.",
+    "icon": "calendar"
+   }
+  ],
+  "stepsTitle": "From the first hour to Legend",
+  "steps": [
+   {
+    "title": "Choose",
+    "text": "Pick one or two interests."
+   },
+   {
+    "title": "Join in",
+    "text": "Come to a drive or do a task near home."
+   },
+   {
+    "title": "Post proof",
+    "text": "A photo and the place. Our team checks it."
+   },
+   {
+    "title": "Rise",
+    "text": "Points lift you from level to level."
+   }
+  ],
+  "questions": [
+   {
+    "question": "How much time do I need?",
+    "answer": "One hour is enough for most tasks. You decide how often."
+   },
+   {
+    "question": "Can school students take part?",
+    "answer": "Yes, together with a parent or a teacher. An adult should fill in the form."
+   }
+  ],
+  "formTitle": "Tell us about you",
+  "formText": "We write back with something near you.",
+  "order": 1
+ },
+ {
+  "slug": "benefits",
+  "name": "Benefits of joining",
+  "title": "Everyone gives. Everyone gets.",
+  "text": "What membership brings to residents, students, companies, NGOs and offices.",
+  "image": "/images/site/gathering.jpg",
+  "cardsTitle": "What you get",
+  "cards": [
+   {
+    "title": "Residents",
+    "text": "Points, levels and a say in what is fixed near you.",
+    "icon": "house",
+    "href": "/partners/residents"
+   },
+   {
+    "title": "Students",
+    "text": "City projects, people to learn from and a record of what you did.",
+    "icon": "graduation-cap",
+    "href": "/partners/schools-and-colleges"
+   },
+   {
+    "title": "Companies",
+    "text": "Local partners, ready projects and a clear report for your CSR.",
+    "icon": "building-2",
+    "href": "/partners/corporates"
+   },
+   {
+    "title": "NGOs",
+    "text": "Volunteers, funders and offices at one table.",
+    "icon": "hand-heart",
+    "href": "/partners/ngos"
+   },
+   {
+    "title": "Government",
+    "text": "Residents and partners in one place, and who is doing what.",
+    "icon": "landmark",
+    "href": "/partners/government"
+   },
+   {
+    "title": "Local businesses",
+    "text": "A page of your own and customers who care about the city.",
+    "icon": "store",
+    "href": "/businesses#apply"
+   }
+  ],
+  "stepsTitle": "How to join",
+  "steps": [
+   {
+    "title": "Sign up",
+    "text": "It is free and takes two minutes."
+   },
+   {
+    "title": "Say who you are",
+    "text": "A resident, a school, a company, an NGO or an office."
+   },
+   {
+    "title": "Start small",
+    "text": "Your dashboard shows a first step that fits you."
+   }
+  ],
+  "questions": [],
+  "formTitle": "",
+  "formText": "",
+  "order": 2
+ },
+ {
+  "slug": "give-back-to-get-more",
+  "name": "Give back to get more",
+  "title": "Give back to get more.",
+  "text": "Contribute, learn, earn and work. The more you put into the city, the more comes back to you.",
+  "image": "/images/site/community.jpg",
+  "cardsTitle": "Four ways to get more",
+  "cards": [
+   {
+    "title": "Contribute",
+    "text": "Do missions, post proof and collect points.",
+    "icon": "heart",
+    "href": "/tasks",
+    "linkLabel": "See the missions"
+   },
+   {
+    "title": "Learn",
+    "text": "Join sessions, projects and people who know how.",
+    "icon": "book-open",
+    "href": "/events",
+    "linkLabel": "See the events"
+   },
+   {
+    "title": "Earn",
+    "text": "Offers from local businesses, and paid work as a city guide.",
+    "icon": "coins",
+    "href": "/businesses",
+    "linkLabel": "See the offers"
+   },
+   {
+    "title": "Work",
+    "text": "Show what you did. Partners look for people who act.",
+    "icon": "briefcase",
+    "href": "/city-os/my-impact",
+    "linkLabel": "See my record"
+   }
+  ],
+  "stepsTitle": "",
+  "steps": [],
+  "questions": [
+   {
+    "question": "What are points good for?",
+    "answer": "They lift your level, put you on the leaderboard and show partners what you have done. They cannot be exchanged for money."
+   }
+  ],
+  "formTitle": "",
+  "formText": "",
+  "order": 3
+ },
+ {
+  "slug": "visit",
+  "name": "Visit Gurugram",
+  "title": "See Gurugram with people who live here.",
+  "text": "Walk with a member as your guide, join an experience or stay with a host. You need no account.",
+  "image": "/images/site/city-skyline.jpg",
+  "cardsTitle": "What you can do",
+  "cards": [
+   {
+    "title": "Explore the city",
+    "text": "Its story, places and numbers.",
+    "icon": "map",
+    "href": "/gurugram"
+   },
+   {
+    "title": "Walk with a guide",
+    "text": "A member shows you their Gurugram.",
+    "icon": "user",
+    "href": "#visitor",
+    "linkLabel": "Ask for a guide"
+   },
+   {
+    "title": "Join an experience",
+    "text": "A clean-up, a lake walk or a community meal.",
+    "icon": "calendar",
+    "href": "/events"
+   },
+   {
+    "title": "Stay with a host",
+    "text": "Spend a night with people from the city.",
+    "icon": "house",
+    "href": "#visitor",
+    "linkLabel": "Ask for a host"
+   },
+   {
+    "title": "Eat and shop local",
+    "text": "Businesses that support the city.",
+    "icon": "store",
+    "href": "/businesses"
+   },
+   {
+    "title": "Leave something good",
+    "text": "Give to one project before you go.",
+    "icon": "piggy-bank",
+    "href": "/donate"
+   }
+  ],
+  "stepsTitle": "How it works",
+  "steps": [
+   {
+    "title": "Ask",
+    "text": "Tell us when you come and what you like."
+   },
+   {
+    "title": "We look",
+    "text": "Our team looks for a member who fits."
+   },
+   {
+    "title": "You talk",
+    "text": "You agree on time, place and price with them."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who are the guides and hosts?",
+    "answer": "Members of Give Back To Gurugram who offered to help. Our team talks to them before it introduces anyone. Please meet in a public place first."
+   },
+   {
+    "question": "What does it cost?",
+    "answer": "You agree on that with your guide or host. We take no payment on this website."
+   }
+  ],
+  "formTitle": "Plan your visit",
+  "formText": "Tell us when you come and what you would like.",
+  "order": 4
+ },
+ {
+  "slug": "anthem",
+  "name": "Gurugram anthem",
+  "title": "The official unofficial anthem of Gurugram.",
+  "text": "Made together by students and teachers of Blue Bells School, the Give Back To Gurugram team and people who helped to film it.",
+  "image": "/images/site/students.jpg",
+  "cardsTitle": "Take it to every corner of the city",
+  "cards": [
+   {
+    "title": "Schools and colleges",
+    "text": "Sing it in assembly and film your version.",
+    "icon": "school"
+   },
+   {
+    "title": "Offices",
+    "text": "Play it on a Friday or at your next event.",
+    "icon": "building-2"
+   },
+   {
+    "title": "Cafés and bars",
+    "text": "Put it on the evening playlist.",
+    "icon": "store"
+   },
+   {
+    "title": "Societies",
+    "text": "Play it at your next celebration.",
+    "icon": "house"
+   },
+   {
+    "title": "Creators",
+    "text": "Make a reel and tag us.",
+    "icon": "camera"
+   },
+   {
+    "title": "Everyone",
+    "text": "Share it with three friends and earn points.",
+    "icon": "users",
+    "href": "/tasks/share-the-gurugram-anthem",
+    "linkLabel": "Do this mission"
+   }
+  ],
+  "stepsTitle": "Put your version on the map",
+  "steps": [
+   {
+    "title": "Play or sing it",
+    "text": "At school, at work or at home."
+   },
+   {
+    "title": "Film it",
+    "text": "Ask everyone in the video first."
+   },
+   {
+    "title": "Send us the link",
+    "text": "We share the ones we love."
+   }
+  ],
+  "questions": [],
+  "formTitle": "Send us your version",
+  "formText": "A link to your video is enough.",
+  "order": 5
+ },
+ {
+  "slug": "gurus",
+  "name": "Gurus of Gurugram and awards",
+  "title": "Gurus of Gurugram",
+  "text": "People who shaped this city, and people who are doing it now.",
+  "image": "/images/site/city-ashram.jpg",
+  "cardsTitle": "The awards are coming",
+  "cards": [
+   {
+    "title": "Top contributors",
+    "text": "Members with the most checked work in a year.",
+    "icon": "trophy",
+    "href": "/leaderboard",
+    "linkLabel": "See the leaderboard"
+   },
+   {
+    "title": "Stars of Gurugram",
+    "text": "People and groups named by the city.",
+    "icon": "star",
+    "href": "#nominate",
+    "linkLabel": "Nominate someone"
+   }
+  ],
+  "stepsTitle": "",
+  "steps": [],
+  "questions": [],
+  "formTitle": "Who should be here?",
+  "formText": "Tell us about someone who gives a lot to this city.",
+  "order": 6
+ },
+ {
+  "slug": "your-city",
+  "name": "Give back to your city",
+  "title": "Give back to your city.",
+  "text": "What works in Gurugram can work anywhere. Take the model, start with residents and make it your own.",
+  "image": "/images/site/green-city.jpg",
+  "cardsTitle": "What is in the kit",
+  "cards": [
+   {
+    "title": "The model",
+    "text": "Ten problems, a group for each and a table where people decide.",
+    "icon": "layers"
+   },
+   {
+    "title": "Tasks and points",
+    "text": "How to turn help into small tasks, with proof and points.",
+    "icon": "list-checks"
+   },
+   {
+    "title": "Partners",
+    "text": "How to bring companies, NGOs, schools and offices together.",
+    "icon": "handshake"
+   },
+   {
+    "title": "First 90 days",
+    "text": "A plan from the first meeting to the first result.",
+    "icon": "calendar"
+   },
+   {
+    "title": "Media",
+    "text": "How to tell the story and start a city anthem.",
+    "icon": "megaphone"
+   },
+   {
+    "title": "Open money",
+    "text": "How to show every rupee that comes in and goes out.",
+    "icon": "coins",
+    "href": "/action-ledger"
+   }
+  ],
+  "stepsTitle": "How to start",
+  "steps": [
+   {
+    "title": "Apply",
+    "text": "Tell us about your city and your team."
+   },
+   {
+    "title": "Talk",
+    "text": "We go through your plan together."
+   },
+   {
+    "title": "Get the kit",
+    "text": "Chosen teams get everything we use."
+   },
+   {
+    "title": "Launch",
+    "text": "Residents lead, and we stay in touch."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who can apply?",
+    "answer": "A group of at least three residents who want to work on it for a year."
+   }
+  ],
+  "formTitle": "Start in your city",
+  "formText": "In India or anywhere else.",
+  "order": 7
+ },
+ {
+  "slug": "donate",
+  "name": "Donate: amounts and questions",
+  "title": "Donate",
+  "text": "The page itself is under “Top of each page”. Here are the amounts in the form and the questions below it.",
+  "image": "",
+  "cardsTitle": "Amounts in the form",
+  "cards": [
+   {
+    "title": "₹100",
+    "text": "Residents",
+    "icon": "house"
+   },
+   {
+    "title": "₹1,001",
+    "text": "Government employees",
+    "icon": "landmark"
+   },
+   {
+    "title": "₹10,001",
+    "text": "Media houses",
+    "icon": "newspaper"
+   },
+   {
+    "title": "₹1,00,000",
+    "text": "Corporates",
+    "icon": "building-2"
+   }
+  ],
+  "stepsTitle": "",
+  "steps": [],
+  "questions": [
+   {
+    "question": "I pay taxes. Why should I give here?",
+    "answer": "Taxes pay for the city’s big work. This money goes into small local fixes that residents choose, and it does not replace what the city has to do. You can follow every rupee in the Action Ledger."
+   },
+   {
+    "question": "Can a company give?",
+    "answer": "Yes. Companies can support a project from their CSR, ESG, EPR or marketing budget. Write to us and we agree on the project, the papers and the report."
+   },
+   {
+    "question": "How do I know where it went?",
+    "answer": "Money received and used is listed in the Action Ledger, with the date and the bill."
+   }
+  ],
+  "formTitle": "",
+  "formText": "",
+  "order": 8
+ }
+]

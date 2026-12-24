@@ -42,7 +42,7 @@ function sourceName(address) {
 }
 
 // The problem, where and why it happens, figures, then the full note with its sources.
-export default function ProblemFacts({ problem, detail }) {
+export default function ProblemFacts({ problem }) {
   return (
     <div className="problem-facts" style={{ '--fact-color': problem.color }}>
       <Style id="problem-facts" css={css} />
@@ -83,19 +83,19 @@ export default function ProblemFacts({ problem, detail }) {
         </p>
       )}
 
-      {detail && (
+      {problem.detail.length > 0 && (
         <details className="problem-facts__more">
           <summary>
             Read the full note and its sources
             <Icon name="chevron-down" size={22} />
           </summary>
           <div>
-            <RichText blocks={detail.detail} headingLevel={3} />
-            {detail.sources.length > 0 && (
+            <RichText blocks={problem.detail} headingLevel={3} />
+            {problem.sources.length > 0 && (
               <div>
                 <h3>Sources</h3>
                 <ul className="problem-facts__sources">
-                  {detail.sources.map((source) => (
+                  {problem.sources.map((source) => (
                     <li key={source}>
                       <a href={source} target="_blank" rel="noopener noreferrer">
                         {sourceName(source)}

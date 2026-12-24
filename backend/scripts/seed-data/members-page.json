@@ -1,0 +1,33 @@
+[
+ {
+  "slug": "main",
+  "howItWorks": [
+   {
+    "title": "Sign up",
+    "text": "Choose a problem you care about."
+   },
+   {
+    "title": "Take a task",
+    "text": "Pick one near your sector."
+   },
+   {
+    "title": "Post proof",
+    "text": "Add a photo and place."
+   },
+   {
+    "title": "Earn points",
+    "text": "Our team checks each one."
+   },
+   {
+    "title": "Climb the board",
+    "text": "Top members are recognised monthly."
+   }
+  ],
+  "groupRules": [
+   "Respect everyone",
+   "Protect people’s privacy",
+   "No sales or spam",
+   "Post only what you have checked, with place and date"
+  ]
+ }
+]

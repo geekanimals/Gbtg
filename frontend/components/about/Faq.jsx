@@ -13,34 +13,7 @@ const css = `
 @media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}}
 `;
 
-const questions = [
-  {
-    question: 'Who can join?',
-    answer:
-      'Anyone who lives, works or studies in Gurugram: a resident, an RWA, a school, a company or an NGO.',
-  },
-  {
-    question: 'Do I need experience?',
-    answer: 'No. Choose a problem that bothers you and we will show you a first step nearby.',
-  },
-  {
-    question: 'How do companies take part?',
-    answer:
-      'Through CSR support, staff time or expertise on one local project. The partner page for corporates explains what you give, what you get and the five steps.',
-  },
-  {
-    question: 'Can my school start a chapter?',
-    answer:
-      'Yes. Youth Action Clubs are run by students and guided by a teacher. Write to us with your school’s name and we will plan the first meeting.',
-  },
-  {
-    question: 'I lost money to an online scam. What now?',
-    answer:
-      'Call 1930 at once, or report at cybercrime.gov.in. The faster you report, the better the chance of stopping the transfer.',
-  },
-];
-
-export default function Faq() {
+export default function Faq({ questions }) {
   return (
     <Section background="var(--soft)" id="questions">
       <Style id="faq" css={css} />

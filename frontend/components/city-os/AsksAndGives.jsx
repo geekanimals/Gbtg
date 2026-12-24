@@ -1,6 +1,6 @@
 import Icon from '@/components/ui/Icon';
 import Style from '@/components/ui/Style';
-import { tableSeats } from '@/data/cityOs';
+import { getCityOsPage } from '@/lib/content';
 
 const css = `
 .asks-gives{width:100%;border-collapse:collapse;text-align:left}
@@ -18,7 +18,13 @@ const css = `
 }
 `;
 
-export default function AsksAndGives() {
+// members: who really sits at the table, [{ name, gives, asks }]. Without them it shows what
+// each kind of group usually brings.
+export default async function AsksAndGives({ members = [] }) {
+  const seats =
+    members.length > 0
+      ? members.map((member) => ({ ...member, icon: 'user' }))
+      : (await getCityOsPage()).seats;
   return (
     <>
       <Style id="asks-gives" css={css} />
@@ -31,16 +37,16 @@ export default function AsksAndGives() {
           </tr>
         </thead>
         <tbody>
-          {tableSeats.map((seat) => (
-            <tr key={seat.group}>
+          {seats.map((seat) => (
+            <tr key={seat.name}>
               <th scope="row">
                 <span>
                   <Icon name={seat.icon} size={20} />
-                  {seat.group}
+                  {seat.name}
                 </span>
               </th>
-              <td data-label="Can give">{seat.gives}</td>
-              <td data-label="Asks for">{seat.asks}</td>
+              <td data-label="Can give">{seat.gives || '–'}</td>
+              <td data-label="Asks for">{seat.asks || '–'}</td>
             </tr>
           ))}
         </tbody>

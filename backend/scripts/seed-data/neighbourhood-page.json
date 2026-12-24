@@ -1,0 +1,60 @@
+[
+ {
+  "slug": "main",
+  "types": [
+   {
+    "icon": "house",
+    "title": "Communities & RWAs"
+   },
+   {
+    "icon": "school",
+    "title": "Schools & colleges"
+   },
+   {
+    "icon": "building-2",
+    "title": "Corporates & associations"
+   },
+   {
+    "icon": "store",
+    "title": "Local bodies & businesses"
+   },
+   {
+    "icon": "hand-heart",
+    "title": "NGOs & organisations"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Register",
+    "text": "Tell us who you are and one local need."
+   },
+   {
+    "title": "Meet the team",
+    "text": "We visit and listen."
+   },
+   {
+    "title": "Map asks and gives",
+    "text": "What you need, what you can offer."
+   },
+   {
+    "title": "Spot the project",
+    "text": "Choose the idea with the best chance."
+   },
+   {
+    "title": "Write the proposal",
+    "text": "Budget, owner and expected change."
+   },
+   {
+    "title": "Meet partners and funders",
+    "text": "Selected projects are presented."
+   }
+  ],
+  "needs": [
+   "One local contact",
+   "At least two group conversations",
+   "Clarity on what your area needs",
+   "Openness to working together"
+  ],
+  "note": "Joining does not guarantee funding. We help you shape a strong project and meet the right people."
+ }
+]

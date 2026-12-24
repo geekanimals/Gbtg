@@ -15,7 +15,7 @@ const css = `
 
 // What a visitor sees after a form: a thank-you when the backend took it, or the
 // message ready to email while there is no backend yet.
-export default function ReadyToSend({ subject, message, sent, onEdit }) {
+export default function ReadyToSend({ subject, message, sent, thanks, onEdit }) {
   const box = useRef(null);
   const [copied, setCopied] = useState(false);
 
@@ -25,8 +25,8 @@ export default function ReadyToSend({ subject, message, sent, onEdit }) {
     return (
       <div className="ready" ref={box} tabIndex={-1} role="status">
         <Style id="ready" css={css} />
-        <h3>Thank you. We have it.</h3>
-        <p>Our team will write back to you soon.</p>
+        <h3>{thanks?.title || 'Thank you. We have it.'}</h3>
+        <p>{thanks?.text || 'Our team will write back to you soon.'}</p>
       </div>
     );
   }

@@ -2,4 +2,3 @@ node_modules
 .next
 package-lock.json
 data/content
-data/image-sources.json

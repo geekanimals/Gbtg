@@ -1,0 +1,155 @@
+[
+ {
+  "slug": "photograph-a-flooded-street",
+  "title": "Photograph a flooded street",
+  "points": 20,
+  "icon": "camera",
+  "problem": "water",
+  "text": "Take one clear photo from a safe place. Add the exact spot and time so the team can check it.",
+  "rules": [
+   "Stand well away from moving water",
+   "No faces or number plates",
+   "Today’s photo only"
+  ],
+  "needsPhoto": true,
+  "repeatable": true,
+  "order": 1
+ },
+ {
+  "slug": "join-a-society-clean-up",
+  "title": "Join a society clean-up",
+  "points": 50,
+  "icon": "recycle",
+  "problem": "clean",
+  "text": "Join a clean-up in your society, school or market. Share one photo from before and one from after.",
+  "rules": [
+   "Wear gloves",
+   "Ask before you photograph people",
+   "Sort dry and wet waste"
+  ],
+  "needsPhoto": true,
+  "repeatable": true,
+  "order": 2
+ },
+ {
+  "slug": "check-a-sapling",
+  "title": "Check a sapling",
+  "points": 15,
+  "icon": "sprout",
+  "problem": "green",
+  "text": "Visit a sapling planted near you. Water it if the soil is dry and tell us how it is doing.",
+  "rules": [
+   "Add the exact spot",
+   "One photo of the whole plant",
+   "Today’s photo only"
+  ],
+  "needsPhoto": true,
+  "repeatable": true,
+  "order": 3
+ },
+ {
+  "slug": "share-the-1930-helpline",
+  "title": "Tell an older neighbour about 1930",
+  "points": 15,
+  "icon": "phone",
+  "problem": "cyber",
+  "text": "Explain what to do in the first hour after a scam: call 1930 and report at cybercrime.gov.in.",
+  "rules": [
+   "Never ask for anyone’s bank details",
+   "Save 1930 in their phone",
+   "Leave a short note about how it went"
+  ],
+  "needsPhoto": false,
+  "repeatable": true,
+  "order": 4
+ },
+ {
+  "slug": "invite-three-friends",
+  "title": "Invite three friends",
+  "points": 10,
+  "icon": "users",
+  "problem": "united",
+  "text": "Bring three people who live, work or study in Gurugram to the movement.",
+  "rules": [
+   "Only people who said yes",
+   "No bulk messages"
+  ],
+  "needsPhoto": false,
+  "repeatable": false,
+  "order": 5
+ },
+ {
+  "slug": "share-the-gurugram-anthem",
+  "title": "Share the Gurugram anthem",
+  "points": 10,
+  "icon": "play",
+  "problem": "united",
+  "text": "Send the anthem to three friends or put it in your story. A screenshot is your proof.",
+  "rules": [
+   "Hide names and numbers in the screenshot",
+   "No bulk messages"
+  ],
+  "needsPhoto": true,
+  "repeatable": false,
+  "order": 6
+ },
+ {
+  "slug": "follow-us",
+  "title": "Follow us on social media",
+  "points": 5,
+  "icon": "heart",
+  "problem": "united",
+  "text": "Follow Give Back To Gurugram on one network. You find the links at the end of every page.",
+  "rules": [
+   "One screenshot is enough"
+  ],
+  "needsPhoto": true,
+  "repeatable": false,
+  "order": 7
+ },
+ {
+  "slug": "share-one-of-our-posts",
+  "title": "Share one of our posts",
+  "points": 10,
+  "icon": "megaphone",
+  "problem": "united",
+  "text": "Pick a post that matters to you and share it with a line of your own.",
+  "rules": [
+   "Hide names and numbers in the screenshot",
+   "One proof for each post"
+  ],
+  "needsPhoto": true,
+  "repeatable": true,
+  "order": 8
+ },
+ {
+  "slug": "play-the-anthem-at-your-place",
+  "title": "Play the anthem at your school, office or café",
+  "points": 50,
+  "icon": "school",
+  "problem": "united",
+  "text": "Ask the people in charge, play it once and take a photo of the moment.",
+  "rules": [
+   "Ask before you photograph people",
+   "Add the name of the place"
+  ],
+  "needsPhoto": true,
+  "repeatable": true,
+  "order": 9
+ },
+ {
+  "slug": "bring-a-local-business",
+  "title": "Bring a local business",
+  "points": 40,
+  "icon": "store",
+  "problem": "united",
+  "text": "Tell a shop or café near you about us and help them to apply for a listing.",
+  "rules": [
+   "Only businesses that said yes",
+   "Write their name in the note"
+  ],
+  "needsPhoto": true,
+  "repeatable": true,
+  "order": 10
+ }
+]

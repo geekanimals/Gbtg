@@ -13,13 +13,17 @@ const css = `
 
 // Two bars drawn to the same scale: an earlier figure and a later one.
 export default function TrendBars({ trend, color }) {
-  const most = Math.max(trend.from.value, trend.to.value);
+  const points = [
+    { label: trend.fromLabel, value: trend.fromValue, text: trend.fromText },
+    { label: trend.toLabel, value: trend.toValue, text: trend.toText },
+  ];
+  const most = Math.max(...points.map((point) => point.value)) || 1;
   return (
     <div className="trend-bars" style={{ '--trend': color }}>
       <Style id="trend-bars" css={css} />
       <h3>{trend.title}</h3>
       <dl>
-        {[trend.from, trend.to].map((point) => (
+        {points.map((point) => (
           <div key={point.label}>
             <dt>{point.label}</dt>
             <dd>

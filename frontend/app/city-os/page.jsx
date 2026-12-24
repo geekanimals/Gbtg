@@ -7,10 +7,10 @@ import Button from '@/components/ui/Button';
 import Panel from '@/components/ui/Panel';
 import RowList from '@/components/ui/RowList';
 import Style from '@/components/ui/Style';
-import { reportedFigures } from '@/lib/cityFigures';
 import { problemById, problems } from '@/data/problems';
-import { articles } from '@/lib/articles';
 import { categoryName } from '@/lib/categories';
+import { reportedFigures } from '@/lib/cityFigures';
+import { getArticles, getProblems, getSettings } from '@/lib/content';
 
 const css = `
 .os-home{display:grid;grid-template-columns:minmax(0,1fr) 336px;gap:24px;align-items:start}
@@ -21,7 +21,12 @@ const css = `
 @media(max-width:1180px){.os-home{grid-template-columns:minmax(0,1fr)}}
 `;
 
-export default function CityOsHomePage() {
+export default async function CityOsHomePage() {
+  const [articles, settings, withFigures] = await Promise.all([
+    getArticles(),
+    getSettings(),
+    getProblems(),
+  ]);
   const water = problemById.water;
   return (
     <>
@@ -40,7 +45,11 @@ export default function CityOsHomePage() {
         </Panel>
         <div className="os-home__side">
           <Panel background="var(--deep)" color="#fff">
-            <ScoreRing onDark />
+            <ScoreRing
+              onDark
+              score={settings.cityScore}
+              note={settings.cityScoreNote || undefined}
+            />
           </Panel>
           <Panel title="Do something today" background="var(--yellow)">
             <Button href="/get-involved" variant="dark" full>
@@ -57,7 +66,7 @@ export default function CityOsHomePage() {
       </div>
 
       <Panel title="City figures" linkLabel="Open dashboard" linkHref="/city-os/dashboard">
-        <MetricRow items={reportedFigures.slice(0, 4)} />
+        <MetricRow items={reportedFigures(withFigures).slice(0, 4)} />
         <p className="os-note">
           Reported figures from our problem pages, not live data. Live readings will be added as
           departments and sensors are connected.

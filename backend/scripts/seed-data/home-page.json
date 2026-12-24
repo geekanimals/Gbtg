@@ -1,0 +1,26 @@
+[
+ {
+  "slug": "main",
+  "storyTitle": "Gurugram gives us so much. Let’s give back.",
+  "storyLead": "Give Back To Gurugram brings residents, companies, schools and government to one table. People bring problems. Others bring skills, money or time. We connect them, start small and show what changed.",
+  "storyText": "It is a permanent city platform, not a one-time campaign.",
+  "numbers": [
+   {
+    "value": "153",
+    "label": "places prone to waterlogging"
+   },
+   {
+    "value": "1,100–1,600",
+    "label": "tonnes of waste a day, most of it untreated"
+   },
+   {
+    "value": "32,755",
+    "label": "cybercrime complaints in 2023"
+   },
+   {
+    "value": "144 µg/m³",
+    "label": "average PM2.5 in winter 2024–25, against a guideline of 15"
+   }
+  ]
+ }
+]

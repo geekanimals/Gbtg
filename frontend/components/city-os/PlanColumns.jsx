@@ -1,6 +1,6 @@
 import Style from '@/components/ui/Style';
 import TickList from '@/components/ui/TickList';
-import { ninetyDayPlan } from '@/data/cityOs';
+import { getCityOsPage } from '@/lib/content';
 
 const css = `
 .plan-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
@@ -9,11 +9,13 @@ const css = `
 .plan-columns__days{font-size:14px;font-weight:500;color:var(--plan)}
 `;
 
-export default function PlanColumns({ color = 'var(--green-strong)' }) {
+// plan: the mission's own plan, or empty for the sample.
+export default async function PlanColumns({ color = 'var(--green-strong)', plan = [] }) {
+  const parts = plan.length > 0 ? plan : (await getCityOsPage()).samplePlan;
   return (
     <ol className="plan-columns" style={{ '--plan': color }}>
       <Style id="plan-columns" css={css} />
-      {ninetyDayPlan.map((part) => (
+      {parts.map((part) => (
         <li key={part.days}>
           <div>
             <p className="plan-columns__days">{part.days}</p>

@@ -12,10 +12,11 @@ const css = `
 
 const length = 2 * Math.PI * 66;
 
-// score: 0 to 100, or empty while there is no score yet.
+// score: a number up to max, or null while there is no score yet.
 export default function ScoreRing({
   title = 'City Score',
   score = null,
+  max = 100,
   note = 'The first score comes when missions report checked results.',
   onDark = false,
 }) {
@@ -43,7 +44,7 @@ export default function ScoreRing({
               strokeWidth="12"
               strokeLinecap="round"
               stroke={onDark ? 'var(--yellow)' : 'var(--green)'}
-              strokeDasharray={`${(length * score) / 100} ${length}`}
+              strokeDasharray={`${length * Math.min(1, score / max)} ${length}`}
             />
           )}
         </svg>

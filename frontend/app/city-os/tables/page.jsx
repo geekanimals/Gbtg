@@ -5,10 +5,19 @@ import Panel from '@/components/ui/Panel';
 import RowList from '@/components/ui/RowList';
 import Tag from '@/components/ui/Tag';
 import { problems } from '@/data/problems';
+import { getMissions } from '@/lib/content';
 
 export const metadata = { title: 'Problem Tables' };
 
-export default function TablesPage() {
+const statusText = {
+  Forming: 'Collecting members. First meeting to be announced.',
+  Active: 'Meeting and working on its plan.',
+  Paused: 'On hold for now.',
+  Finished: 'The work of this table is done.',
+};
+
+export default async function TablesPage() {
+  const missions = await getMissions();
   return (
     <>
       <AppTitle
@@ -21,9 +30,9 @@ export default function TablesPage() {
             icon: problem.icon,
             color: problem.color,
             title: `${problem.shortName} Table`,
-            text: 'Collecting members. First meeting to be announced.',
+            text: statusText[missions[problem.id].tableStatus],
             href: `/city-os/missions/${problem.slug}`,
-            end: <Tag color={problem.color}>Forming</Tag>,
+            end: <Tag color={problem.color}>{missions[problem.id].tableStatus}</Tag>,
           }))}
         />
       </Panel>

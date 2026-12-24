@@ -6,6 +6,7 @@ import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import Style from '@/components/ui/Style';
 import TickList from '@/components/ui/TickList';
+import { getNeighbourhoodPage, getPageHead } from '@/lib/content';
 
 export const metadata = {
   title: 'Register Your Neighbourhood',
@@ -22,32 +23,13 @@ const css = `
 .hood-note b{font-weight:600}
 `;
 
-const types = [
-  { icon: 'house', label: 'Communities & RWAs' },
-  { icon: 'school', label: 'Schools & colleges' },
-  { icon: 'building-2', label: 'Corporates & associations' },
-  { icon: 'store', label: 'Local bodies & businesses' },
-  { icon: 'hand-heart', label: 'NGOs & organisations' },
-];
-
-const steps = [
-  { title: 'Register', text: 'Tell us who you are and one local need.' },
-  { title: 'Meet the team', text: 'We visit and listen.' },
-  { title: 'Map asks and gives', text: 'What you need, what you can offer.' },
-  { title: 'Spot the project', text: 'Choose the idea with the best chance.' },
-  { title: 'Write the proposal', text: 'Budget, owner and expected change.' },
-  { title: 'Meet partners and funders', text: 'Selected projects are presented.' },
-];
-
-export default function RegisterNeighbourhoodPage() {
+export default async function RegisterNeighbourhoodPage() {
+  const head = await getPageHead('register-neighbourhood');
+  const page = await getNeighbourhoodPage();
   return (
     <>
       <Style id="hood" layer="page" css={css} />
-      <PhotoHero
-        image="/images/problems/united-1.jpg"
-        title="Bring your neighbourhood’s ideas to life."
-        text="A six-month programme with Neighbourhoods of the Future, for 20 to 25 communities."
-      >
+      <PhotoHero image={head.image} title={head.title} text={head.text}>
         <Button href="#register" variant="yellow">
           Register your neighbourhood
         </Button>
@@ -56,10 +38,10 @@ export default function RegisterNeighbourhoodPage() {
       <Section>
         <SectionHead title="What counts as a neighbourhood" />
         <ul className="hood-types">
-          {types.map((type) => (
-            <li key={type.label}>
+          {page.types.map((type) => (
+            <li key={type.title}>
               <IconBadge name={type.icon} background="var(--green-strong)" color="#fff" />
-              {type.label}
+              {type.title}
             </li>
           ))}
         </ul>
@@ -68,7 +50,7 @@ export default function RegisterNeighbourhoodPage() {
       <Section background="var(--deep)" color="#fff">
         <SectionHead onDark title="From problem to project" />
         <ol className="hood-steps">
-          {steps.map((step) => (
+          {page.steps.map((step) => (
             <li key={step.title}>
               <h3>{step.title}</h3>
               <p>{step.text}</p>
@@ -81,24 +63,15 @@ export default function RegisterNeighbourhoodPage() {
         <div className="split split--top">
           <div className="stack">
             <h2>What we need from you</h2>
-            <TickList
-              items={[
-                'One local contact',
-                'At least two group conversations',
-                'Clarity on what your area needs',
-                'Openness to working together',
-              ]}
-            />
+            <TickList items={page.needs} />
             <div className="hood-note">
               <b>Good to know</b>
-              <p>
-                Joining does not guarantee funding. We help you shape a strong project and meet the
-                right people.
-              </p>
+              <p>{page.note}</p>
             </div>
           </div>
           <div className="form-panel form-panel--soft">
             <RequestForm
+              type="neighbourhood"
               subject="Neighbourhood registration"
               submitLabel="Register"
               fields={[
@@ -113,7 +86,7 @@ export default function RegisterNeighbourhoodPage() {
                   label: 'What kind of group is it?',
                   type: 'select',
                   required: true,
-                  options: types.map((type) => type.label),
+                  options: page.types.map((type) => type.title),
                 },
                 { name: 'name', label: 'Your name', required: true, autoComplete: 'name' },
                 { name: 'phone', label: 'Phone', type: 'tel', required: true, autoComplete: 'tel' },

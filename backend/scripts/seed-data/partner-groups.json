@@ -1,0 +1,584 @@
+[
+ {
+  "slug": "government",
+  "name": "Government",
+  "icon": "landmark",
+  "color": "var(--deep)",
+  "headline": "Bring one local issue to the table",
+  "gives": [
+   "Name a department lead",
+   "Share site data and guide permissions"
+  ],
+  "gets": [
+   "Resident, NGO and business partners in one place",
+   "See who is doing what and what changed"
+  ],
+  "firstStep": "Pick one waste hotspot for a joint pilot",
+  "image": "/images/site/city-towers.jpg",
+  "tagline": "Building Gurugram’s Future, Together. A results-driven public–private partnership model for solving the city’s most urgent civic challenges.",
+  "offers": [
+   "Turnkey Civic Solutions – ready-to-launch campaigns for 7 urban challenges.",
+   "Impact Measurement Dashboard – real-time project tracking for government visibility.",
+   "Community Mobilization Engine – we activate corporates, RWAs, schools, and NGOs.",
+   "High-Impact PR & Branding – co-branded campaigns showcasing government leadership."
+  ],
+  "areas": [
+   "Waterlogging & Rainwater Harvesting – sector-specific drainage and storage solutions.",
+   "Air Pollution – tree plantation, traffic management awareness, AQI monitoring.",
+   "Waste Management – segregation drives, recycling partnerships, landfill diversion.",
+   "Cybersecurity – school programs, senior citizen awareness, fraud prevention.",
+   "Women & Citizen Safety – safety audits, helpline promotion, RWA workshops.",
+   "Deforestation Control – urban green belts, Miyawaki forests, biodiversity drives.",
+   "Traffic & Mobility – parking solutions, congestion management initiatives."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a briefing call with our PPP team.",
+   "Select Priority Areas – Identify 1–2 civic challenges most urgent for your jurisdiction.",
+   "Co-Design the Action Plan – We prepare a tailored, impact-focused plan with timelines & KPIs.",
+   "Mobilize Resources – Combine your department’s expertise with CSR, NGO, and citizen participation.",
+   "Launch & Measure Impact – Execute campaigns with real-time progress reports and media coverage."
+  ],
+  "order": 1
+ },
+ {
+  "slug": "schools-and-colleges",
+  "name": "Schools & colleges",
+  "icon": "school",
+  "color": "var(--cyber)",
+  "headline": "Make your city the classroom",
+  "gives": [
+   "A teacher and student team",
+   "Host a campus project or session"
+  ],
+  "gets": [
+   "Project ideas for student clubs",
+   "Local mentors and partners"
+  ],
+  "firstStep": "Start a campus waste audit",
+  "image": "/images/site/students.jpg",
+  "tagline": "Educating Leaders, Shaping Cities. Empowering students and institutions to drive Gurugram’s civic transformation.",
+  "offers": [
+   "Curriculum-Integrated Campaigns – projects that fit into academic programs.",
+   "Impact Measurement Dashboard – track student engagement and project outcomes.",
+   "Student Leadership Programs – train student ambassadors for civic change.",
+   "Co-Branding Opportunities – promote your institution in city-wide awareness campaigns."
+  ],
+  "areas": [
+   "Cybersecurity Education – training for students, teachers, and parents on safe digital practices.",
+   "Waste Management – campus-wide segregation and recycling drives.",
+   "Water Conservation – rainwater harvesting and awareness workshops.",
+   "Women & Student Safety – safety audits, self-defense sessions, and awareness events.",
+   "Air Quality Improvement – plantation drives, clean air campaigns, and indoor AQI monitoring.",
+   "Deforestation Awareness – student-led green belt development and biodiversity projects.",
+   "Traffic & Mobility – safe transport programs and traffic awareness for students."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our education partnerships team.",
+   "Select Focus Areas – Identify key challenges impacting your campus and students.",
+   "Co-Create the Action Plan – We design a customised program with timelines, budgets, and KPIs.",
+   "Mobilise Resources – Combine your facilities, student engagement, and CSR/government funding.",
+   "Launch & Monitor – Execute the project with measurable outcomes and media coverage."
+  ],
+  "order": 2
+ },
+ {
+  "slug": "corporates",
+  "name": "Corporates",
+  "icon": "building-2",
+  "color": "var(--clean)",
+  "headline": "Put your team to work for Gurugram",
+  "gives": [
+   "CSR support, staff time or expertise",
+   "Adopt one local project with a clear goal"
+  ],
+  "gets": [
+   "Local implementation partners",
+   "An impact report for the work you support"
+  ],
+  "firstStep": "Back a clean-up route",
+  "image": "/images/site/city-offices.jpg",
+  "tagline": "Powering Change Through Purpose. Transforming Gurugram while meeting your CSR and ESG goals.",
+  "offers": [
+   "End-to-End CSR Project Management – from ideation to execution.",
+   "Impact Measurement & Reporting – aligned with ESG disclosure norms.",
+   "Public–Private Partnerships – leverage government collaboration for scale.",
+   "Brand Integration – co-branding opportunities across campaigns and media."
+  ],
+  "areas": [
+   "Water Management – rainwater harvesting, urban water conservation.",
+   "Air Quality Improvement – industrial emission reduction support, green cover expansion.",
+   "Waste Management – circular economy projects, recycling infrastructure.",
+   "Cybersecurity Awareness – city-wide training and awareness drives.",
+   "Women & Citizen Safety – workplace and community safety programs.",
+   "Deforestation Control – large-scale plantation and biodiversity restoration.",
+   "Traffic & Mobility – sustainable commuting and congestion reduction initiatives."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our corporate partnerships team.",
+   "Select Focus Areas – Align civic issues with your CSR priorities.",
+   "Co-Create the Action Plan – Develop a detailed roadmap with budgets, timelines, and KPIs.",
+   "Mobilise Resources – Combine corporate funding, expertise, and networks.",
+   "Launch & Monitor – Execute projects with transparent impact tracking and media coverage."
+  ],
+  "order": 3
+ },
+ {
+  "slug": "banks",
+  "name": "Banks",
+  "icon": "banknote",
+  "color": "var(--women)",
+  "headline": "Help customers spot a scam",
+  "gives": [
+   "Trainers and simple examples",
+   "A fraud-awareness session"
+  ],
+  "gets": [
+   "Reach families through partners",
+   "Track participation"
+  ],
+  "firstStep": "Run one session for senior citizens",
+  "image": "/images/site/community.jpg",
+  "tagline": "Financing a Stronger, Safer Gurugram. Investing in community growth while strengthening financial trust.",
+  "offers": [
+   "Financial Literacy Programs – train citizens on safe banking, investments, and digital transactions.",
+   "Cybersecurity Awareness – prevent online fraud and protect customer assets.",
+   "Impact Measurement Dashboard – transparent tracking of program reach and results.",
+   "Co-Branding – promote your bank in civic awareness campaigns and events."
+  ],
+  "areas": [
+   "Cyber Fraud Prevention – workshops for customers and employees.",
+   "Women & Citizen Safety – financial independence programs for women.",
+   "Waste Reduction – paperless banking and eco-initiatives.",
+   "Water & Environment Projects – CSR support for sustainability drives.",
+   "Air Quality – sponsor green cover expansion and clean air initiatives.",
+   "Deforestation Control – fund biodiversity restoration projects.",
+   "Traffic & Mobility – support public transport and safe commuting programs."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our banking partnerships team.",
+   "Select Focus Areas – Choose civic issues aligned with your CSR and brand vision.",
+   "Co-Create the Action Plan – Map timelines, budgets, and measurable KPIs.",
+   "Mobilise Resources – Combine financial expertise, funding, and community access.",
+   "Launch & Monitor – Roll out programs with impact tracking and media recognition."
+  ],
+  "order": 4
+ },
+ {
+  "slug": "ngos",
+  "name": "NGOs",
+  "icon": "hand-heart",
+  "color": "var(--deep)",
+  "headline": "Take your work to more communities",
+  "gives": [
+   "A proven programme and field team",
+   "What you learned and need"
+  ],
+  "gets": [
+   "Neighbourhood groups and volunteers",
+   "Funders and civic bodies"
+  ],
+  "firstStep": "Take one programme to a new area",
+  "image": "/images/problems/green-hero.jpg",
+  "order": 5
+ },
+ {
+  "slug": "malls",
+  "name": "Malls",
+  "icon": "shopping-bag",
+  "color": "var(--cyber)",
+  "headline": "Give shoppers a way to pitch in",
+  "gives": [
+   "A weekend space",
+   "A spot on your screens"
+  ],
+  "gets": [
+   "Activities families can join",
+   "Community and recycling partners"
+  ],
+  "firstStep": "Host a dry-waste drop-off",
+  "image": "/images/site/community.jpg",
+  "tagline": "Turning Footfall into Community Impact. Where shopping meets social change.",
+  "offers": [
+   "Cause-Based Mall Events – awareness drives, exhibitions, and community activities.",
+   "Sustainability Integration – waste segregation, energy-saving programs, green spaces.",
+   "Impact Measurement Dashboard – track shopper engagement and campaign results.",
+   "Co-Branding – highlight your mall as a hub for civic transformation."
+  ],
+  "areas": [
+   "Waste Management – introduce recycling kiosks and reduce single-use plastics.",
+   "Water Conservation – install water-saving systems and host awareness drives.",
+   "Air Quality Improvement – indoor AQI monitoring and plantation drives.",
+   "Cybersecurity Awareness – shopper campaigns on online safety.",
+   "Women & Citizen Safety – enhanced mall security and awareness programs.",
+   "Deforestation Control – fund urban greening projects.",
+   "Traffic & Mobility – manage parking, promote public transport use."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our retail partnerships team.",
+   "Select Focus Areas – Choose causes that align with your mall’s vision.",
+   "Co-Create the Action Plan – Plan activations with budgets, timelines, and KPIs.",
+   "Mobilise Resources – Engage tenants, shoppers, and CSR funding.",
+   "Launch & Monitor – Deliver campaigns with measurable impact and strong PR."
+  ],
+  "order": 6
+ },
+ {
+  "slug": "telecom",
+  "name": "Telecom",
+  "icon": "radio-tower",
+  "color": "var(--clean)",
+  "headline": "Put a useful alert in more hands",
+  "gives": [
+   "Approved messaging channels",
+   "Digital-safety tips"
+  ],
+  "gets": [
+   "Campaigns with civic partners",
+   "See how many people you reach"
+  ],
+  "firstStep": "Co-create one scam alert",
+  "image": "/images/site/community.jpg",
+  "tagline": "Connecting People, Powering Change. Using connectivity to create community impact.",
+  "offers": [
+   "Cause-Driven SMS & Digital Campaigns – reach citizens directly with awareness content.",
+   "Community Engagement Platforms – create mobile apps or portals for civic reporting.",
+   "Impact Measurement Dashboard – track reach and participation in real-time.",
+   "Co-Branding – align your brand with visible change in the community."
+  ],
+  "areas": [
+   "Cybersecurity Awareness – SMS alerts, fraud prevention messages, and online safety campaigns.",
+   "Waste Reduction – promote e-bills, device recycling programs.",
+   "Water Conservation – awareness through customer outreach channels.",
+   "Air Quality Improvement – mass communication for green drives.",
+   "Women & Citizen Safety – emergency helpline integration and alerts.",
+   "Deforestation Control – support community tree-planting initiatives.",
+   "Traffic & Mobility – real-time traffic updates and road safety campaigns."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our telecom partnerships team.",
+   "Select Focus Areas – Choose causes that align with your CSR and business goals.",
+   "Co-Create the Action Plan – Map timelines, budgets, and delivery channels.",
+   "Mobilise Resources – Use your customer base, tech platforms, and CSR funds.",
+   "Launch & Monitor – Execute campaigns with measurable reach and community outcomes."
+  ],
+  "order": 7
+ },
+ {
+  "slug": "hospitals",
+  "name": "Hospitals",
+  "icon": "hospital",
+  "color": "var(--women)",
+  "headline": "Take health advice closer to home",
+  "gives": [
+   "A clinician’s time",
+   "Practical advice for residents"
+  ],
+  "gets": [
+   "Schools and RWAs that want outreach",
+   "Questions from the community"
+  ],
+  "firstStep": "Offer one respiratory-health session",
+  "image": "/images/site/community.jpg",
+  "tagline": "Healing Communities Beyond Healthcare. Extending care from the wards to the wider world.",
+  "offers": [
+   "Public Health Awareness Campaigns – preventive healthcare education for citizens.",
+   "Wellness Screenings – free or subsidised health check-ups in the community.",
+   "Impact Measurement Dashboard – track health outcomes and community reach.",
+   "Co-Branding Opportunities – align your hospital’s name with impactful initiatives."
+  ],
+  "areas": [
+   "Women & Citizen Safety – mental health support, trauma care awareness.",
+   "Air Quality & Health – respiratory health programs linked to pollution control efforts.",
+   "Waste Management – biomedical waste reduction and safe disposal.",
+   "Water Conservation – ensuring clean water access in communities.",
+   "Cybersecurity in Healthcare – protecting patient data and systems.",
+   "Deforestation & Health – educating on links between environment and well-being.",
+   "Traffic & Mobility – promoting road safety and accident prevention."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our healthcare partnerships team.",
+   "Select Focus Areas – Identify priority community health challenges.",
+   "Co-Create the Action Plan – Develop a detailed plan with budgets, timelines, and KPIs.",
+   "Mobilise Resources – Combine hospital expertise, facilities, and CSR/government funding.",
+   "Launch & Monitor – Execute with measurable results and media visibility."
+  ],
+  "order": 8
+ },
+ {
+  "slug": "philanthropists",
+  "name": "Philanthropists",
+  "icon": "piggy-bank",
+  "color": "var(--deep)",
+  "headline": "Help a local idea get started",
+  "gives": [
+   "Fund a pilot or mentor a team",
+   "Share the issue you care about"
+  ],
+  "gets": [
+   "Local teams and projects",
+   "See what your support delivered"
+  ],
+  "firstStep": "Help one neighbourhood test an idea",
+  "image": "/images/site/community.jpg",
+  "tagline": "Investing in a Legacy of Change. Turning generosity into lasting city transformation.",
+  "offers": [
+   "Turnkey Civic Projects – ready to fund and implement immediately.",
+   "Impact Measurement Reports – transparent tracking of outcomes.",
+   "Co-Branding & Naming Rights – establish your legacy on public projects.",
+   "Strategic Giving Plans – align contributions with your personal or foundation’s mission."
+  ],
+  "areas": [
+   "Water Conservation – large-scale harvesting and distribution systems.",
+   "Air Quality Improvement – urban forest creation and pollution reduction.",
+   "Waste Management – zero-waste community programs.",
+   "Cybersecurity Awareness – digital safety programs for vulnerable groups.",
+   "Women & Citizen Safety – city-wide safety and empowerment programs.",
+   "Deforestation Control – biodiversity restoration and green cover expansion.",
+   "Traffic & Mobility – sustainable commuting infrastructure."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our impact partnerships team.",
+   "Select Focus Areas – Choose civic challenges that align with your values.",
+   "Co-Create the Action Plan – Develop a roadmap with budgets, timelines, and KPIs.",
+   "Mobilise Resources – Combine your funds with CSR, NGO, and government support.",
+   "Launch & Monitor – Execute with transparent reporting and public recognition."
+  ],
+  "order": 9
+ },
+ {
+  "slug": "media",
+  "name": "Media",
+  "icon": "newspaper",
+  "color": "var(--cyber)",
+  "headline": "Tell the story. Then go back.",
+  "gives": [
+   "Cover an issue and return to check",
+   "Share actions residents can take"
+  ],
+  "gets": [
+   "Local sources and story leads",
+   "Field evidence and voices"
+  ],
+  "firstStep": "Follow one clean-up over time",
+  "image": "/images/site/community.jpg",
+  "tagline": "Amplifying Voices for a Better Gurugram. Turning stories into movements for change.",
+  "offers": [
+   "Cause-Centric Campaigns – integrate civic issues into programming and content.",
+   "Impact Coverage – tell the success stories of community change.",
+   "Cross-Promotion – feature across GBTG platforms.",
+   "Impact Reporting – show tangible results from awareness campaigns."
+  ],
+  "areas": [
+   "Water Management – highlight rainwater harvesting and conservation stories.",
+   "Air Quality Improvement – cover plantation drives and clean air campaigns.",
+   "Waste Management – promote zero-waste initiatives.",
+   "Cybersecurity Awareness – run fraud prevention and safety content.",
+   "Women & Citizen Safety – feature safety programs and helpline initiatives.",
+   "Deforestation Control – document green cover restoration efforts.",
+   "Traffic & Mobility – raise awareness on road safety and congestion solutions."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our media partnerships team.",
+   "Select Focus Areas – Identify the civic issues your platform will spotlight.",
+   "Co-Create the Content Plan – Develop stories, campaigns, and timelines with us.",
+   "Mobilise Resources – Use your reach, platforms, and CSR/media budgets.",
+   "Launch & Monitor – Publish content with measurable audience engagement and impact."
+  ],
+  "order": 10
+ },
+ {
+  "slug": "real-estate",
+  "name": "Real estate",
+  "icon": "hard-hat",
+  "color": "var(--clean)",
+  "headline": "Improve the area around your site",
+  "gives": [
+   "A site team, space or skills",
+   "A water, waste or green pilot"
+  ],
+  "gets": [
+   "RWAs and local specialists",
+   "A record of what the pilot achieved"
+  ],
+  "firstStep": "Review rainwater harvesting at one site",
+  "image": "/images/site/community.jpg",
+  "tagline": "Building Value Beyond Properties. A results-driven public–private partnership model to solve city challenges while boosting your brand value and property appeal.",
+  "offers": [
+   "Turnkey Civic Solutions – ready-to-launch projects for sustainability and safety.",
+   "Impact Measurement Dashboard – track benefits for residents and investors in real-time.",
+   "Community Mobilization – activate RWAs, residents, corporates, and local authorities.",
+   "High-Impact PR & Branding – showcase your commitment to building a better city."
+  ],
+  "areas": [
+   "Waterlogging & Rainwater Harvesting – integrate sector-specific drainage and storage solutions in and around projects.",
+   "Air Quality Improvement – create green belts, vertical gardens, and tree plantation drives.",
+   "Waste Management – implement segregation systems, recycling tie-ups, and composting units.",
+   "Cybersecurity Awareness – host fraud prevention workshops for gated communities.",
+   "Women & Citizen Safety – install surveillance systems, lighting, and safety awareness programs.",
+   "Deforestation Control – support urban green cover expansion projects.",
+   "Traffic & Mobility – develop parking solutions and reduce congestion near residential and commercial properties."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a briefing call with our PPP team.",
+   "Select Priority Areas – Choose civic challenges around your property.",
+   "Co-Design the Action Plan – Customised with KPIs and timelines.",
+   "Mobilise Resources – Combine your infrastructure with CSR/government funding.",
+   "Launch & Measure Impact – Execute with media coverage and resident engagement."
+  ],
+  "order": 11
+ },
+ {
+  "slug": "local-businesses",
+  "name": "Local businesses",
+  "icon": "store",
+  "color": "var(--women)",
+  "headline": "Start with the street outside",
+  "gives": [
+   "Bring nearby shops together",
+   "Supplies or a drop-off spot"
+  ],
+  "gets": [
+   "Meet neighbours and other shops",
+   "A listing as a partner"
+  ],
+  "firstStep": "Clean one market lane",
+  "image": "/images/site/community.jpg",
+  "tagline": "Driving Change, Growing Together. Boosting your business while building a better Gurugram.",
+  "offers": [],
+  "areas": [
+   "Waste Reduction – promote reusable packaging, recycling programs, and eco-products.",
+   "Water Conservation – install water-saving devices and support harvesting projects.",
+   "Air Quality – sponsor plantation drives and clean air campaigns.",
+   "Cybersecurity Awareness – customer workshops on fraud prevention.",
+   "Women & Citizen Safety – safety awareness campaigns for shoppers and staff.",
+   "Deforestation Control – support urban green projects.",
+   "Traffic & Mobility – promote walk-to-shop and public transport incentives."
+  ],
+  "steps": [
+   "Initiate Contact – Book a call with our business partnerships team.",
+   "Select Focus Areas – Choose civic challenges relevant to your customers and community.",
+   "Co-Create the Action Plan – Develop a customised initiative with budgets, timelines, and KPIs.",
+   "Mobilise Resources – Combine your reach, products, and CSR/marketing funds.",
+   "Launch & Monitor – Deliver the initiative with customer participation and measurable outcomes."
+  ],
+  "order": 12
+ },
+ {
+  "slug": "hotels",
+  "name": "Hotels",
+  "icon": "hotel",
+  "color": "var(--deep)",
+  "headline": "Bring hospitality into the neighbourhood",
+  "gives": [
+   "Meeting space or staff time",
+   "Food and waste know-how"
+  ],
+  "gets": [
+   "Partners for guest and staff activities",
+   "See what your team contributed"
+  ],
+  "firstStep": "Start with a kitchen waste audit",
+  "image": "/images/site/community.jpg",
+  "tagline": "Hosting Change, Serving the City. Where world-class service meets community impact.",
+  "offers": [
+   "Cause-Based Events & Campaigns – host awareness drives and community programs.",
+   "Sustainability Integration – implement zero-waste and water-saving initiatives.",
+   "Impact Measurement Dashboard – track the outcomes of hosted initiatives.",
+   "Co-Branding – promote your venue as a hub for positive change."
+  ],
+  "areas": [
+   "Waste Management – reduce single-use plastics, implement recycling programs.",
+   "Water Conservation – install water-saving fixtures, promote rainwater harvesting.",
+   "Air Quality Improvement – support plantation drives and clean air projects.",
+   "Women & Citizen Safety – host safety training programs and awareness workshops.",
+   "Cybersecurity Awareness – guest sessions on safe digital practices.",
+   "Deforestation Control – fund and promote biodiversity restoration projects.",
+   "Traffic & Mobility – encourage sustainable transportation options for guests."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our mobility partnerships team.",
+   "Select Focus Areas – Choose causes aligned with your brand’s mission.",
+   "Co-Create the Action Plan – Develop initiatives with budgets, timelines, and KPIs.",
+   "Mobilise Resources – Engage your fleet, technology, and CSR funding.",
+   "Launch & Monitor – Roll out projects with measurable results and public visibility."
+  ],
+  "order": 13
+ },
+ {
+  "slug": "transport",
+  "name": "Transport",
+  "icon": "train-front",
+  "color": "var(--cyber)",
+  "headline": "Make one everyday trip easier",
+  "gives": [
+   "Route insights and expertise",
+   "Support a safe commute pilot"
+  ],
+  "gets": [
+   "Hear directly from riders",
+   "Partners to test a better route"
+  ],
+  "firstStep": "Walk one route to a station",
+  "image": "/images/site/rapid-metro.jpg",
+  "tagline": "Moving Gurugram Towards a Greener Future. Driving sustainability and safety on every journey.",
+  "offers": [
+   "Road Safety Campaigns – awareness drives for drivers, passengers, and pedestrians.",
+   "Green Mobility Projects – promote EV adoption and public transport use.",
+   "Impact Measurement Dashboard – track safety and environmental outcomes.",
+   "Co-Branding – feature your brand in city-wide civic initiatives."
+  ],
+  "areas": [
+   "Traffic Safety – conduct workshops, signage installation, and helmet/seatbelt drives.",
+   "Emission Reduction – support EV charging infrastructure and cleaner fuels.",
+   "Waste Management – promote zero-waste fleet operations.",
+   "Women & Citizen Safety – safety protocols and awareness programs for riders/passengers.",
+   "Air Quality Improvement – collaborate on green cover expansion.",
+   "Water Conservation – vehicle washing water recycling systems.",
+   "Deforestation Control – tree plantation along transit routes."
+  ],
+  "steps": [
+   "Initiate Contact – Schedule a call with our mobility partnerships team.",
+   "Select Focus Areas – Choose causes aligned with your brand’s mission.",
+   "Co-Create the Action Plan – Develop initiatives with budgets, timelines, and KPIs.",
+   "Mobilise Resources – Engage your fleet, technology, and CSR funding.",
+   "Launch & Monitor – Roll out projects with measurable results and public visibility."
+  ],
+  "order": 14
+ },
+ {
+  "slug": "rwas",
+  "name": "RWAs",
+  "icon": "house",
+  "color": "var(--clean)",
+  "headline": "Start with one problem near home",
+  "gives": [
+   "A resident lead and one issue",
+   "Space to meet, neighbours to help"
+  ],
+  "gets": [
+   "Specialists and volunteers",
+   "Help to plan and track a pilot"
+  ],
+  "firstStep": "Host a weekly clean-up",
+  "image": "/images/problems/united-1.jpg",
+  "order": 15
+ },
+ {
+  "slug": "residents",
+  "name": "Residents",
+  "icon": "user",
+  "color": "var(--women)",
+  "headline": "Give one hour to your street",
+  "gives": [
+   "Join a drive, share a skill, report a spot",
+   "Check if the issue comes back"
+  ],
+  "gets": [
+   "Neighbours on the same problem",
+   "Local activities and progress"
+  ],
+  "firstStep": "Pick a clean-up, bring a neighbour",
+  "image": "/images/site/community.jpg",
+  "order": 16
+ }
+]

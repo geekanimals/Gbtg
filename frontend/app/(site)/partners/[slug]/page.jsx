@@ -9,22 +9,12 @@ import SectionHead from '@/components/ui/SectionHead';
 import Steps from '@/components/ui/Steps';
 import Style from '@/components/ui/Style';
 import TickList from '@/components/ui/TickList';
-import { partnerGroups } from '@/data/partnerGroups';
 import { problems } from '@/data/problems';
-import { organisations } from '@/lib/organisations';
+import { getOrganisations, getPartnerGroups } from '@/lib/content';
 
 const css = `
 .partner-badge{width:fit-content;padding:10px 18px;border-radius:999px;background:var(--yellow);color:var(--ink);font-size:15px;font-weight:500}
 `;
-
-const photos = {
-  corporates: '/images/site/city-offices.jpg',
-  government: '/images/site/city-towers.jpg',
-  'schools-and-colleges': '/images/site/students.jpg',
-  ngos: '/images/problems/green-hero.jpg',
-  transport: '/images/site/rapid-metro.jpg',
-  rwas: '/images/problems/united-1.jpg',
-};
 
 // Which directory entries to show for a group
 const directoryTypes = {
@@ -51,27 +41,32 @@ const toStep = (line) => {
   return { title, text: rest.join(' – ') };
 };
 
-export function generateStaticParams() {
-  return partnerGroups.map((group) => ({ slug: group.slug }));
+const findGroup = async (params) => {
+  const { slug } = await params;
+  return (await getPartnerGroups()).find((group) => group.slug === slug);
+};
+
+export async function generateStaticParams() {
+  return (await getPartnerGroups()).map((group) => ({ slug: group.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const { slug } = await params;
-  const group = partnerGroups.find((item) => item.slug === slug);
+  const group = await findGroup(params);
   return group ? { title: `Partner with us: ${group.name}`, description: group.headline } : {};
 }
 
 export default async function PartnerGroupPage({ params }) {
-  const { slug } = await params;
-  const group = partnerGroups.find((item) => item.slug === slug);
+  const group = await findGroup(params);
   if (!group) notFound();
-  const listed = organisations.filter((o) => o.category === directoryTypes[slug]);
+  const listed = (await getOrganisations()).filter(
+    (o) => o.category === directoryTypes[group.slug],
+  );
 
   return (
     <>
       <Style id="partner-page" layer="page" css={css} />
       <PhotoHero
-        image={photos[slug] || '/images/site/community.jpg'}
+        image={group.image || '/images/site/community.jpg'}
         title={group.headline}
         text={group.tagline}
         badge={<p className="partner-badge">For {group.name}</p>}
@@ -86,14 +81,14 @@ export default async function PartnerGroupPage({ params }) {
         <GiveAndGet group={group} startHref="#apply" />
       </Section>
 
-      {group.areas && (
+      {group.areas?.length > 0 && (
         <Section background="var(--soft)">
           <div className="split split--top">
             <div className="stack">
               <h2>Where we can work together</h2>
               <TickList items={group.areas} />
             </div>
-            {group.offers.length > 0 && (
+            {group.offers?.length > 0 && (
               <div className="stack">
                 <h2>What we bring</h2>
                 <TickList items={group.offers} />
@@ -105,7 +100,7 @@ export default async function PartnerGroupPage({ params }) {
 
       <Section>
         <SectionHead title="How it works" />
-        <Steps items={group.steps ? group.steps.map(toStep) : defaultSteps} />
+        <Steps items={group.steps?.length > 0 ? group.steps.map(toStep) : defaultSteps} />
       </Section>
 
       {listed.length > 0 && (
@@ -128,9 +123,10 @@ export default async function PartnerGroupPage({ params }) {
           </div>
           <div className="form-panel form-panel--soft">
             <RequestForm
+              type="partner"
               subject={`Partner application: ${group.name}`}
               submitLabel="Send application"
-              extraAnswers={[{ label: 'Applying as', value: group.name }]}
+              extraAnswers={[{ name: 'group', label: 'Applying as', value: group.name }]}
               fields={[
                 {
                   name: 'organisation',

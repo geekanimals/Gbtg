@@ -1,11 +1,13 @@
 import EventCard from '@/components/sections/EventCard';
 import Button from '@/components/ui/Button';
 import EmptyState from '@/components/ui/EmptyState';
-import { site } from '@/data/site';
-import { upcomingEvents } from '@/lib/events';
+import { getEvents, getSite } from '@/lib/content';
+import { hasEnded } from '@/lib/events';
 
-export default function UpcomingEvents() {
-  const events = upcomingEvents();
+export default async function UpcomingEvents() {
+  const site = await getSite();
+  // The list is newest first; here the next event comes first.
+  const events = (await getEvents()).filter((event) => !hasEnded(event)).reverse();
   if (events.length === 0) {
     return (
       <EmptyState

@@ -91,5 +91,3 @@ export const events = [
     ],
   },
 ];
-
-export const eventBySlug = Object.fromEntries(events.map((e) => [e.slug, e]));

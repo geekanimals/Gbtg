@@ -1,13 +1,12 @@
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import Button from '@/components/ui/Button';
-import EmptyState from '@/components/ui/EmptyState';
+import GroupFeed from '@/components/member/GroupFeed';
 import Panel from '@/components/ui/Panel';
 import Style from '@/components/ui/Style';
 import TextLink from '@/components/ui/TextLink';
 import TickList from '@/components/ui/TickList';
-import { groupRules } from '@/data/members';
-import { problemBySlug, problems } from '@/data/problems';
+import { problems } from '@/data/problems';
+import { getMembersPage, getProblems, getSettings } from '@/lib/content';
 
 const css = `
 .group-cover{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;min-height:260px;padding:clamp(20px,2.6vw,32px);border-radius:var(--radius);overflow:hidden;color:#fff;background:#0b2418}
@@ -18,18 +17,24 @@ const css = `
 @media(max-width:1180px){.group-page{grid-template-columns:minmax(0,1fr)}}
 `;
 
+const findProblem = async (params) => {
+  const { slug } = await params;
+  return (await getProblems()).find((problem) => problem.slug === slug);
+};
+
 export function generateStaticParams() {
   return problems.map((problem) => ({ slug: problem.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const problem = problemBySlug[(await params).slug];
+  const problem = await findProblem(params);
   return problem ? { title: problem.group } : {};
 }
 
 export default async function GroupPage({ params }) {
-  const problem = problemBySlug[(await params).slug];
+  const problem = await findProblem(params);
   if (!problem) notFound();
+  const [{ groupRules }, settings] = await Promise.all([getMembersPage(), getSettings()]);
 
   return (
     <>
@@ -40,15 +45,7 @@ export default async function GroupPage({ params }) {
         <p>{problem.vision}</p>
       </div>
       <div className="group-page">
-        <Panel>
-          <EmptyState
-            icon="message-circle"
-            title="No posts here yet"
-            text="Posts from members will appear here once accounts open and each post is checked."
-          >
-            <Button href={`/signup?problem=${problem.id}`}>Join this group</Button>
-          </EmptyState>
-        </Panel>
+        <GroupFeed problem={{ id: problem.id, slug: problem.slug }} settings={settings} />
         <Panel title="Group rules">
           <TickList items={groupRules} color={problem.color} />
           <TextLink href={`/problems/${problem.slug}`}>About this problem</TextLink>

@@ -3,12 +3,13 @@ import RequestForm from '@/components/forms/RequestForm';
 import Panel from '@/components/ui/Panel';
 import RowList from '@/components/ui/RowList';
 import Steps from '@/components/ui/Steps';
-import { challenges, pilotSteps } from '@/data/cityOs';
 import { problemById } from '@/data/problems';
+import { getCityOsPage } from '@/lib/content';
 
 export const metadata = { title: 'Innovation Sandbox' };
 
-export default function SandboxPage() {
+export default async function SandboxPage() {
+  const { challenges, pilotSteps } = await getCityOsPage();
   return (
     <>
       <AppTitle
@@ -32,6 +33,7 @@ export default function SandboxPage() {
         </Panel>
         <Panel title="Submit a solution">
           <RequestForm
+            type="sandbox"
             subject="Innovation Sandbox: my solution"
             submitLabel="Submit"
             fields={[

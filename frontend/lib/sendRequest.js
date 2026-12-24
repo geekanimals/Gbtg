@@ -1,17 +1,12 @@
 import { site } from '@/data/site';
+import { api, hasBackend } from './api';
 
-// Sends a form to the backend. Until NEXT_PUBLIC_API_URL is set there is no backend,
-// so it returns { sent: false } and the form offers a ready email instead.
-export async function sendRequest(subject, values) {
-  const api = process.env.NEXT_PUBLIC_API_URL;
-  if (!api) return { sent: false };
-
-  const response = await fetch(`${api}/requests`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ subject, values }),
-  });
-  if (!response.ok) throw new Error(`Request failed with ${response.status}`);
+// Sends a form of the website. type: one of the forms in the backend's validators/forms.js.
+// Without a backend it returns { sent: false } and the form offers a ready email instead.
+export async function sendRequest(type, values) {
+  if (!hasBackend) return { sent: false };
+  const { website, ...answers } = values;
+  await api('/requests', { body: { type, values: answers, website } });
   return { sent: true };
 }
 

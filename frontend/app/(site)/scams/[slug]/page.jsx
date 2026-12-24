@@ -6,7 +6,7 @@ import Photo from '@/components/ui/Photo';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import TickList from '@/components/ui/TickList';
-import scams from '@/data/content/scams.json';
+import { getScams } from '@/lib/content';
 
 const firstHour = [
   'Call 1930 and report at cybercrime.gov.in as soon as you can',
@@ -15,18 +15,19 @@ const firstHour = [
   'Never share an OTP, PIN or CVV with anyone who calls you',
 ];
 
-export function generateStaticParams() {
-  return scams.map((scam) => ({ slug: scam.slug }));
+export async function generateStaticParams() {
+  return (await getScams()).map((scam) => ({ slug: scam.slug }));
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const scam = scams.find((item) => item.slug === slug);
+  const scam = (await getScams()).find((item) => item.slug === slug);
   return scam ? { title: scam.name, description: scam.text } : {};
 }
 
 export default async function ScamPage({ params }) {
   const { slug } = await params;
+  const scams = await getScams();
   const scam = scams.find((item) => item.slug === slug);
   if (!scam) notFound();
   const similar = scams.filter((s) => s.group === scam.group && s.slug !== slug).slice(0, 3);

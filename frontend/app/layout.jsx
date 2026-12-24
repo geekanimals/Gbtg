@@ -1,6 +1,7 @@
 import localFont from 'next/font/local';
 import GlobalStyle from '@/components/layout/GlobalStyle';
-import { site } from '@/data/site';
+import MemberProvider from '@/components/member/MemberProvider';
+import { getSite } from '@/lib/content';
 
 const poppins = localFont({
   variable: '--font-poppins',
@@ -12,12 +13,15 @@ const poppins = localFont({
   ],
 });
 
-export const metadata = {
-  metadataBase: new URL(site.url),
-  title: { default: `${site.name}: Let’s fix Gurugram, together`, template: `%s | ${site.name}` },
-  description: site.description,
-  openGraph: { siteName: site.name, type: 'website', images: ['/images/site/hero-saplings.jpg'] },
-};
+export async function generateMetadata() {
+  const site = await getSite();
+  return {
+    metadataBase: new URL(site.url),
+    title: { default: `${site.name}: Let’s fix Gurugram, together`, template: `%s | ${site.name}` },
+    description: site.description,
+    openGraph: { siteName: site.name, type: 'website', images: ['/images/site/hero-saplings.jpg'] },
+  };
+}
 
 export const viewport = { themeColor: '#123d2a' };
 
@@ -26,7 +30,7 @@ export default function RootLayout({ children }) {
     <html lang="en-IN" className={poppins.variable}>
       <body>
         <GlobalStyle />
-        {children}
+        <MemberProvider>{children}</MemberProvider>
       </body>
     </html>
   );

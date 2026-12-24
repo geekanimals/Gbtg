@@ -1,0 +1,114 @@
+[
+ {
+  "slug": "hero-saplings-1",
+  "src": "/images/site/hero-saplings.jpg",
+  "title": "Green Gurugram",
+  "kind": "Campaigns",
+  "order": 1
+ },
+ {
+  "slug": "education-hero-2",
+  "src": "/images/problems/education-hero.jpg",
+  "title": "Clean Gurugram, schools",
+  "kind": "Campaigns",
+  "order": 2
+ },
+ {
+  "slug": "clean-hero-3",
+  "src": "/images/problems/clean-hero.jpg",
+  "title": "Clean Gurugram",
+  "kind": "Campaigns",
+  "order": 3
+ },
+ {
+  "slug": "women-hero-4",
+  "src": "/images/problems/women-hero.jpg",
+  "title": "Women Safe Gurugram",
+  "kind": "Campaigns",
+  "order": 4
+ },
+ {
+  "slug": "cyber-hero-5",
+  "src": "/images/problems/cyber-hero.jpg",
+  "title": "Cyber Safe Gurugram",
+  "kind": "Campaigns",
+  "order": 5
+ },
+ {
+  "slug": "green-hero-6",
+  "src": "/images/problems/green-hero.jpg",
+  "title": "Green Gurugram",
+  "kind": "Campaigns",
+  "order": 6
+ },
+ {
+  "slug": "pond-7",
+  "src": "/images/site/pond.jpg",
+  "title": "Water Logging Free Gurugram",
+  "kind": "Campaigns",
+  "order": 7
+ },
+ {
+  "slug": "air-1-8",
+  "src": "/images/problems/air-1.jpg",
+  "title": "Air Pollution Free Gurugram",
+  "kind": "Campaigns",
+  "order": 8
+ },
+ {
+  "slug": "united-hero-9",
+  "src": "/images/problems/united-hero.jpg",
+  "title": "United Gurugram",
+  "kind": "Campaigns",
+  "order": 9
+ },
+ {
+  "slug": "together-for-gurugram-10",
+  "src": "/images/events/together-for-gurugram.jpg",
+  "title": "Together for Gurugram",
+  "kind": "Event posters",
+  "order": 10
+ },
+ {
+  "slug": "cyber-walkathon-11",
+  "src": "/images/events/cyber-walkathon.jpg",
+  "title": "1930 Cyber Walkathon",
+  "kind": "Event posters",
+  "order": 11
+ },
+ {
+  "slug": "drum-circle-12",
+  "src": "/images/events/drum-circle.jpg",
+  "title": "1930 Drum Circle",
+  "kind": "Event posters",
+  "order": 12
+ },
+ {
+  "slug": "press-1-13",
+  "src": "/images/press/press-1.jpg",
+  "title": "Newspaper clipping 1",
+  "kind": "Press",
+  "order": 13
+ },
+ {
+  "slug": "press-2-14",
+  "src": "/images/press/press-2.jpg",
+  "title": "Newspaper clipping 2",
+  "kind": "Press",
+  "order": 14
+ },
+ {
+  "slug": "press-3-15",
+  "src": "/images/press/press-3.jpg",
+  "title": "Newspaper clipping 3",
+  "kind": "Press",
+  "order": 15
+ },
+ {
+  "slug": "press-4-16",
+  "src": "/images/press/press-4.jpg",
+  "title": "Newspaper clipping 4",
+  "kind": "Press",
+  "order": 16
+ }
+]

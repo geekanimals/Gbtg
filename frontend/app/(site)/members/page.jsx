@@ -7,21 +7,19 @@ import Button from '@/components/ui/Button';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import Steps from '@/components/ui/Steps';
-import { howItWorks, tasks } from '@/data/members';
+import { getMembersPage, getPageHead, getSettings, getTasks } from '@/lib/content';
 
 export const metadata = {
   title: 'Members Only',
   description: 'Do small tasks near home, earn points and see what your neighbourhood has done.',
 };
 
-export default function MembersPage() {
+export default async function MembersPage() {
+  const head = await getPageHead('members');
+  const [tasks, settings, page] = await Promise.all([getTasks(), getSettings(), getMembersPage()]);
   return (
     <>
-      <PhotoHero
-        image="/images/site/hero-saplings.jpg"
-        title="Your city, your impact."
-        text="Do small tasks near home, earn points and see what your neighbourhood has done."
-      >
+      <PhotoHero image={head.image} title={head.title} text={head.text}>
         <Button href="/signup" variant="yellow">
           Join free
         </Button>
@@ -31,7 +29,7 @@ export default function MembersPage() {
       </PhotoHero>
       <Section>
         <SectionHead title="How it works" />
-        <Steps items={howItWorks} />
+        <Steps items={page.howItWorks} />
       </Section>
       <Section background="var(--soft)">
         <SectionHead title="Tasks you can do" linkLabel="All tasks" linkHref="/tasks" />
@@ -42,8 +40,11 @@ export default function MembersPage() {
         </div>
       </Section>
       <Section>
-        <SectionHead title="Badges you can earn" />
-        <BadgeRow />
+        <SectionHead
+          title="Levels and badges"
+          note={`Everyone starts as ${settings.firstLevel}. Points lift you up.`}
+        />
+        <BadgeRow settings={settings} />
       </Section>
       <Section background="var(--mint)">
         <SectionHead title="Groups" note="One for each problem." />

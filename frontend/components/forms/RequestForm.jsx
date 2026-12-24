@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Button from '@/components/ui/Button';
 import Style from '@/components/ui/Style';
+import { api, hasBackend } from '@/lib/api';
 import { sendRequest, toMessage } from '@/lib/sendRequest';
 import Field from './Field';
 import ReadyToSend from './ReadyToSend';
@@ -16,13 +17,19 @@ const css = `
 
 // One form for every request on the site.
 // fields: [{ name, label, type, required, placeholder, options, help, autoComplete }]
-// extraAnswers: [{ label, value }] added to the message, for example the chosen problem.
+// type: the form's name in the backend (backend/src/validators/forms.js).
+// path: for a form with its own address there, for example an event's RSVP.
+// extraAnswers: [{ name, label, value }] sent with the rest, for example the chosen amount.
+// thanks: { title, text } shown after sending.
 export default function RequestForm({
   subject,
+  type,
+  path,
   fields,
   submitLabel = 'Send',
   extraAnswers = [],
   note,
+  thanks,
   children,
 }) {
   const [status, setStatus] = useState('editing'); // editing | sending | ready | sent
@@ -43,10 +50,19 @@ export default function RequestForm({
     setError('');
     setStatus('sending');
     try {
-      const result = await sendRequest(subject, Object.fromEntries(data));
-      setStatus(result.sent ? 'sent' : 'ready');
-    } catch {
-      setError('We could not send this. Please check your connection and try again.');
+      const values = {
+        ...Object.fromEntries(extraAnswers.map(({ name, value }) => [name, value])),
+        ...Object.fromEntries(data),
+      };
+      if (path && hasBackend) {
+        await api(path, { body: values });
+        setStatus('sent');
+      } else {
+        const result = await sendRequest(type, values);
+        setStatus(result.sent ? 'sent' : 'ready');
+      }
+    } catch (problem) {
+      setError(problem.message);
       setStatus('editing');
     }
   };
@@ -61,6 +77,7 @@ export default function RequestForm({
           subject={subject}
           message={message}
           sent={status === 'sent'}
+          thanks={thanks}
           onEdit={() => setStatus('editing')}
         />
       )}
@@ -69,6 +86,10 @@ export default function RequestForm({
         {fields.map((field) => (
           <Field key={field.name} {...field} />
         ))}
+        {/* Robots fill every input; people never see this one. */}
+        <div hidden>
+          <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+        </div>
         {error && (
           <p className="request-form__error" role="alert">
             {error}

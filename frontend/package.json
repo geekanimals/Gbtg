@@ -6,10 +6,7 @@
     "node": ">=20.9"
   },
   "scripts": {
-    "images": "node scripts/get-images.mjs",
-    "predev": "node scripts/get-images.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/get-images.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",

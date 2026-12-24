@@ -1,7 +1,10 @@
 import { notFound } from 'next/navigation';
 import AsksAndGives from '@/components/city-os/AsksAndGives';
+import MeetingList from '@/components/city-os/MeetingList';
 import MissionSteps from '@/components/city-os/MissionSteps';
 import PlanColumns from '@/components/city-os/PlanColumns';
+import ReportList from '@/components/city-os/ReportList';
+import ScoreRing from '@/components/city-os/ScoreRing';
 import AppTitle from '@/components/layout/AppTitle';
 import CityMap from '@/components/map/CityMap';
 import Breadcrumb from '@/components/ui/Breadcrumb';
@@ -9,20 +12,36 @@ import Button from '@/components/ui/Button';
 import Panel from '@/components/ui/Panel';
 import RowList from '@/components/ui/RowList';
 import Stat from '@/components/ui/Stat';
-import { problemBySlug, problems } from '@/data/problems';
+import { problems } from '@/data/problems';
+import { getMeetings, getMissions, getProblems, getProjects, getReports } from '@/lib/content';
+
+const findProblem = async (params) => {
+  const { slug } = await params;
+  return (await getProblems()).find((problem) => problem.slug === slug);
+};
 
 export function generateStaticParams() {
   return problems.map((problem) => ({ slug: problem.slug }));
 }
 
 export async function generateMetadata({ params }) {
-  const problem = problemBySlug[(await params).slug];
+  const problem = await findProblem(params);
   return problem ? { title: `${problem.name} mission`, description: problem.vision } : {};
 }
 
 export default async function MissionPage({ params }) {
-  const problem = problemBySlug[(await params).slug];
+  const problem = await findProblem(params);
   if (!problem) notFound();
+  const [missions, allProjects, allMeetings, allReports] = await Promise.all([
+    getMissions(),
+    getProjects(),
+    getMeetings(),
+    getReports(),
+  ]);
+  const mission = missions[problem.id];
+  const projects = allProjects.filter((project) => project.problem === problem.id);
+  const meetings = allMeetings.filter((meeting) => meeting.group === problem.id);
+  const reports = allReports.filter((report) => report.problem === problem.id);
 
   return (
     <>
@@ -35,11 +54,11 @@ export default async function MissionPage({ params }) {
         </Button>
       </AppTitle>
       <Panel title="Where this mission stands">
-        <p className="muted">
-          The table is not formed yet. We are collecting asks from neighbourhoods and offers from
-          partners.
-        </p>
-        <MissionSteps current="Ask" />
+        <p className="muted">{mission.note}</p>
+        <MissionSteps current={mission.step} />
+        {mission.score !== null && (
+          <ScoreRing title="Mission score" score={mission.score} note="From checked results." />
+        )}
       </Panel>
       {problem.stats.length > 1 && (
         <Panel title="Reported figures" linkLabel="Sources" linkHref={`/problems/${problem.slug}`}>
@@ -56,24 +75,26 @@ export default async function MissionPage({ params }) {
         </Panel>
       )}
       <Panel title="Asks and gives" linkLabel="Directory" linkHref="/city-os/directory">
-        <p className="muted">Who we want at this table, and what each group usually brings.</p>
-        <AsksAndGives />
+        <p className="muted">
+          {mission.members.length > 0
+            ? 'Who sits at this table, and what each one brings.'
+            : 'Who we want at this table, and what each group usually brings.'}
+        </p>
+        <AsksAndGives members={mission.members} />
       </Panel>
-      <Panel title="What a 90-day plan looks like">
-        <PlanColumns color={problem.color} />
+      <Panel title={mission.plan.length > 0 ? 'The 90-day plan' : 'What a 90-day plan looks like'}>
+        <PlanColumns color={problem.color} plan={mission.plan} />
       </Panel>
       <Panel title="Projects">
-        {problem.proposal ? (
+        {projects.length > 0 ? (
           <RowList
-            rows={[
-              {
-                icon: 'file-text',
-                color: problem.color,
-                title: `${problem.name}: city proposal`,
-                text: 'Ready for partners and funders',
-                href: `/city-os/marketplace/${problem.slug}`,
-              },
-            ]}
+            rows={projects.map((project) => ({
+              icon: 'file-text',
+              color: problem.color,
+              title: project.title,
+              text: project.status,
+              href: `/city-os/marketplace/${project.slug}`,
+            }))}
           />
         ) : (
           <p className="muted">
@@ -82,6 +103,16 @@ export default async function MissionPage({ params }) {
           </p>
         )}
       </Panel>
+      {meetings.length > 0 && (
+        <Panel title="Meetings">
+          <MeetingList meetings={meetings} color={problem.color} />
+        </Panel>
+      )}
+      {reports.length > 0 && (
+        <Panel title="Impact reports" linkLabel="All reports" linkHref="/city-os/reports">
+          <ReportList reports={reports} />
+        </Panel>
+      )}
     </>
   );
 }

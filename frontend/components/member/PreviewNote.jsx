@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Icon from '@/components/ui/Icon';
 import Style from '@/components/ui/Style';
+import { hasBackend } from '@/lib/api';
 
 const css = `
 .preview-note{display:flex;gap:12px;padding:14px 18px;border-radius:14px;background:#fdf1cd;font-size:15px}
@@ -8,8 +9,9 @@ const css = `
 .preview-note a{font-weight:500;text-decoration:underline;text-underline-offset:3px}
 `;
 
-// Shown until member accounts are connected to the backend. Remove it then.
+// Shown only while the website runs without its backend.
 export default function PreviewNote() {
+  if (hasBackend) return null;
   return (
     <p className="preview-note">
       <Style id="preview-note" css={css} />

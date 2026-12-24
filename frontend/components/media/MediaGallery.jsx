@@ -4,7 +4,6 @@ import { useState } from 'react';
 import Chips from '@/components/ui/Chips';
 import Photo from '@/components/ui/Photo';
 import Style from '@/components/ui/Style';
-import { media } from '@/data/media';
 
 const css = `
 .media-gallery{display:grid;gap:28px}
@@ -14,9 +13,9 @@ const css = `
 @media(max-width:560px){.media-gallery ul{gap:14px}}
 `;
 
-const kinds = [...new Set(media.map((item) => item.kind))];
-
-export default function MediaGallery() {
+// media: [{ src, title, kind }]
+export default function MediaGallery({ media }) {
+  const kinds = [...new Set(media.map((item) => item.kind))];
   const [kind, setKind] = useState('all');
   const shown = media.filter((item) => kind === 'all' || item.kind === kind);
   return (

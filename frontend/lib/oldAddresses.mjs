@@ -12,7 +12,6 @@ const pages = {
   '/cyber-safe/:slug': '/problems/:slug',
   '/blogs': '/news',
   '/blogs/:path*': '/news',
-  '/newsletters': '/news',
   '/media-library': '/media',
   '/become-a-member': '/members',
   '/apply-for-stakeholder': '/partners',

@@ -12,7 +12,7 @@ const css = `
 a.row-list__row:hover b{color:var(--green-strong);text-decoration:underline;text-underline-offset:3px}
 `;
 
-// rows: [{ icon, color, title, text, href, end }]
+// rows: [{ icon, color, title, text, href, end, key }]; key only when titles repeat
 export default function RowList({ rows }) {
   return (
     <ul className="row-list">
@@ -29,7 +29,7 @@ export default function RowList({ rows }) {
           </>
         );
         return (
-          <li key={row.title}>
+          <li key={row.key ?? row.title}>
             {row.href ? (
               <Link className="row-list__row" href={row.href}>
                 {content}

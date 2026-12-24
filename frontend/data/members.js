@@ -1,13 +1,5 @@
 // What members can do. Points, badges and members themselves will come from the backend.
 
-export const howItWorks = [
-  { title: 'Sign up', text: 'Choose a problem you care about.' },
-  { title: 'Take a task', text: 'Pick one near your sector.' },
-  { title: 'Post proof', text: 'Add a photo and place.' },
-  { title: 'Earn points', text: 'Our team checks each one.' },
-  { title: 'Climb the board', text: 'Top members are recognised monthly.' },
-];
-
 export const tasks = [
   {
     slug: 'photograph-a-flooded-street',
@@ -58,20 +50,58 @@ export const tasks = [
     text: 'Bring three people who live, work or study in Gurugram to the movement.',
     rules: ['Only people who said yes', 'No bulk messages'],
   },
+  {
+    slug: 'share-the-gurugram-anthem',
+    title: 'Share the Gurugram anthem',
+    points: 10,
+    icon: 'play',
+    problem: 'united',
+    text: 'Send the anthem to three friends or put it in your story. A screenshot is your proof.',
+    rules: ['Hide names and numbers in the screenshot', 'No bulk messages'],
+    repeatable: false,
+  },
+  {
+    slug: 'follow-us',
+    title: 'Follow us on social media',
+    points: 5,
+    icon: 'heart',
+    problem: 'united',
+    text: 'Follow Give Back To Gurugram on one network. You find the links at the end of every page.',
+    rules: ['One screenshot is enough'],
+    repeatable: false,
+  },
+  {
+    slug: 'share-one-of-our-posts',
+    title: 'Share one of our posts',
+    points: 10,
+    icon: 'megaphone',
+    problem: 'united',
+    text: 'Pick a post that matters to you and share it with a line of your own.',
+    rules: ['Hide names and numbers in the screenshot', 'One proof for each post'],
+  },
+  {
+    slug: 'play-the-anthem-at-your-place',
+    title: 'Play the anthem at your school, office or café',
+    points: 50,
+    icon: 'school',
+    problem: 'united',
+    text: 'Ask the people in charge, play it once and take a photo of the moment.',
+    rules: ['Ask before you photograph people', 'Add the name of the place'],
+  },
+  {
+    slug: 'bring-a-local-business',
+    title: 'Bring a local business',
+    points: 40,
+    icon: 'store',
+    problem: 'united',
+    text: 'Tell a shop or café near you about us and help them to apply for a listing.',
+    rules: ['Only businesses that said yes', 'Write their name in the note'],
+  },
 ];
-
-export const taskBySlug = Object.fromEntries(tasks.map((t) => [t.slug, t]));
 
 export const badges = [
   { name: 'Bronze', color: '#a9713b' },
   { name: 'Silver', color: '#8c979b' },
   { name: 'Gold', color: '#d9a514' },
   { name: 'Earth Hero', color: '#19994d' },
-];
-
-export const groupRules = [
-  'Respect everyone',
-  'Protect people’s privacy',
-  'No sales or spam',
-  'Post only what you have checked, with place and date',
 ];

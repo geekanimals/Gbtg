@@ -1,0 +1,324 @@
+[
+ {
+  "slug": "air-pollution-free-gurugram",
+  "title": "Air Pollution Free Gurugram",
+  "problem": "air",
+  "summary": "Toxic air is choking Gurugram. It’s time we give our city a breath of fresh air.",
+  "image": "/images/problems/air-hero.jpg",
+  "status": "Proposal ready",
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_244813c8f211458b90c5711fa3579945.pdf",
+  "goals": [
+   {
+    "value": "25%",
+    "label": "lower AQI in pilot areas"
+   },
+   {
+    "value": "10,000",
+    "label": "trees planted"
+   },
+   {
+    "value": "50+",
+    "label": "localities monitored"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Miyawaki forests",
+    "text": "Dusty land turned into dense native micro-forests."
+   },
+   {
+    "title": "Construction dust control",
+    "text": "Mist cannons, barricades and green mesh."
+   },
+   {
+    "title": "Real-time AQI monitors",
+    "text": "Boards outside schools, hospitals and markets."
+   },
+   {
+    "title": "Clean mobility",
+    "text": "EV fleets, carpooling and pooled school buses."
+   },
+   {
+    "title": "Green rooftops",
+    "text": "Unused roofs turned into breathing spaces."
+   }
+  ],
+  "order": 1
+ },
+ {
+  "slug": "water-logging-free-gurugram",
+  "title": "Water Logging Free Gurugram",
+  "problem": "water",
+  "summary": "Every monsoon, Gurugram floods. Not from rivers, but from blocked drains and broken planning.",
+  "image": "/images/problems/water-hero.jpg",
+  "status": "Proposal ready",
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_218c525d644f466b8f534e70d068ad39.pdf",
+  "goals": [
+   {
+    "value": "100+",
+    "label": "recharge wells"
+   },
+   {
+    "value": "3 km",
+    "label": "of drains restored"
+   },
+   {
+    "value": "50%",
+    "label": "fewer flooded stretches in pilot zones"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Khambhati Kuva revival",
+    "text": "Old recharge wells cleaned and made to work again."
+   },
+   {
+    "title": "Urban recharge wells",
+    "text": "Pits near malls, parks and colonies where runoff is highest."
+   },
+   {
+    "title": "Stormwater audits",
+    "text": "Experts check flood-prone zones and suggest fixes."
+   },
+   {
+    "title": "Campus harvesting",
+    "text": "Rooftop and surface recharge for offices and schools."
+   },
+   {
+    "title": "Ecobloc drains",
+    "text": "Recycled-plastic drains that capture rainwater."
+   }
+  ],
+  "order": 2
+ },
+ {
+  "slug": "clean-gurugram",
+  "title": "Clean Gurugram",
+  "problem": "clean",
+  "summary": "A citizen-led movement turning public spaces around, one lane at a time.",
+  "image": "/images/problems/clean-hero.jpg",
+  "status": "Proposal ready",
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_f938ad2958e647f197db77eeb36b4151.pdf",
+  "goals": [
+   {
+    "value": "90%",
+    "label": "segregation in pilot areas"
+   },
+   {
+    "value": "10",
+    "label": "compost pits"
+   },
+   {
+    "value": "3",
+    "label": "recovery facilities"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Door-to-door segregation",
+    "text": "Colour-coded bins, training and weekly audits."
+   },
+   {
+    "title": "Urban composting",
+    "text": "Units in parks, schools and campuses."
+   },
+   {
+    "title": "Plastic to product",
+    "text": "Old plastic becomes benches and planters."
+   },
+   {
+    "title": "Circular education",
+    "text": "Games and drives for students and staff."
+   },
+   {
+    "title": "Corporate waste audits",
+    "text": "Clear steps to cut office waste."
+   }
+  ],
+  "order": 3
+ },
+ {
+  "slug": "women-safe-gurugram",
+  "title": "Women Safe Gurugram",
+  "problem": "women",
+  "summary": "Every woman deserves to feel safe. Anytime, anywhere.",
+  "image": "/images/problems/women-hero.jpg",
+  "status": "Proposal ready",
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_47259136307a41898e9484b1472bede3.pdf",
+  "goals": [
+   {
+    "value": "1 lakh",
+    "label": "women reached"
+   },
+   {
+    "value": "250+",
+    "label": "safe zones"
+   },
+   {
+    "value": "1,000",
+    "label": "trained responders"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Shero Circles",
+    "text": "Trained women volunteers in parks and markets."
+   },
+   {
+    "title": "Lights and CCTV",
+    "text": "Dark zones lit and monitored."
+   },
+   {
+    "title": "Adopt-a-street",
+    "text": "Companies fund safer public corridors."
+   },
+   {
+    "title": "Workshops",
+    "text": "Bystander and harassment training."
+   },
+   {
+    "title": "Safety map",
+    "text": "Residents mark safe and unsafe areas."
+   }
+  ],
+  "order": 4
+ },
+ {
+  "slug": "cyber-safe-gurugram",
+  "title": "Cyber Safe Gurugram",
+  "problem": "cyber",
+  "summary": "From phishing links to hacked accounts, the digital threat is real, rising and often ignored.",
+  "image": "/images/problems/cyber-hero.jpg",
+  "status": "Proposal ready",
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_48eb02a9848547179012be711347019b.pdf",
+  "goals": [
+   {
+    "value": "1 lakh",
+    "label": "students as Cyber Champs"
+   },
+   {
+    "value": "50,000",
+    "label": "seniors as Cyber Marshals"
+   },
+   {
+    "value": "10 + 10",
+    "label": "schools and RWAs in the pilot"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Cyber clubs in schools",
+    "text": "Students learn to spot scams and teach others."
+   },
+   {
+    "title": "Senior Cyber Marshals",
+    "text": "Trained volunteers guide older residents."
+   },
+   {
+    "title": "1930 helpline drives",
+    "text": "Radio, reels and banners for the national helpline."
+   },
+   {
+    "title": "Corporate toolkits",
+    "text": "Workshops, mock attacks and monthly checklists."
+   },
+   {
+    "title": "WhatsApp safety series",
+    "text": "Short tips that families can forward."
+   }
+  ],
+  "order": 5
+ },
+ {
+  "slug": "green-gurugram",
+  "title": "Green Gurugram",
+  "problem": "green",
+  "summary": "As buildings rise, trees fall. Without green lungs, Gurugram can’t breathe.",
+  "image": "/images/problems/green-hero.jpg",
+  "status": "Proposal ready",
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_1f3c1104bbb445aeb9a8bfe4b224de7b.pdf",
+  "goals": [
+   {
+    "value": "50,000",
+    "label": "trees by 2026"
+   },
+   {
+    "value": "20",
+    "label": "micro-forests"
+   },
+   {
+    "value": "100",
+    "label": "green rooftops"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Miyawaki forests",
+    "text": "Fast, dense forests on unused land."
+   },
+   {
+    "title": "Green Campus Challenge",
+    "text": "Schools and companies compete to go green."
+   },
+   {
+    "title": "Tree tracker",
+    "text": "Every tree tagged, mapped and followed."
+   },
+   {
+    "title": "Biodiversity corridors",
+    "text": "Linked patches for birds and pollinators."
+   },
+   {
+    "title": "Sapling kits",
+    "text": "Native plants for homes at festival time."
+   }
+  ],
+  "order": 6
+ },
+ {
+  "slug": "united-gurugram",
+  "title": "United Gurugram",
+  "problem": "united",
+  "summary": "One city. Many voices. One future.",
+  "image": "/images/problems/united-hero.jpg",
+  "status": "Proposal ready",
+  "proposal": "https://docs.wixstatic.com/ugd/4738a7_962213f726154c11abce1e149d6da223.pdf",
+  "goals": [
+   {
+    "value": "1 lakh",
+    "label": "citizens taking part"
+   },
+   {
+    "value": "100",
+    "label": "events"
+   },
+   {
+    "value": "500+",
+    "label": "local issues solved"
+   }
+  ],
+  "parts": [
+   {
+    "title": "Dialogue circles",
+    "text": "Monthly meetings across communities."
+   },
+   {
+    "title": "Youth civic clubs",
+    "text": "Students solve real local problems."
+   },
+   {
+    "title": "Storytelling",
+    "text": "Stories of people who worked together."
+   },
+   {
+    "title": "Public events",
+    "text": "Cleanathons, murals and shared meals."
+   },
+   {
+    "title": "WhatsApp radio",
+    "text": "Local audio and neighbourhood news."
+   }
+  ],
+  "order": 7
+ }
+]

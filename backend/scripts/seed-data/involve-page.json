@@ -1,0 +1,102 @@
+[
+ {
+  "slug": "main",
+  "ways": [
+   {
+    "title": "Volunteer",
+    "text": "A few hours at a drive, survey or session.",
+    "icon": "hand-heart",
+    "href": "#write",
+    "linkLabel": "Write to us"
+   },
+   {
+    "title": "Become a partner",
+    "text": "Bring your company, school or NGO.",
+    "icon": "handshake",
+    "href": "/partners"
+   },
+   {
+    "title": "Register your neighbourhood",
+    "text": "Turn a local problem into a funded project.",
+    "icon": "house",
+    "href": "/register-neighbourhood"
+   },
+   {
+    "title": "Suggest a solution",
+    "text": "You have seen something work. Share it.",
+    "icon": "sparkles",
+    "href": "#write",
+    "linkLabel": "Write to us"
+   },
+   {
+    "title": "Host an event",
+    "text": "Offer a school, office or park. We help you plan.",
+    "icon": "calendar",
+    "href": "/events#host"
+   },
+   {
+    "title": "Donate",
+    "text": "Fund one fix and follow it.",
+    "icon": "piggy-bank",
+    "href": "/donate"
+   }
+  ],
+  "donationUses": [
+   {
+    "title": "Recharge wells",
+    "text": "Rain goes back into the ground.",
+    "icon": "droplets"
+   },
+   {
+    "title": "Saplings and care",
+    "text": "Trees that are watched after planting.",
+    "icon": "sprout"
+   },
+   {
+    "title": "Cyber sessions",
+    "text": "Trainers and kits for schools and RWAs.",
+    "icon": "shield-check"
+   }
+  ],
+  "donationPoints": [
+   "You choose the problem",
+   "An update when the project moves"
+  ],
+  "eventPhotos": [
+   {
+    "image": "/images/problems/education-hero.jpg"
+   },
+   {
+    "image": "/images/problems/clean-hero.jpg"
+   },
+   {
+    "image": "/images/problems/women-hero.jpg"
+   },
+   {
+    "image": "/images/problems/united-1.jpg"
+   }
+  ],
+  "youthClubSteps": [
+   {
+    "title": "Spot it",
+    "text": "Find a real problem nearby."
+   },
+   {
+    "title": "Verify it",
+    "text": "Check facts on the ground."
+   },
+   {
+    "title": "Report it",
+    "text": "Send it to the right people."
+   },
+   {
+    "title": "Test a fix",
+    "text": "Try one idea in two weeks."
+   },
+   {
+    "title": "Tell the story",
+    "text": "Show what changed, and what did not."
+   }
+  ]
+ }
+]

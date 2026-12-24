@@ -1,0 +1,100 @@
+[
+ {
+  "slug": "main",
+  "whyLead": "Gurugram has people with problems, people with solutions and people with resources. They rarely meet.",
+  "whyText": "Our platform serves as a hub where all stakeholders of the city come together to make a difference. We believe in the power of community engagement and connection to drive positive change.",
+  "mission": "To bridge the gap between residents, corporates and authorities, facilitating meaningful partnerships that address the needs of our community. We work with the police and other government bodies on campaigns that promote safety, well-being, sustainability and prosperity in Gurugram.",
+  "vision": "A city where every voice is heard and every individual can thrive: a vibrant and inclusive Gurugram, built by the collective efforts and talents of its residents.",
+  "steps": [
+   {
+    "title": "Ask",
+    "text": "A neighbourhood names a problem."
+   },
+   {
+    "title": "Check",
+    "text": "We verify it on the ground."
+   },
+   {
+    "title": "Align",
+    "text": "Partners agree who does what."
+   },
+   {
+    "title": "Act",
+    "text": "A 90-day plan begins."
+   },
+   {
+    "title": "Measure",
+    "text": "We go back and share results."
+   }
+  ],
+  "pillars": [
+   {
+    "title": "Sustainability & growth",
+    "text": "Practices that preserve the environment, enhance resilience and promote equitable development.",
+    "icon": "sprout"
+   },
+   {
+    "title": "Empowerment & inclusion",
+    "text": "Opportunities for all members of Gurugram’s diverse community to thrive and succeed.",
+    "icon": "users"
+   },
+   {
+    "title": "Collaborative action",
+    "text": "Partners pool resources, expertise and networks for greater impact on the city.",
+    "icon": "handshake"
+   },
+   {
+    "title": "Community engagement",
+    "text": "Every voice is heard, fostering a sense of belonging and collective ownership.",
+    "icon": "megaphone"
+   }
+  ],
+  "founderName": "Mayank Agarwal",
+  "founderRole": "Founder",
+  "founderPhoto": "",
+  "founderStory": [
+   "After years of running his agency in corporate environments, Mayank recognized the urgent need to prioritize collective conscience, sustainability and environmental stewardship. He decided to take a bold step by making Earth itself his client.",
+   "With this vision in mind, he founded Give Back to Gurugram, a platform dedicated to collective action for the betterment of the community, the city and, eventually, the Earth. Before that he established Geek Creative Agency.",
+   "He has worked with the Government of Gurugram to raise awareness about the city’s new name and about cybercrime through a series of events and drives, in association with companies like ICICI, Paytm and Vivo."
+  ],
+  "team": [
+   {
+    "name": "Mayank Agarwal",
+    "role": "Director",
+    "photo": ""
+   },
+   {
+    "name": "Anchal",
+    "role": "HR",
+    "photo": ""
+   },
+   {
+    "name": "Roma",
+    "role": "Designer",
+    "photo": ""
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who can join?",
+    "answer": "Anyone who lives, works or studies in Gurugram: a resident, an RWA, a school, a company or an NGO."
+   },
+   {
+    "question": "Do I need experience?",
+    "answer": "No. Choose a problem that bothers you and we will show you a first step nearby."
+   },
+   {
+    "question": "How do companies take part?",
+    "answer": "Through CSR support, staff time or expertise on one local project. The partner page for corporates explains what you give, what you get and the five steps."
+   },
+   {
+    "question": "Can my school start a chapter?",
+    "answer": "Yes. Youth Action Clubs are run by students and guided by a teacher. Write to us with your school’s name and we will plan the first meeting."
+   },
+   {
+    "question": "I lost money to an online scam. What now?",
+    "answer": "Call 1930 at once, or report at cybercrime.gov.in. The faster you report, the better the chance of stopping the transfer."
+   }
+  ]
+ }
+]

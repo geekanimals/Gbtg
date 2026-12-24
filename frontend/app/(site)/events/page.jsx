@@ -8,9 +8,9 @@ import Photo from '@/components/ui/Photo';
 import Section from '@/components/ui/Section';
 import SectionHead from '@/components/ui/SectionHead';
 import TickList from '@/components/ui/TickList';
-import { socials } from '@/data/site';
 import { problems } from '@/data/problems';
-import { pastEvents } from '@/lib/events';
+import { getEvents, getInvolvePage, getPageHead, getSite } from '@/lib/content';
+import { hasEnded } from '@/lib/events';
 
 // Checks every hour which events are over.
 export const revalidate = 3600;
@@ -20,21 +20,13 @@ export const metadata = {
   description: 'Clean-ups, walks, workshops and city gatherings in Gurugram.',
 };
 
-const gallery = [
-  '/images/problems/education-hero.jpg',
-  '/images/problems/clean-hero.jpg',
-  '/images/problems/women-hero.jpg',
-  '/images/problems/united-1.jpg',
-];
-
-export default function EventsPage() {
+export default async function EventsPage() {
+  const head = await getPageHead('events');
+  const [{ eventPhotos }, site] = await Promise.all([getInvolvePage(), getSite()]);
+  const pastEvents = (await getEvents()).filter(hasEnded);
   return (
     <>
-      <PhotoHero
-        image="/images/problems/education-hero.jpg"
-        title="Be part of the change. Come to an event."
-        text="Clean-ups, walks, workshops and city gatherings."
-      >
+      <PhotoHero image={head.image} title={head.title} text={head.text}>
         <Button href="#host" variant="yellow">
           Host an event
         </Button>
@@ -48,7 +40,7 @@ export default function EventsPage() {
       <Section flush id="past">
         <SectionHead title="What we have done together" />
         <div className="grid-3">
-          {pastEvents().map((event) => (
+          {pastEvents.map((event) => (
             <EventCard key={event.slug} event={event} />
           ))}
         </div>
@@ -72,6 +64,7 @@ export default function EventsPage() {
           </div>
           <div className="form-panel">
             <RequestForm
+              type="host-event"
               subject="I want to host an event"
               submitLabel="Send request"
               fields={[
@@ -111,7 +104,7 @@ export default function EventsPage() {
       <Section>
         <SectionHead title="From the ground" />
         <div className="grid-4 stat-pairs">
-          {gallery.map((image) => (
+          {eventPhotos.map(({ image }) => (
             <Photo key={image} src={image} ratio="1/1" sizes="(max-width: 560px) 50vw, 300px" />
           ))}
         </div>
@@ -121,8 +114,8 @@ export default function EventsPage() {
         title="Share your day with #GiveBackToGurugram"
         text="Tag us and your photo may appear on our pages."
       >
-        <Button href={socials[0].href} variant="yellow">
-          Open Instagram
+        <Button href={site.socials[0]?.href || '/media'} variant="yellow">
+          {site.socials[0] ? `Open ${site.socials[0].label}` : 'See our photos'}
         </Button>
       </JoinBand>
     </>

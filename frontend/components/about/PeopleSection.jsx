@@ -2,7 +2,6 @@ import Icon from '@/components/ui/Icon';
 import Photo from '@/components/ui/Photo';
 import Section from '@/components/ui/Section';
 import Style from '@/components/ui/Style';
-import { founder, team } from '@/data/people';
 
 const css = `
 .founder{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(28px,5.5vw,72px);align-items:center}
@@ -15,7 +14,7 @@ const css = `
 @media(max-width:860px){.founder{grid-template-columns:minmax(0,1fr)}.founder .portrait,.founder .photo{max-width:320px;width:100%}}
 `;
 
-// A photo when the person has one in data/people.js, otherwise a simple figure.
+// A photo when the person has one, otherwise a simple figure.
 function Portrait({ person, ratio = '1/1' }) {
   if (person.photo) {
     return <Photo src={person.photo} alt={person.name} ratio={ratio} sizes="400px" />;
@@ -27,7 +26,14 @@ function Portrait({ person, ratio = '1/1' }) {
   );
 }
 
-export default function PeopleSection() {
+// page: the entry "About us" of the admin panel.
+export default function PeopleSection({ page }) {
+  const founder = {
+    name: page.founderName,
+    role: page.founderRole,
+    photo: page.founderPhoto,
+    story: page.founderStory,
+  };
   return (
     <Section>
       <Style id="people" css={css} />
@@ -44,7 +50,7 @@ export default function PeopleSection() {
       <div className="team">
         <h2>The team</h2>
         <ul>
-          {team.map((person) => (
+          {page.team.map((person) => (
             <li key={person.name}>
               <Portrait person={person} />
               <div>

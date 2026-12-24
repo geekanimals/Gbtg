@@ -1,8 +1,8 @@
 import AppTitle from '@/components/layout/AppTitle';
-import Button from '@/components/ui/Button';
-import EmptyState from '@/components/ui/EmptyState';
+import LeaderboardView from '@/components/member/LeaderboardView';
 import Panel from '@/components/ui/Panel';
 import Steps from '@/components/ui/Steps';
+import { getSettings } from '@/lib/content';
 
 export const metadata = { title: 'Leaderboard' };
 
@@ -12,22 +12,12 @@ const rules = [
   { title: 'Move up', text: 'Only checked tasks count, by week, month and all time.' },
 ];
 
-export default function LeaderboardPage() {
+export default async function LeaderboardPage() {
+  const settings = await getSettings();
   return (
     <>
-      <AppTitle
-        title="Leaderboard"
-        text="Members, RWAs and companies, ranked by points from checked tasks."
-      />
-      <Panel>
-        <EmptyState
-          icon="trophy"
-          title="Nobody is on the board yet"
-          text="The first ranks appear after the first checked tasks."
-        >
-          <Button href="/tasks">Choose a task</Button>
-        </EmptyState>
-      </Panel>
+      <AppTitle title="Leaderboard" text="Members ranked by points from checked tasks." />
+      <LeaderboardView settings={settings} />
       <Panel title="How points work">
         <Steps items={rules} />
       </Panel>

@@ -5,7 +5,7 @@ import Panel from '@/components/ui/Panel';
 import Photo from '@/components/ui/Photo';
 import Style from '@/components/ui/Style';
 import TickList from '@/components/ui/TickList';
-import { gatewayRoles, gatewaySteps } from '@/data/cityOs';
+import { getCityOsPage } from '@/lib/content';
 
 export const metadata = { title: 'Stakeholder Gateway' };
 
@@ -16,7 +16,8 @@ const css = `
 .gateway-role p{color:var(--mute)}
 `;
 
-export default function GatewayPage() {
+export default async function GatewayPage() {
+  const { gatewayRoles, gatewaySteps } = await getCityOsPage();
   return (
     <>
       <Style id="gateway" layer="page" css={css} />
@@ -42,6 +43,7 @@ export default function GatewayPage() {
       <div className="grid-2">
         <Panel title="Tell us about you">
           <RequestForm
+            type="gateway"
             subject="City OS: I want a seat"
             submitLabel="Continue"
             fields={[

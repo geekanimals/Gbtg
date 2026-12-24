@@ -22,7 +22,12 @@ export default function EventAction({ event }) {
   return (
     <div className="form-panel form-panel--soft">
       <RequestForm
+        path={`/events/${event.slug}/rsvp`}
         subject={`RSVP: ${event.title}`}
+        thanks={{
+          title: 'Your place is saved.',
+          text: 'See you there. Please come a little early.',
+        }}
         submitLabel="Save my place"
         fields={[
           { name: 'name', label: 'Full name', required: true, autoComplete: 'name' },
