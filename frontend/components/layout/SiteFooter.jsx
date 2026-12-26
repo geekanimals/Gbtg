@@ -12,14 +12,15 @@ const css = `
 .site-footer__about>*{min-width:0}
 .site-footer__soft{color:rgba(255,255,255,.8);font-size:15px}
 .site-footer__menus{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:32px}
-@media(min-width:1140px){.site-footer__menus{grid-template-columns:repeat(3,minmax(0,1fr)) 265px}}
+@media(min-width:801px){.site-footer__menus{grid-template-columns:repeat(3,minmax(0,1fr)) 265px;gap:20px}}
+@media(min-width:1140px){.site-footer__menus{grid-template-columns:repeat(3,minmax(0,1fr)) 265px;gap:32px}}
 .site-footer__menus h2{font-size:15px;letter-spacing:0;line-height:1.5;margin-bottom:10px}
 .site-footer__menus a{display:block;padding:6px 0;font-size:15px;color:rgba(255,255,255,.8);overflow-wrap:anywhere}
 .site-footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 .site-footer__end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:clamp(40px,5vw,64px);padding-top:26px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;color:rgba(255,255,255,.76)}
 .site-footer__end nav{display:flex;gap:24px}
-@media(max-width:960px){.site-footer__top{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.site-footer__menus{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.site-footer__menus div:last-child{grid-column:1/-1}}
+@media(max-width:1139px){.site-footer__top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.site-footer__menus{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.site-footer__menus div:last-child{grid-column:1/-1}}
 `;
 
 export default async function SiteFooter() {

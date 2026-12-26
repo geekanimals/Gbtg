@@ -17,6 +17,7 @@ const pages = {
   '/apply-for-stakeholder': '/partners',
   '/single-stakeholder/:slug': '/partners',
   '/gurugram-listicles': '/directory',
+  '/gurugram-listicles-1': '/directory',
   '/listing/:slug': '/directory',
   '/privacy-policy': '/privacy',
   '/terms-and-conditions': '/terms',

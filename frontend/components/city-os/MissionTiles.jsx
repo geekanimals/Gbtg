@@ -11,6 +11,7 @@ const css = `
 @media(max-width:1180px){.mission-tiles{gap:12px}.mission-tiles a{padding:16px 14px}.mission-tiles b{font-size:15px}}
 @media(max-width:700px){.mission-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-tiles b{font-size:16px}}
 @media(max-width:560px){.mission-tiles{gap:12px}.mission-tiles a{padding:18px;min-height:128px}}
+@media(max-width:374px){.mission-tiles a{padding:16px 12px}.mission-tiles b{font-size:15px}}
 `;
 
 export default function MissionTiles() {

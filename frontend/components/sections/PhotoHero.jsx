@@ -8,6 +8,7 @@ const css = `
 .photo-hero img{z-index:-2;object-fit:cover}
 .photo-hero__box::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,36,24,.9),rgba(11,36,24,.62) 45%,rgba(11,36,24,.12) 85%)}
 .photo-hero__text{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;max-width:780px}
+@media(max-width:400px) and (min-width:375px){.photo-hero h1{font-size:33px}}
 .photo-hero--tall h1{font-size:clamp(42px,6.1vw,88px);line-height:1.04}
 @media(max-width:374px){.photo-hero--tall h1{font-size:36px}.photo-hero__box{padding:20px}}
 @media(max-width:760px){.photo-hero{padding-top:16px}.photo-hero__box::after{background:linear-gradient(180deg,rgba(11,36,24,.2),rgba(11,36,24,.55) 40%,rgba(11,36,24,.94))}}

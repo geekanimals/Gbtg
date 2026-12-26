@@ -111,7 +111,13 @@ export default async function EventsPage() {
       </Section>
 
       <JoinBand
-        title="Share your day with #GiveBackToGurugram"
+        title={
+          <>
+            Share your day with #GiveBackTo
+            <wbr />
+            Gurugram
+          </>
+        }
         text="Tag us and your photo may appear on our pages."
       >
         <Button href={site.socials[0]?.href || '/media'} variant="yellow">
