@@ -25,6 +25,7 @@ const optional = z.string().trim().default('');
 const schema = z
   .object({
     NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
+    HOST: optional,
     PORT: z.coerce.number().int().positive().default(5001),
     FRONTEND_URL: list.pipe(z.array(z.url()).min(1, 'add the address of the website')),
     TRUST_PROXY: z.coerce.number().int().min(0).max(5).default(1),

@@ -17,7 +17,7 @@ if (added.length > 0) console.log(`First content added:\n  ${added.join('\n  ')}
 
 carryOnAll().catch((error) => console.error('Newsletter:', error.message));
 
-const server = app.listen(env.PORT, (error) => {
+const server = app.listen(env.PORT, env.HOST || undefined, (error) => {
   if (error) {
     console.error(
       error.code === 'EADDRINUSE'

@@ -158,11 +158,7 @@ The Action Ledger (Content, Action Ledger) is filled by hand. The page adds up t
 
 ## Going live
 
-1. Put this folder on a server that keeps running (Render, Railway or a VPS) with `npm start`.
-2. Set the lines of `.env` there, with `NODE_ENV=production` and `FRONTEND_URL` as the live address.
-3. Set `TRUST_PROXY` as `.env.example` explains.
-4. Fill in `SMTP_*`, `CF_ACCOUNT_ID` and `R2_*`. Without them, photos on most hosts are lost at each new deploy.
-5. In the frontend's settings, set `API_URL` to this server's address and deploy it again.
+`server/README.md` in the main folder has every step, and the one command that puts changes live.
 
 ## Not built yet
 

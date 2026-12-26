@@ -5,8 +5,19 @@ const apiUrl = process.env.API_URL;
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  // On the server two folders take turns, see server/deploy.sh.
+  distDir: process.env.NEXT_DIST_DIR || '.next',
   // Links to the old website keep working: each old address leads to its new page.
-  redirects: async () => oldAddresses,
+  // The address without www leads to the one with it, because a login belongs to one address.
+  redirects: async () => [
+    {
+      source: '/:path*',
+      has: [{ type: 'host', value: 'givebacktogurugram.com' }],
+      destination: 'https://www.givebacktogurugram.com/:path*',
+      permanent: false,
+    },
+    ...oldAddresses,
+  ],
   // The browser talks to /api on this website and Next passes it on to the backend. A picture that is
   // not in public/images comes from its copy in Cloudflare.
   rewrites: async () =>
