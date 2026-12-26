@@ -19,7 +19,7 @@ the address you chose in `ADMIN_PATH`.
 
 | Command                 | What it does                                                                     |
 | ----------------------- | -------------------------------------------------------------------------------- |
-| `npm run dev`           | Server that restarts when a file changes                                         |
+| `npm run dev`           | Server that restarts when a file or `.env` changes                               |
 | `npm start`             | Server for the live website                                                      |
 | `npm run mail -- a@b.c` | Sends one test email, to check the `SMTP_*` lines                                |
 | `npm run seed`          | Adds the first content without starting the server (`dev` and `start` do it too) |
@@ -40,11 +40,11 @@ and says which line is wrong.
 | `JWT_SECRET`                 | yes       | The server does not start                 |
 | `FRONTEND_URL`               | yes       | The server does not start                 |
 | `SMTP_*`, `MAIL_*`           | when live | Nothing is emailed. Forms are still saved |
-| `R2_*`                       | when live | Photos are kept in `uploads/`             |
+| `CF_ACCOUNT_ID`, `R2_*`      | when live | Photos are kept in `uploads/`             |
 | `GOOGLE_*`                   | no        | No button "Continue with Google"          |
 
-`ADMIN_PATH` is the panel's address, for example `ADMIN_PATH=my-secret-door`. Write the same value in
-`frontend/.env.local`. At `/admin` there is nothing.
+`ADMIN_PATH` is the panel's address, for example `ADMIN_PATH=my-secret-door`. It is
+written only here; the website asks the backend. At `/admin` there is nothing.
 
 Changing the admin ID or password logs out every admin session. Restart the server after a change.
 
@@ -161,7 +161,7 @@ The Action Ledger (Content, Action Ledger) is filled by hand. The page adds up t
 1. Put this folder on a server that keeps running (Render, Railway or a VPS) with `npm start`.
 2. Set the lines of `.env` there, with `NODE_ENV=production` and `FRONTEND_URL` as the live address.
 3. Set `TRUST_PROXY` as `.env.example` explains.
-4. Fill in `SMTP_*` and `R2_*`. Without `R2_*`, photos on most hosts are lost at each new deploy.
+4. Fill in `SMTP_*`, `CF_ACCOUNT_ID` and `R2_*`. Without them, photos on most hosts are lost at each new deploy.
 5. In the frontend's settings, set `API_URL` to this server's address and deploy it again.
 
 ## Not built yet

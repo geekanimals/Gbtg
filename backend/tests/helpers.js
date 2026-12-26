@@ -43,6 +43,7 @@ Object.assign(process.env, {
   MONGODB_URI: `${process.env.TEST_MONGODB_URI || 'mongodb://127.0.0.1:27017'}/${databaseName}`,
   ADMIN_ID: ADMIN.id,
   ADMIN_PASSWORD: ADMIN.password,
+  ADMIN_PATH: 'door-9x',
   JWT_SECRET: 'only-for-tests-only-for-tests-only-for-tests',
   GOOGLE_CLIENT_ID: 'our-client-id',
   GOOGLE_CLIENT_SECRET: 'our-secret',
@@ -52,10 +53,11 @@ Object.assign(process.env, {
   SMTP_USER: '',
   MAIL_FROM: 'GBTG <site@example.com>',
   MAIL_TO: 'team@example.com',
-  R2_ACCOUNT_ID: '',
+  CF_ACCOUNT_ID: '',
   R2_ACCESS_KEY_ID: '',
   R2_SECRET_ACCESS_KEY: '',
-  R2_BUCKET: '',
+  R2_BUCKET_NAME: '',
+  R2_PUBLIC_URL: '',
   UPLOAD_DIR: uploads,
 });
 

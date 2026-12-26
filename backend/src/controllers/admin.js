@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { env } from '../config/env.js';
 import { check } from '../middleware/validate.js';
 import { AuditEntry } from '../models/AuditEntry.js';
 import { FormRequest } from '../models/FormRequest.js';
@@ -66,7 +67,12 @@ export function logout(req, res) {
   res.json({ ok: true });
 }
 
-export const me = (req, res) => res.json({ staff: req.staff || null });
+// The website asks with ?panel= whether this is the panel's address, so ADMIN_PATH is kept only here.
+export const me = (req, res) =>
+  res.json({
+    staff: req.staff || null,
+    isPanel: Boolean(env.ADMIN_PATH) && req.query.panel === env.ADMIN_PATH,
+  });
 
 // ---------- Overview ----------
 

@@ -7,9 +7,15 @@ const nextConfig = {
   poweredByHeader: false,
   // Links to the old website keep working: each old address leads to its new page.
   redirects: async () => oldAddresses,
-  // The browser talks to /api on this website and Next passes it on to the backend.
+  // The browser talks to /api on this website and Next passes it on to the backend. A picture that is
+  // not in public/images comes from its copy in Cloudflare.
   rewrites: async () =>
-    apiUrl ? [{ source: '/api/:path*', destination: `${apiUrl}/api/:path*` }] : [],
+    apiUrl
+      ? [
+          { source: '/api/:path*', destination: `${apiUrl}/api/:path*` },
+          { source: '/images/:path*', destination: `${apiUrl}/api/images/:path*` },
+        ]
+      : [],
   // Other websites cannot put our pages in a frame, and browsers do not guess file types.
   headers: async () => [
     {

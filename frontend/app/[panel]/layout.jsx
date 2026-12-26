@@ -7,29 +7,29 @@ export const metadata = {
   referrer: 'same-origin', // other websites do not see this address
 };
 
-// Asks the backend who is logged in. Runs on the server for every visit.
-async function findStaff() {
+// Asks the backend whether this is the panel's address and who is logged in. Runs on the server
+// for every visit.
+async function askBackend(panel) {
+  if (!process.env.API_URL || !/^[a-z0-9-]+$/.test(panel)) return {};
   try {
-    const response = await fetch(`${process.env.API_URL}/api/admin/me`, {
+    const response = await fetch(`${process.env.API_URL}/api/admin/me?panel=${panel}`, {
       headers: { cookie: (await cookies()).toString() },
       cache: 'no-store',
       signal: AbortSignal.timeout(8000),
     });
-    return { staff: (await response.json()).staff };
+    return await response.json();
   } catch {
-    return { staff: null, isBackendDown: true };
+    return {};
   }
 }
 
-// The admin panel. Its address is ADMIN_PATH in .env.local; at any other address, and while
-// ADMIN_PATH is empty, this is an ordinary "page not found".
+// The admin panel. Its address is ADMIN_PATH in backend/.env; at any other address, and while the
+// backend does not answer, this is an ordinary "page not found".
 export default async function AdminLayout({ params, children }) {
   const { panel } = await params;
-  const { ADMIN_PATH, API_URL } = process.env;
-  if (!ADMIN_PATH || !API_URL || panel !== ADMIN_PATH) notFound();
-
-  const { staff, isBackendDown } = await findStaff();
-  if (!staff) return <AdminLogin isBackendDown={isBackendDown} />;
+  const { isPanel, staff } = await askBackend(panel);
+  if (!isPanel) notFound();
+  if (!staff) return <AdminLogin />;
   return (
     <AdminFrame base={`/${panel}`} staff={staff}>
       {children}

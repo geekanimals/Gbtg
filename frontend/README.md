@@ -28,7 +28,7 @@ app/            Pages. The folder name is the address.
   (auth)/       Log in, join, passwords, email links
   (member)/     Dashboard, tasks, groups, leaderboard, profile
   city-os/      City OS
-  [panel]/      Admin panel, at the address in ADMIN_PATH (.env.local)
+  [panel]/      Admin panel, at the address in ADMIN_PATH (backend/.env)
 components/
   layout/       Header, menus, footer, side menu, global colours and sizes
   ui/           Small parts used everywhere: Button, Card, Photo, Chips...

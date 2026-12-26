@@ -49,12 +49,11 @@ const schema = z
     GOOGLE_CLIENT_SECRET: optional,
     GOOGLE_AUTH_URL: z.url().default('https://accounts.google.com/o/oauth2/v2/auth'),
     GOOGLE_TOKEN_URL: z.url().default('https://oauth2.googleapis.com/token'),
-    R2_ACCOUNT_ID: optional,
+    CF_ACCOUNT_ID: optional,
     R2_ACCESS_KEY_ID: optional,
     R2_SECRET_ACCESS_KEY: optional,
-    R2_BUCKET: optional,
-    R2_FOLDER: z.string().trim().default('gbtg'),
-    R2_ENDPOINT: optional,
+    R2_BUCKET_NAME: optional,
+    R2_PUBLIC_URL: z.url().optional(),
     UPLOAD_DIR: z.string().default(path.join(root, 'uploads')),
   })
   .superRefine((env, context) => {
@@ -63,7 +62,7 @@ const schema = z
     if (env.GOOGLE_CLIENT_ID && !env.GOOGLE_CLIENT_SECRET) {
       problem('GOOGLE_CLIENT_SECRET', 'is needed when GOOGLE_CLIENT_ID is set');
     }
-    const r2 = ['R2_ACCOUNT_ID', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY', 'R2_BUCKET'];
+    const r2 = ['CF_ACCOUNT_ID', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY', 'R2_BUCKET_NAME'];
     const filled = r2.filter((name) => env[name]);
     if (filled.length > 0 && filled.length < r2.length) {
       r2.filter((name) => !env[name]).forEach((name) => problem(name, 'is needed for R2'));
@@ -88,7 +87,7 @@ export const env = {
   isTest: result.data.NODE_ENV === 'test',
   hasMail: Boolean(result.data.SMTP_HOST),
   hasGoogle: Boolean(result.data.GOOGLE_CLIENT_ID),
-  hasR2: Boolean(result.data.R2_BUCKET),
+  hasR2: Boolean(result.data.R2_BUCKET_NAME),
 };
 
 // Links in emails go to the first address in FRONTEND_URL.

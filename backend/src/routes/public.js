@@ -11,6 +11,7 @@ const router = Router();
 router.get('/content/:resource', content.list);
 router.get('/content/:resource/:slug', content.one);
 router.get('/files/:name', content.file);
+router.get('/images/:folder/:name', content.picture);
 router.get('/settings', community.settings);
 router.get('/leaderboard', community.leaders);
 router.get('/stats', community.stats);

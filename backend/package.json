@@ -7,9 +7,10 @@
     "node": ">=20.12"
   },
   "scripts": {
-    "dev": "node --watch src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
     "start": "node src/server.js",
     "mail": "node scripts/test-mail.js",
+    "files": "node scripts/files.js",
     "seed": "node scripts/seed.js",
     "test": "node --test --test-concurrency=1 tests/*.test.js",
     "lint": "eslint .",

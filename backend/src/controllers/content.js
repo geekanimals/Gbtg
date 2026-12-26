@@ -1,5 +1,5 @@
 import { resources } from '../content/resources.js';
-import { sendFile } from '../services/storage.js';
+import { directAddress, sendFile } from '../services/storage.js';
 import { notFound } from '../utils/httpError.js';
 
 export function resourceOf(req) {
@@ -28,6 +28,16 @@ export async function one(req, res) {
 
 // Pictures and PDFs of the website. Members' proof photos are never served here.
 export async function file(req, res) {
+  const key = `public/${req.params.name}`;
+  const direct = directAddress(key);
+  if (direct) return res.redirect(direct);
   const cache = 'public, max-age=31536000, immutable';
-  if (!(await sendFile(res, `public/${req.params.name}`, { cache }))) throw notFound('This file');
+  if (!(await sendFile(res, key, { cache }))) throw notFound('This file');
+}
+
+// The website's own pictures, from their copies in the bucket (npm run files -- pictures).
+export async function picture(req, res) {
+  const key = `images/${req.params.folder}/${req.params.name}`;
+  const cache = 'public, max-age=86400';
+  if (!(await sendFile(res, key, { cache }))) throw notFound('This picture');
 }

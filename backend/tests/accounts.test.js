@@ -182,6 +182,15 @@ test('admin login uses the ID and password from .env', async () => {
   assert.equal((await admin.post('/admin/login', { ...ADMIN, password: 'nope' })).status, 401);
   assert.equal((await admin.post('/admin/login', { ...ADMIN, id: 'nope' })).status, 401);
   assert.equal((await admin.get('/admin/me')).body.staff, null);
+  for (const [query, isPanel] of [
+    ['?panel=door-9x', true],
+    ['?panel=door', false],
+    ['?panel=', false],
+    ['?panel[]=door-9x', false],
+    ['', false],
+  ]) {
+    assert.equal((await admin.get(`/admin/me${query}`)).body.isPanel, isPanel, query);
+  }
   assert.equal((await admin.post('/admin/login', ADMIN)).status, 200);
   assert.equal((await admin.get('/admin/me')).body.staff.role, 'admin');
   await admin.post('/admin/logout');

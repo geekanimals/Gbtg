@@ -6,7 +6,6 @@ import { createContext, useContext } from 'react';
 import AccountForm from '@/components/auth/AccountForm';
 import { useMember } from '@/components/member/MemberProvider';
 import Button from '@/components/ui/Button';
-import Notice from '@/components/ui/Notice';
 import Style from '@/components/ui/Style';
 import { api } from '@/lib/api';
 import AdminMenu from './AdminMenu';
@@ -55,16 +54,13 @@ const loginFields = [
 ];
 
 // What someone without a login gets. The server sends nothing else of the panel.
-export function AdminLogin({ isBackendDown }) {
+export function AdminLogin() {
   const router = useRouter();
   return (
     <main className="admin-login">
       <Style id="admin" css={css} />
       <div className="admin-login__box">
         <h1>Log in</h1>
-        {isBackendDown && (
-          <Notice tone="error">The backend does not answer. Please start it and reload.</Notice>
-        )}
         <AccountForm
           fields={loginFields}
           submitLabel="Log in"
